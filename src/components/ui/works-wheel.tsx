@@ -18,6 +18,7 @@ import { cn } from "@/lib/utils";
 export interface WorksWheelItem {
   /** Project name. Shown beside the front card and in the index. */
   title: string;
+  description?: string;
   /** Cover art. Any src an <img> takes. */
   image: string;
   /** Where the card links to. Omit for a wheel that only browses. */
@@ -342,7 +343,7 @@ export function WorksWheel({
                       src={item.image}
                       alt={item.title}
                       draggable={false}
-                      className="size-full object-cover"
+                      className="size-full object-contain"
                     />
                     {action && item.href ? (
                       <span className="bg-background/80 text-foreground pointer-events-none absolute right-3 bottom-3 flex translate-y-1 items-center gap-1 rounded-full px-2.5 py-1 text-[0.7rem] opacity-0 backdrop-blur-sm transition group-hover:translate-y-0 group-hover:opacity-100">
@@ -386,7 +387,7 @@ export function WorksWheel({
         className="wheel-project-title pointer-events-none absolute top-1/2 left-[8%] -translate-y-1/2 tracking-tight opacity-0"
         style={{ fontSize: metrics.title }}
       >
-        {items[active]?.title}
+        {items[active]?.title}<span className="wheel-project-description">{items[active]?.description}</span>
       </div>
 
       <ol
@@ -413,5 +414,6 @@ export function WorksWheel({
 }
 
 export default WorksWheel;
+
 
 

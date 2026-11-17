@@ -338,7 +338,7 @@ export default function TumbleDeckShowcase({
         }
         .td-card img {
           display: block; width: 100%; height: 100%; max-width: none;
-          object-fit: cover; object-position: 50% 0%; pointer-events: none;
+          object-fit: contain; object-position: 50% 50%; background: #f2f1ed; pointer-events: none;
         }
         .td-card::after {
           content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -375,3 +375,4 @@ export default function TumbleDeckShowcase({
     </div>
   )
 }
+
