@@ -27,6 +27,20 @@
 .draft-status-dot{background:#5e784a}
 .contact-form-dots>div>div{color:#80976a!important}
 .brief-result{border-color:#a6b891;color:#3d592b}
+.contact-page{padding-top:107px}
+.contact-page-heading{margin-top:0}
+.contact-page-heading h1{font-size:clamp(62px,6.2vw,92px)}
+.contact-page-hero{padding-bottom:29px}
+.contact-page-content{padding-top:30px}
+@media(max-width:700px){
+  .contact-page{padding-top:91px}
+  .contact-page-heading{margin-top:0}
+  .contact-page-heading h1{font-size:clamp(43px,9.5vw,62px)}
+  .contact-page-hero{padding-bottom:23px}
+  .contact-page-content{padding-top:22px}
+  .contact-form-panel{order:0}
+  .contact-conversation{order:1}
+}
 @media(max-width:520px){
   .nav{padding:21px;border-radius:20px;gap:17px;border-color:#35442d}
   .nav>a:not(.nav-contact-link){padding:8px 3px}
