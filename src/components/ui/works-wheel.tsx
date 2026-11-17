@@ -19,6 +19,8 @@ export interface WorksWheelItem {
   /** Project name. Shown beside the front card and in the index. */
   title: string;
   description?: string;
+  width?: number;
+  height?: number;
   /** Cover art. Any src an <img> takes. */
   image: string;
   /** Where the card links to. Omit for a wheel that only browses. */
@@ -43,9 +45,9 @@ export interface WorksWheelProps extends Omit<
    swinging on a huge drum. The three that matter are tuned together: STEP
    against DRUM sets how hard the neighbours rotate away, and DRUM against LENS
    decides whether they land inside the frame or run off it. */
-const CARD_H = 0.38; // front card height, of the stage
-const CARD_MAX_W = 0.34; // ... but never wider than this much of the stage
-const CARD_RATIO = 1.7; // Match the homepage previews used in the opening deck.
+const CARD_H = 0.62;
+const CARD_MAX_W = 0.61;
+const CARD_RATIO = 4 / 3;
 const STEP = 40; // degrees between cards on the drum
 const DRUM = 2.22; // drum radius, in card heights - and everything below likewise
 const LENS = 2.7; // perspective distance
@@ -150,7 +152,7 @@ export function WorksWheel({
 
   const metrics = React.useMemo(() => {
     const { w, h } = stage;
-    const cardW = Math.min(h * CARD_H * CARD_RATIO, w * (w < 600 ? 0.66 : CARD_MAX_W));
+    const cardW = Math.min(h * (w < 800 ? 0.46 : CARD_H) * CARD_RATIO, w * (w < 800 ? 0.82 : CARD_MAX_W));
     const cardH = cardW / CARD_RATIO;
     const drumR = cardH * DRUM;
     const ringR = cardH * RING_R;
@@ -211,7 +213,7 @@ export function WorksWheel({
           // Culled by distance, not by angle: at a full turn the far side comes
           // back round to face us, and everything past the neighbours lands on
           // the vanishing point in a heap.
-          card.style.opacity = m > 0.5 && Math.abs(d) > CULL ? "0" : "1";
+          card.style.opacity = m > 0.5 && Math.abs(d) > (stage.w < 800 ? 0.55 : CULL) ? "0" : "1";
           card.style.zIndex = String(Math.round(100 - Math.abs(d) * 2));
         }
         const face = card?.firstElementChild as HTMLElement | null;
@@ -242,15 +244,18 @@ export function WorksWheel({
     const el = stageRef.current;
     if (!el) return;
     if (scrollTrack) {
+      let idle = 0;
       const sync = () => {
         const track = scrollTrack.current;
         if (!track) return;
         target.current = clamp(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - window.innerHeight), 0, 1) * (last + 1);
+        window.clearTimeout(idle);
+        idle = window.setTimeout(() => { target.current = Math.round(target.current); }, 180);
       };
       window.addEventListener('scroll',sync,{passive:true});
       window.addEventListener('resize',sync);
       sync();
-      return () => { window.removeEventListener('scroll',sync); window.removeEventListener('resize',sync); };
+      return () => { window.clearTimeout(idle); window.removeEventListener('scroll',sync); window.removeEventListener('resize',sync); };
     }
     const onWheel = (event: WheelEvent) => {
       const next = target.current + event.deltaY / WHEEL_UNITS;
@@ -343,7 +348,7 @@ export function WorksWheel({
                       src={item.image}
                       alt={item.title}
                       draggable={false}
-                      className="size-full object-contain"
+                      className="size-full object-cover"
                     />
                     {action && item.href ? (
                       <span className="bg-background/80 text-foreground pointer-events-none absolute right-3 bottom-3 flex translate-y-1 items-center gap-1 rounded-full px-2.5 py-1 text-[0.7rem] opacity-0 backdrop-blur-sm transition group-hover:translate-y-0 group-hover:opacity-100">
@@ -387,7 +392,7 @@ export function WorksWheel({
         className="wheel-project-title pointer-events-none absolute top-1/2 left-[8%] -translate-y-1/2 tracking-tight opacity-0"
         style={{ fontSize: metrics.title }}
       >
-        {items[active]?.title}<span className="wheel-project-description">{items[active]?.description}</span>
+        <div key={active} className="wheel-category-entry"><span className="wheel-category-count">{String(active + 1).padStart(2, '0')} / {String(count).padStart(2, '0')}</span><span className="wheel-category-mask"><span className="wheel-category">{items[active]?.title}</span></span><span className="wheel-project-description">{items[active]?.description}</span></div>
       </div>
 
       <ol
@@ -414,6 +419,7 @@ export function WorksWheel({
 }
 
 export default WorksWheel;
+
 
 
 

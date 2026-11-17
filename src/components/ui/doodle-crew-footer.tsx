@@ -223,6 +223,7 @@ export interface FooterAction {
 }
 
 export interface DoodleCrewFooterProps {
+  contactHeading?: string
   /** The giant word. Short, upper case, 4–9 letters reads best. */
   wordmark?: string
   /** Brand name, top left. */
@@ -573,6 +574,7 @@ const Link = ({ link, className }: { link: FooterLink; className?: string }) =>
   )
 
 export default function DoodleCrewFooter({
+  contactHeading,
   wordmark = "MISCHIEF",
   brand = "mischief",
   blurb = "We draw every frame by hand and ship a new chapter every season. Come make a little trouble with us.",
@@ -1182,6 +1184,7 @@ export default function DoodleCrewFooter({
               </span>
             ))}
           </p>
+          {contactHeading && <h3 className="dcf-contact-heading">{contactHeading}</h3>}
           {actions.length > 0 && (
             <div className="dcf-actions">
               {actions.map((a, k) => {

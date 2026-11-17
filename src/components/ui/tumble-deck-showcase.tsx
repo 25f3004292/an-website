@@ -154,8 +154,9 @@ export default function TumbleDeckShowcase({
     const fit = () => {
       const W0 = root.clientWidth
       const H0 = root.clientHeight
-      const wFrac = W0 < 420 ? 0.76 : 0.655
-      const h = Math.max(60, Math.min((W0 * wFrac) / aspect, H0 * 0.42, 620))
+      const compact = window.innerWidth < 801
+      const wFrac = compact ? 0.86 : 0.86
+      const h = Math.max(60, Math.min((W0 * wFrac) / aspect, H0 * (compact ? 0.48 : 0.62), 820))
       const w = h * aspect
       const top = H0 / 2 - 0.62 * h
       geo.current = { h, gap: 0.24 * h }
@@ -333,12 +334,12 @@ export default function TumbleDeckShowcase({
           transform-origin: 50% 100%; transform-style: preserve-3d;
           backface-visibility: visible; will-change: transform;
           border-radius: 3px; overflow: hidden; cursor: pointer;
-          background: color-mix(in oklab, var(--color-foreground) 8%, var(--color-background));
-          box-shadow: 0 0 0 1px color-mix(in oklab, var(--color-foreground) 10%, transparent);
+          background: transparent;
+          box-shadow: none;
         }
         .td-card img {
           display: block; width: 100%; height: 100%; max-width: none;
-          object-fit: contain; object-position: 50% 50%; background: #f2f1ed; pointer-events: none;
+          object-fit: cover; object-position: 50% 50%; pointer-events: none;
         }
         .td-card::after {
           content: ""; position: absolute; inset: 0; pointer-events: none;

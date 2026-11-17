@@ -31,10 +31,11 @@ export default function WorkPage({onContact}:{onContact:()=>void}) {
       </article>)}</div>
       <div className="collection-note"><span>✳</span><p>A library of possibilities, selected from the references you shared.<br/>Each one is a starting point for a website with its own personality.</p></div>
     </section>
-    <section className="work-next"><p className="eyebrow">YOUR NEXT CHAPTER</p><h2>See something<br/>that feels like <em>you?</em></h2><button className="contact-cta" onClick={onContact}>Let’s make it yours <ArrowUpRight size={22}/></button><a href="/">Back to the studio <ArrowLeft size={14}/></a></section>
+
     <dialog ref={viewer} className="design-viewer" aria-labelledby="design-title" onCancel={()=>setSelected(null)} onClick={e=>{if(e.target===viewer.current)setSelected(null)}} onKeyDown={e=>{if(e.key==='ArrowRight'){e.preventDefault();next()}if(e.key==='ArrowLeft'){e.preventDefault();previous()}}}>
       {selected&&<><div className="viewer-top"><span>{selected.category} / DESIGN REFERENCE</span><button onClick={()=>setSelected(null)} aria-label="Close design preview"><X size={22}/></button></div><div className="viewer-image"><img src={selected.image} width={selected.width} height={selected.height} alt={`${selected.title} full design reference`}/></div><div className="viewer-caption"><div><h2 id="design-title">{selected.title}</h2><p>{selected.description}</p></div><div className="viewer-arrows"><button onClick={previous} aria-label="Previous design"><ArrowLeft size={19}/></button><button onClick={next} aria-label="Next design"><ArrowRight size={19}/></button></div></div><p className="viewer-footnote">Curated reference, not an Ekohra client project. {position+1} / {visible.length}</p></>}
     </dialog>
   </main>
 }
+
 
