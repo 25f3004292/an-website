@@ -4,7 +4,7 @@ import {categories, workItems, type WorkItem} from './work-data';
 
 const ordered = [...workItems].sort((a,b)=>Number(b.featured)-Number(a.featured));
 
-export default function WorkPage({onContact}:{onContact:()=>void}) {
+export default function WorkPage() {
   const [category,setCategory]=useState<string>('All');
   const [selected,setSelected]=useState<WorkItem|null>(null);
   const viewer=useRef<HTMLDialogElement>(null);
