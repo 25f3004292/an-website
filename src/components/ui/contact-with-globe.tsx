@@ -43,9 +43,7 @@ export default function ContactWithGlobe(){
   };
   const entrance={initial:reduced?false:{opacity:0,y:22},whileInView:{opacity:1,y:0},viewport:{once:true},transition:{duration:.8,ease:smoothEase}};
   return <main id="main" className="contact-page">
-    <section className="contact-page-hero" aria-labelledby="contact-page-title">
-      <motion.div {...entrance} className="contact-page-heading"><h1 id="contact-page-title">Good things start<br/>with a <em>conversation.</em></h1><span className="contact-flower" aria-hidden="true">✳</span></motion.div>
-    </section>
+    <h1 className="sr-only">Contact Ekohra</h1>
 
     <section className="contact-page-content" aria-label="Contact Ekohra">
       <motion.div {...entrance} className="contact-conversation">

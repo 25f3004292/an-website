@@ -47,3 +47,21 @@
   .nav .nav-contact-link{margin-top:3px;padding:13px 16px}
   .menu-toggle{background:#20271f;color:#f6f5ef;width:35px;height:35px;border-radius:50%;padding:6px}
 }
+
+/* Put the contact content immediately below navigation. */
+.contact-page{padding-top:107px}
+.contact-page-content{border-top:0;padding-top:12px}
+.contact-form-panel{border:1px solid #6d805c;background:#d4ddc7}
+.project-brief-form input:not([type=radio]),.project-brief-form textarea{border:1px solid #687e55;background:#fffef5;color:#273b1e}
+.project-brief-form input::placeholder,.project-brief-form textarea::placeholder{color:#536549;opacity:1}
+.project-brief-form .service-choice{border:1px solid #6c8259;color:#3b532d}
+.project-brief-form .service-choice span{color:#3b532d}
+.project-brief-form .service-choice.selected{border-color:#344b29;background:#344b29}
+.project-brief-form .service-choice.selected span{color:#fffef5}
+.contact-detail{border-color:#7a8b69}
+.contact-detail-label,.contact-map-credit,.contact-globe-label,.globe-controls{color:#536749}
+.contact-page-signoff{border-color:#788b65}
+.contact-page-signoff p{color:#526747}
+.contact-section-label{color:#4d6240}
+.contact-section-label>span{border-color:#728660;color:#435937}
+@media(max-width:700px){.contact-page{padding-top:90px}.contact-page-content{padding-top:10px}}
