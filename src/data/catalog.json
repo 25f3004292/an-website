@@ -1,0 +1,5799 @@
+[
+  {
+    "id": "pixel-studio",
+    "title": "Pixel studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Pixel typography and an expressive lavender canvas introduce a studio with attitude.",
+    "tags": [
+      "Bold",
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/pixel-studio.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (102).png",
+      "crop": [
+        356,
+        282,
+        825,
+        633
+      ]
+    },
+    "sha256": "2bef2fbd96b464e85acdff9fd72d18460dc8128894d7c67e16be75d10d4decf3",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "personal-identity",
+    "title": "Personal identity",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A layered collection of personal cards creates a playful digital introduction.",
+    "tags": [
+      "3D",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/personal-identity.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (102).png",
+      "crop": [
+        876,
+        282,
+        1345,
+        633
+      ]
+    },
+    "sha256": "86d3680f5d16fba077ce62d7f432b31def008775cc1fc0215f9ff653088f73ac",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "citrus-footer",
+    "title": "Citrus footer",
+    "category": "Footers & navigation",
+    "kind": "Sections",
+    "tone": "Colorful",
+    "description": "A sculptural lemon on deep red brings unexpected personality to a footer.",
+    "tags": [
+      "3D",
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/footers-navigation/citrus-footer.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (102).png",
+      "crop": [
+        1395,
+        282,
+        1864,
+        633
+      ]
+    },
+    "sha256": "3a04608cf952548bdc477754c8064ec1879b9b3e325fdf8028f6cab987377142",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "personal-bento",
+    "title": "Personal bento",
+    "category": "Portfolio & personal",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "An intimate photo-led bento grid shares the person behind the work.",
+    "tags": [
+      "Bento",
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/portfolio-personal/personal-bento.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (102).png",
+      "crop": [
+        356,
+        725,
+        825,
+        1074
+      ]
+    },
+    "sha256": "7d980bd8a1343f1805c28510becb282b54db7a97a47a30947591b83a401313bc",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "photo-box",
+    "title": "Photo box",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A tactile orange photo box presents a small collection of illustrated prints.",
+    "tags": [
+      "3D",
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/photo-box.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (102).png",
+      "crop": [
+        876,
+        725,
+        1345,
+        1074
+      ]
+    },
+    "sha256": "cc63d4b3848928b5e51a70d2e331102a27eb8056d33b28285f8521494e6d5a9b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "portfolio-corridor",
+    "title": "Portfolio corridor",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A perspective corridor brings a body of visual work to the foreground.",
+    "tags": [
+      "3D",
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/portfolio-corridor.webp",
+    "width": 349,
+    "height": 261,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        355,
+        230,
+        704,
+        491
+      ]
+    },
+    "sha256": "9563578700c178cdb9161bee78c027f08a6ea768d219da9dd5aad511dc95d5e6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "city-backdrop",
+    "title": "City backdrop",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A cinematic night cityscape adds scale and atmosphere to a digital scene.",
+    "tags": [
+      "Photography",
+      "Background"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/city-backdrop.webp",
+    "width": 349,
+    "height": 261,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        755,
+        230,
+        1104,
+        491
+      ]
+    },
+    "sha256": "ed64986ca57d4d69623badb945fc9ed91cc698f492704db3304556c7366f8113",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "fashion-store",
+    "title": "Fashion storefront",
+    "category": "Ecommerce & retail",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A clothing-rail composition turns the collection into an immediately browsable first impression.",
+    "tags": [
+      "Minimal",
+      "Products"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/ecommerce-retail/fashion-store.webp",
+    "width": 349,
+    "height": 261,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        1155,
+        230,
+        1504,
+        491
+      ]
+    },
+    "sha256": "f00d7f38cebbe425c8dc8993b554e94f6484970749186bcd13d35167632a5360",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "media-feature",
+    "title": "Media feature",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A visual image carousel pairs cinematic photography with concise supporting copy.",
+    "tags": [
+      "Gallery",
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/media-feature.webp",
+    "width": 349,
+    "height": 262,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        355,
+        659,
+        704,
+        921
+      ]
+    },
+    "sha256": "7646628ef0f3e56893d04151de97b3a6db79e4cea6c88f3f0106bc5013fb2cdb",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "workflow-feature",
+    "title": "Workflow feature",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A layered automation diagram connects product capabilities with performance data.",
+    "tags": [
+      "Bento",
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/workflow-feature.webp",
+    "width": 349,
+    "height": 262,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        755,
+        659,
+        1104,
+        921
+      ]
+    },
+    "sha256": "3b025d74d7f442d315fda531a022c11be51de75b082cdd43170205913521e120",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "developer-feature",
+    "title": "Developer feature",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A sharp split layout pairs a feature checklist with a copyable code panel.",
+    "tags": [
+      "Minimal",
+      "Developer"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/developer-feature.webp",
+    "width": 349,
+    "height": 262,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        1155,
+        659,
+        1504,
+        921
+      ]
+    },
+    "sha256": "2b37a8d5d54a6a9b9585a0b28f3047a845664b7e9064347fc1e7b3d8da64576b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "team-features",
+    "title": "Team features",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A clean capability grid gives a collaboration product a clear structure.",
+    "tags": [
+      "Grid",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/team-features.webp",
+    "width": 333,
+    "height": 262,
+    "source": {
+      "file": "Screenshot (103).png",
+      "crop": [
+        1555,
+        659,
+        1888,
+        921
+      ]
+    },
+    "sha256": "b6008ee355a407a86c3ac8907280d34035adb5c6a5f77143f3335f50cb24caaf",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "tiered-pricing",
+    "title": "Tiered pricing",
+    "category": "Pricing & conversion",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A clear three-tier comparison that makes choosing a plan feel effortless.",
+    "tags": [
+      "Pricing"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/pricing-conversion/tiered-pricing.webp",
+    "width": 349,
+    "height": 264,
+    "source": {
+      "file": "Screenshot (104).png",
+      "crop": [
+        355,
+        430,
+        704,
+        694
+      ]
+    },
+    "sha256": "01c2f9e61a451ec8236002477fcf3d480ee32093f82c4fd6ca14ecc2d57ba87d",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "simple-pricing",
+    "title": "Simple pricing",
+    "category": "Pricing & conversion",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A restrained pricing layout with a strong hierarchy and generous breathing room.",
+    "tags": [
+      "Pricing"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/pricing-conversion/simple-pricing.webp",
+    "width": 349,
+    "height": 264,
+    "source": {
+      "file": "Screenshot (104).png",
+      "crop": [
+        755,
+        430,
+        1104,
+        694
+      ]
+    },
+    "sha256": "a9d11efbbc4739d419315ef69c9fd63cfc67ba6c718c07ac521a093ddab9a771",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "business-plans",
+    "title": "Business plans",
+    "category": "Pricing & conversion",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A polished comparison of plans with an unmistakable recommended option.",
+    "tags": [
+      "Pricing"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/pricing-conversion/business-plans.webp",
+    "width": 349,
+    "height": 264,
+    "source": {
+      "file": "Screenshot (104).png",
+      "crop": [
+        1155,
+        430,
+        1504,
+        694
+      ]
+    },
+    "sha256": "8d1340164baed8bcbc0a6ef08d1708e5d38900cc5fc27a6a146570221d187220",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "subscription-pricing",
+    "title": "Subscription pricing",
+    "category": "Pricing & conversion",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A compact monthly-and-yearly pricing presentation for a subscription product.",
+    "tags": [
+      "Pricing"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/pricing-conversion/subscription-pricing.webp",
+    "width": 333,
+    "height": 264,
+    "source": {
+      "file": "Screenshot (104).png",
+      "crop": [
+        1555,
+        430,
+        1888,
+        694
+      ]
+    },
+    "sha256": "adedb1076c7afb35a5b3b8bdcd9afa10976737a26dbdeda17d24784b3f1660db",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "wellness",
+    "title": "Wellness & care",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A calming landscape-led direction for a welcoming, human-centered practice.",
+    "tags": [
+      "Nature",
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/health-wellness/wellness.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (105).png",
+      "crop": [
+        356,
+        328,
+        825,
+        679
+      ]
+    },
+    "sha256": "b140fc7a385ecc95a76760f357f2e342659e52b8f5409d861cae49fac7289df0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "live-analytics",
+    "title": "Live analytics",
+    "category": "Dashboards & apps",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A richly layered dashboard bringing performance and infrastructure into focus.",
+    "tags": [
+      "Dashboard",
+      "Analytics"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/dashboards-apps/live-analytics.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (105).png",
+      "crop": [
+        876,
+        328,
+        1345,
+        679
+      ]
+    },
+    "sha256": "4ef36afb4740d7babbfd66b24074b7844939ec86ba5d5da9f86f7436a7544895",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "workflow-builder",
+    "title": "Workflow builder",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A visual workspace connecting questions, data sources, and useful answers.",
+    "tags": [
+      "Workflow",
+      "AI"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/workflow-builder.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (105).png",
+      "crop": [
+        1395,
+        328,
+        1864,
+        679
+      ]
+    },
+    "sha256": "e4419de88a06f6c86ba6a7333c06ac8868cfaa1999305e27a9954600eafca003",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "analytics-overview",
+    "title": "Analytics overview",
+    "category": "Dashboards & apps",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A clean workspace with a warm chart treatment and straightforward navigation.",
+    "tags": [
+      "Dashboard",
+      "Analytics"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/dashboards-apps/analytics-overview.webp",
+    "width": 469,
+    "height": 303,
+    "source": {
+      "file": "Screenshot (105).png",
+      "crop": [
+        356,
+        771,
+        825,
+        1074
+      ]
+    },
+    "sha256": "f1e4c4515cd8a9aeab8ff18a1caf39b8fdcb45afbf92fa4629f936e0f145d39a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "aquarium-interface",
+    "title": "Aquarium interface",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Colorful",
+    "description": "An imaginative underwater search experience filled with playful visual detail.",
+    "tags": [
+      "Illustration",
+      "Playful"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/aquarium-interface.webp",
+    "width": 469,
+    "height": 303,
+    "source": {
+      "file": "Screenshot (105).png",
+      "crop": [
+        876,
+        771,
+        1345,
+        1074
+      ]
+    },
+    "sha256": "c436385fa1dd01d0ce487b4689795e34a188fd4e16d774470823aebbc51ce972",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "editorial-footer",
+    "title": "Editorial footer",
+    "category": "Footers & navigation",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "An airy editorial footer with oversized lettering and a carefully ordered link system.",
+    "tags": [
+      "Editorial",
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/footers-navigation/editorial-footer.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (106).png",
+      "crop": [
+        356,
+        340,
+        825,
+        691
+      ]
+    },
+    "sha256": "da0500578e7c505c442e51e00fda3a2daaaba13081ebdbeaa64712c1c536ac82",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "compact-faq",
+    "title": "Compact FAQ",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A two-column question-and-answer section with an understated editorial rhythm.",
+    "tags": [
+      "FAQ",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/compact-faq.webp",
+    "width": 469,
+    "height": 291,
+    "source": {
+      "file": "Screenshot (106).png",
+      "crop": [
+        356,
+        783,
+        825,
+        1074
+      ]
+    },
+    "sha256": "485a659dae29efeb127447a5ba51543b3480e9c089bee53f1a162f34d72628da",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "startup-footer",
+    "title": "Startup footer",
+    "category": "Footers & navigation",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A simple company footer with clear destinations and subtle social links.",
+    "tags": [
+      "Footer",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/footers-navigation/startup-footer.webp",
+    "width": 469,
+    "height": 291,
+    "source": {
+      "file": "Screenshot (106).png",
+      "crop": [
+        1395,
+        783,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "70c079f1952edd41ccde671a734be5e7e1734f00366730b3579fe379410c0049",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "onboarding",
+    "title": "Guided onboarding",
+    "category": "Forms & onboarding",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A stepped setup flow that communicates completed actions and what comes next.",
+    "tags": [
+      "Onboarding",
+      "Steps"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/forms-onboarding/onboarding.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (107).png",
+      "crop": [
+        356,
+        347,
+        825,
+        698
+      ]
+    },
+    "sha256": "a8c6c606d3f3d53b10d5f09ef5d4113e88cfaaaf22de355f3acd6c9f96baf872",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "help-center",
+    "title": "Help center",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A strong typographic heading introduces a clear, expandable support section.",
+    "tags": [
+      "FAQ",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/help-center.webp",
+    "width": 469,
+    "height": 284,
+    "source": {
+      "file": "Screenshot (107).png",
+      "crop": [
+        356,
+        790,
+        825,
+        1074
+      ]
+    },
+    "sha256": "97180eac4f8014f66a82e9b950dc19156f226108363865b11295c50cb0187027",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "project-timeline",
+    "title": "Project timeline",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A vertical timeline turns project milestones into an easy-to-follow story.",
+    "tags": [
+      "Timeline"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/project-timeline.webp",
+    "width": 469,
+    "height": 284,
+    "source": {
+      "file": "Screenshot (107).png",
+      "crop": [
+        1395,
+        790,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "6c5f6f1dd3728c36930bd0cc8324df634247f1c2fd9cabca8248a4a0d70e134b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "library-gallery",
+    "title": "Creative library",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A dark collection preview presents a body of visual work with depth and intrigue.",
+    "tags": [
+      "3D",
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/library-gallery.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (108).png",
+      "crop": [
+        356,
+        282,
+        825,
+        633
+      ]
+    },
+    "sha256": "1af56db46ddfe130f61dbb48e0527750485764385d536880fdeb7b299c23dfce",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "designer-profile",
+    "title": "Designer profile",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "An editorial profile brings a designer’s story, collaborations, and contact details together.",
+    "tags": [
+      "Editorial",
+      "Profile"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/designer-profile.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (108).png",
+      "crop": [
+        876,
+        282,
+        1345,
+        633
+      ]
+    },
+    "sha256": "257f56c93da38ecc38d8453e58a954a3cd1d5c7ba91af103117c0a5183ae9142",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "developer-portfolio",
+    "title": "Developer portfolio",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Acid-green typography and a centered portrait create an unapologetic personal statement.",
+    "tags": [
+      "Bold",
+      "Typography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/developer-portfolio.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (108).png",
+      "crop": [
+        356,
+        725,
+        825,
+        1074
+      ]
+    },
+    "sha256": "8557ad3da469c3d4f6e671cdd6a494fdc04fc50835b11e9c5538b3db8e926873",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "selected-work",
+    "title": "Selected work",
+    "category": "Portfolio & personal",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A stripped-back project index reveals work through a precise image-led preview.",
+    "tags": [
+      "Minimal",
+      "Projects"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/portfolio-personal/selected-work.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (108).png",
+      "crop": [
+        876,
+        725,
+        1345,
+        1074
+      ]
+    },
+    "sha256": "5d8d32347d51f11c15ec52275a1b7e84e5d55f0eff08b67bb5421737cbc0c97b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "music-portfolio",
+    "title": "Music portfolio",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Atmospheric photography and expressive lettering give an artist’s releases a distinct world.",
+    "tags": [
+      "Music",
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/culture-editorial/music-portfolio.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (108).png",
+      "crop": [
+        1395,
+        725,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "d1423af65599b1a475f16ea091d9950cdff5839063580583bb49ed628413d542",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "circular-gallery",
+    "title": "Circular gallery",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A ring of visual projects makes browsing a portfolio feel tactile and exploratory.",
+    "tags": [
+      "3D",
+      "Circular gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/circular-gallery.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (109).png",
+      "crop": [
+        356,
+        293,
+        825,
+        644
+      ]
+    },
+    "sha256": "17066ed4c9c6b1b789be463f635a0a3ec5d9f976f5593acc937477723ebee524",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "illustrated-portfolio",
+    "title": "Illustrated portfolio",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Bold editorial typography meets a cheerful character in an expressive designer homepage.",
+    "tags": [
+      "Illustration",
+      "Bold"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/illustrated-portfolio.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (109).png",
+      "crop": [
+        876,
+        293,
+        1345,
+        644
+      ]
+    },
+    "sha256": "3b9e25213276bb5bfddf62068329efc048a1dcc20175815635ac8e71804035f9",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "cinematic-editorial",
+    "title": "Cinematic editorial",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Warm photographic light and elegant serif type create a striking visual narrative.",
+    "tags": [
+      "Photography",
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/cinematic-editorial.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (109).png",
+      "crop": [
+        1395,
+        293,
+        1864,
+        644
+      ]
+    },
+    "sha256": "c9b9835dc49a7f042f465ed6a2be0db5e8d336db6ada6a87698e333016ae6383",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "experimental-profile",
+    "title": "Experimental profile",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A high-contrast halftone portrait gives a personal design portfolio an experimental edge.",
+    "tags": [
+      "Halftone",
+      "Experimental"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/experimental-profile.webp",
+    "width": 469,
+    "height": 338,
+    "source": {
+      "file": "Screenshot (109).png",
+      "crop": [
+        356,
+        736,
+        825,
+        1074
+      ]
+    },
+    "sha256": "d631d9fe831f5f665824c5065525f1e984d000a11594152c353e69a0e791a136",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "minimal-identity",
+    "title": "Minimal identity",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A luminous outline wordmark creates a restrained, memorable designer introduction.",
+    "tags": [
+      "Minimal",
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/minimal-identity.webp",
+    "width": 469,
+    "height": 338,
+    "source": {
+      "file": "Screenshot (109).png",
+      "crop": [
+        876,
+        736,
+        1345,
+        1074
+      ]
+    },
+    "sha256": "f16423ec2751df0d8d9b398c10a926fe75bff8508ca7835f216820b0437e3f77",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "creative-projects",
+    "title": "Creative projects",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Colorful",
+    "description": "Colorful project panels put a studio’s digital products at the heart of the page.",
+    "tags": [
+      "Bento",
+      "Projects"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/agencies-studios/creative-projects.webp",
+    "width": 469,
+    "height": 338,
+    "source": {
+      "file": "Screenshot (109).png",
+      "crop": [
+        1395,
+        736,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "51c8c2ba5ffefc9aeadd8fd3205ddfb3b36478c0f57528adb0a5f29d16442981",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "service-panels",
+    "title": "Service panels",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Pastel panels make branding, development, and search services immediately approachable.",
+    "tags": [
+      "Cards",
+      "Services"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/service-panels.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (110).png",
+      "crop": [
+        356,
+        282,
+        825,
+        633
+      ]
+    },
+    "sha256": "3c7abcc6cdd58d81834907243de40bed1aa810940dd2a170f7e1fd46f61fddfe",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "interior-studio",
+    "title": "Interior studio",
+    "category": "Architecture & interiors",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A soft architectural palette frames a studio’s process, specialties, and story.",
+    "tags": [
+      "Nature",
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/architecture-interiors/interior-studio.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (110).png",
+      "crop": [
+        876,
+        282,
+        1345,
+        633
+      ]
+    },
+    "sha256": "995278fae3413e2a8078db61dffc610e8bdd47689bf674cd4147afa350cbf309",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "creative-services",
+    "title": "Creative services",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A neat four-part visual grid turns a range of creative services into a quick overview.",
+    "tags": [
+      "Grid",
+      "Services"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/creative-services.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (110).png",
+      "crop": [
+        1395,
+        282,
+        1864,
+        633
+      ]
+    },
+    "sha256": "20820ff9c29401a2aed628cc71b4a79504ef71b6ad0c50b7ac4dbbd8c758d59d",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "account-welcome",
+    "title": "Account welcome",
+    "category": "Forms & onboarding",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A crisp sign-in screen balances a simple form with rich abstract artwork.",
+    "tags": [
+      "Login",
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/forms-onboarding/account-welcome.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (110).png",
+      "crop": [
+        356,
+        725,
+        825,
+        1074
+      ]
+    },
+    "sha256": "6c33042702e7928628966c266d84d3d110705fb26db1063a8337d3a6f080de45",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "business-snapshot",
+    "title": "Business snapshot",
+    "category": "Finance & fintech",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A compact set of editorial data cards turns company metrics into an engaging summary.",
+    "tags": [
+      "Data cards",
+      "Analytics"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/finance-fintech/business-snapshot.webp",
+    "width": 469,
+    "height": 349,
+    "source": {
+      "file": "Screenshot (110).png",
+      "crop": [
+        1395,
+        725,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "19fc1c4a9c247af462121db0f112d34c00f044f263199a3de7fe019aef31f209",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "global-presence",
+    "title": "Global presence",
+    "category": "Motion & backgrounds",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A dotted globe and oversized typography create a confident international visual direction.",
+    "tags": [
+      "Globe",
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/motion-backgrounds/global-presence.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (111).png",
+      "crop": [
+        356,
+        293,
+        825,
+        644
+      ]
+    },
+    "sha256": "a25f8cdf86089a346626d5b2a3c4604518d64d22c31c76b109048014f7480356",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "dashboard-navigation",
+    "title": "Dashboard navigation",
+    "category": "Dashboards & apps",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A purple-accented sidebar gives an application a clear, familiar navigation structure.",
+    "tags": [
+      "Dashboard",
+      "Navigation"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/dashboards-apps/dashboard-navigation.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (111).png",
+      "crop": [
+        876,
+        293,
+        1345,
+        644
+      ]
+    },
+    "sha256": "26270817ee2e788e4c8292453f8a1995794de7a95fa2d1fd2c02fa2f3fcdae39",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "order-tracking",
+    "title": "Order tracking",
+    "category": "Ecommerce & retail",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A vertical progress timeline makes each step of an order easy to understand.",
+    "tags": [
+      "Order tracking"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/ecommerce-retail/order-tracking.webp",
+    "width": 469,
+    "height": 338,
+    "source": {
+      "file": "Screenshot (111).png",
+      "crop": [
+        356,
+        736,
+        825,
+        1074
+      ]
+    },
+    "sha256": "ad708d5cae49613d540d4c26a293d379f515e485b1505866a3775c29450f2e31",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "image-collection",
+    "title": "Image collection",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Colorful",
+    "description": "A varied image mosaic creates an inviting, richly textured gallery experience.",
+    "tags": [
+      "Photography",
+      "Mosaic"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/image-collection.webp",
+    "width": 469,
+    "height": 338,
+    "source": {
+      "file": "Screenshot (111).png",
+      "crop": [
+        876,
+        736,
+        1345,
+        1074
+      ]
+    },
+    "sha256": "81b756682ba2bd041c64de05be5e176b6949179d22131366916087112e036189",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "burger-menu",
+    "title": "Restaurant menu",
+    "category": "Food & restaurants",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Bold menu typography and a sliced burger visual make the food the main event.",
+    "tags": [
+      "Food",
+      "Bold"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/food-restaurants/burger-menu.webp",
+    "width": 469,
+    "height": 338,
+    "source": {
+      "file": "Screenshot (111).png",
+      "crop": [
+        1395,
+        736,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "d239206d34e849104a2a018491834bbc9ffea865dd458d67e6aaf6491c1741bf",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "patient-reception",
+    "title": "Patient reception",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A warm landscape and reassuring editorial type create a welcoming practice homepage.",
+    "tags": [
+      "Healthcare",
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/health-wellness/patient-reception.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (115).png",
+      "crop": [
+        356,
+        282,
+        825,
+        574
+      ]
+    },
+    "sha256": "962a7d1af2cd2e92b750c30e4f20f087ff19ba6886f69f440f166888f65a5f4e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "email-workspace",
+    "title": "Email workspace",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A layered inbox interface brings messages, folders, and focused reading into one workspace.",
+    "tags": [
+      "Email",
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/email-workspace.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (115).png",
+      "crop": [
+        876,
+        282,
+        1345,
+        574
+      ]
+    },
+    "sha256": "3a1dbc8ed0946bd60cd77098ca7a565b4aa155c04e05abd135e4beb8489fa19b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "design-engineer",
+    "title": "Design engineer",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Soft blue atmosphere and precise typography introduce a designer working across code and craft.",
+    "tags": [
+      "Minimal",
+      "Portfolio"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/design-engineer.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (115).png",
+      "crop": [
+        1395,
+        282,
+        1864,
+        574
+      ]
+    },
+    "sha256": "9a6317b21e4321e83d83117d7dec0b59d73334692bc08b913c8401d6337fcc45",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "treasury-platform",
+    "title": "Treasury platform",
+    "category": "Finance & fintech",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A refined financial homepage combines confident type with a clear capital-management preview.",
+    "tags": [
+      "Finance",
+      "Dashboard"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/finance-fintech/treasury-platform.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (115).png",
+      "crop": [
+        356,
+        666,
+        825,
+        958
+      ]
+    },
+    "sha256": "56966b8924384ca33427288a07be6a73f4f70598687d06269dde2760f983dc79",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "astro-association",
+    "title": "Astro association",
+    "category": "Education & communities",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Oversized illustrated lettering creates a lively identity for an astronomy community.",
+    "tags": [
+      "Bold",
+      "Community"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/education-communities/astro-association.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (115).png",
+      "crop": [
+        876,
+        666,
+        1345,
+        958
+      ]
+    },
+    "sha256": "e6da8769e5cdba0213028e0d0b04964e377552a41ea8c665504683be862adf79",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "savings-in-bloom",
+    "title": "Savings in bloom",
+    "category": "Finance & fintech",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Sculptural glass and a field of pink flowers make a savings product feel unexpectedly inviting.",
+    "tags": [
+      "3D",
+      "Finance"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/finance-fintech/savings-in-bloom.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (115).png",
+      "crop": [
+        1395,
+        666,
+        1864,
+        958
+      ]
+    },
+    "sha256": "f5c850266631ac84eee053043ecb1ec23aaf663c445ecbb28a478616ddda218b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "product-design-bento",
+    "title": "Product design bento",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A dense collection of polished interface details demonstrates a studio’s digital craft.",
+    "tags": [
+      "Bento",
+      "Product design"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/product-design-bento.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (116).png",
+      "crop": [
+        356,
+        301,
+        825,
+        593
+      ]
+    },
+    "sha256": "39f87431cd240a848c7b01d92be499e08144b0ecbc258a3584fc621907cbb975",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "keepsake-albums",
+    "title": "Keepsake albums",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Floating photographs and generous editorial spacing introduce a joyful memory-sharing product.",
+    "tags": [
+      "Photography",
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/keepsake-albums.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (116).png",
+      "crop": [
+        876,
+        301,
+        1345,
+        593
+      ]
+    },
+    "sha256": "b044d1d28daa229e86b3452598ab546b85f52563a9d17000412229b75a73d8c2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "calm-design-studio",
+    "title": "Calm design studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A quiet typographic introduction lets a small studio’s work lead the conversation.",
+    "tags": [
+      "Minimal",
+      "Studio"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/calm-design-studio.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (116).png",
+      "crop": [
+        1395,
+        301,
+        1864,
+        593
+      ]
+    },
+    "sha256": "98a4d1e2b47ed7b3c3b2e573db47af67cf27ecd328a94a1c78411f9a8cd2c6f3",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "hold-it-together",
+    "title": "Hold it together",
+    "category": "Ecommerce & retail",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Electric green, oversized type, and a simple product hero make a bold retail statement.",
+    "tags": [
+      "Bold",
+      "Products"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/ecommerce-retail/hold-it-together.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (116).png",
+      "crop": [
+        356,
+        685,
+        825,
+        978
+      ]
+    },
+    "sha256": "ca23975e6061287c6e66133104f9854408dc113c6dfb303533ad68db801403dd",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "forest-studio",
+    "title": "Forest studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "A canopy of trees frames a welcoming introduction to a design-and-engineering studio.",
+    "tags": [
+      "Nature",
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/forest-studio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (116).png",
+      "crop": [
+        876,
+        685,
+        1345,
+        978
+      ]
+    },
+    "sha256": "5f1eb3dd38ec03b2ca0cb9a21859d189a10382c3b232cdf5b6bc7d6d5704ba25",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "culinary-stories",
+    "title": "Culinary stories",
+    "category": "Food & restaurants",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A beautifully typeset open book turns a collection of food stories into a tactile editorial experience.",
+    "tags": [
+      "Editorial",
+      "Food"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/food-restaurants/culinary-stories.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (116).png",
+      "crop": [
+        1395,
+        685,
+        1864,
+        978
+      ]
+    },
+    "sha256": "355d3fe56ba62f96fab9da30e2cc889801616b734624d89b7179a8d796f388c6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "volcano-coffee",
+    "title": "Volcano coffee",
+    "category": "Food & restaurants",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "A dramatic volcanic landscape gives a single-origin coffee collection a sense of place.",
+    "tags": [
+      "Coffee",
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/food-restaurants/volcano-coffee.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (117).png",
+      "crop": [
+        356,
+        320,
+        825,
+        613
+      ]
+    },
+    "sha256": "6b3bec6209f92cd440d026c3e15d77d5b63970723c0a138aff3e0c0c8528c6a6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "henna-artistry",
+    "title": "Henna artistry",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Rich burgundy and olive panels frame a decorative, culturally expressive beauty homepage.",
+    "tags": [
+      "Beauty",
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/health-wellness/henna-artistry.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (117).png",
+      "crop": [
+        876,
+        320,
+        1345,
+        613
+      ]
+    },
+    "sha256": "f88bc91b4b70b5555ed4728fa55d8afd81bb061415669ecdfeaa3f3bd8e496fa",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ai-app-builder",
+    "title": "AI app builder",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A dark tiled background and a focused prompt field invite visitors to describe their next app.",
+    "tags": [
+      "AI",
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/ai-app-builder.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (117).png",
+      "crop": [
+        1395,
+        320,
+        1864,
+        613
+      ]
+    },
+    "sha256": "f9623565deecb3eda6e236635440a8dbcec0ca41d2f4998aaa490888a06954d3",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "agent-platform",
+    "title": "Agent platform",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Elegant serif typography introduces a platform for building and managing intelligent agents.",
+    "tags": [
+      "AI",
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/agent-platform.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (117).png",
+      "crop": [
+        356,
+        704,
+        825,
+        997
+      ]
+    },
+    "sha256": "e777d0bc310b374e102877ac5dea8793b5fb44e1e2accf1edf854309ec353caa",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "strength-nutrition",
+    "title": "Strength & nutrition",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Full-bleed training photography sets a strong, purposeful tone for a fitness-and-nutrition brand.",
+    "tags": [
+      "Fitness",
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/health-wellness/strength-nutrition.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (117).png",
+      "crop": [
+        876,
+        704,
+        1345,
+        997
+      ]
+    },
+    "sha256": "7820f44ea2a231e90f131357088c86ae33961ca443ab9422111e8c16985b936a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "serif-portfolio",
+    "title": "Serif portfolio",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Oversized serif lettering and a hand-drawn accent create an assured personal portfolio.",
+    "tags": [
+      "Editorial",
+      "Typography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/serif-portfolio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (117).png",
+      "crop": [
+        1395,
+        704,
+        1864,
+        997
+      ]
+    },
+    "sha256": "1bab572255d28a82b19973a682a110051b64e9638b886842bc154a228715e9d6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "managed-it",
+    "title": "Managed IT",
+    "category": "Business & services",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A friendly editorial headline and product panel make technical support feel approachable.",
+    "tags": [
+      "IT services",
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/business-services/managed-it.webp",
+    "width": 469,
+    "height": 294,
+    "source": {
+      "file": "Screenshot (118).png",
+      "crop": [
+        356,
+        213,
+        825,
+        507
+      ]
+    },
+    "sha256": "084231d177ceab6a024e5accb7648b29815655a51d9434665e67132435fb509e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "document-intelligence",
+    "title": "Document intelligence",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Technical linework and a spare headline communicate precision in document analysis.",
+    "tags": [
+      "AI",
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/document-intelligence.webp",
+    "width": 469,
+    "height": 294,
+    "source": {
+      "file": "Screenshot (118).png",
+      "crop": [
+        876,
+        213,
+        1345,
+        507
+      ]
+    },
+    "sha256": "f3beeb89a09dfb40c597ae78acddfc7d34d4ec1d591cf50af9979fbf483766b0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "document-decisions",
+    "title": "Document decisions",
+    "category": "Business & services",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Expressive serif type gives a complex document workflow a clear, confident introduction.",
+    "tags": [
+      "Editorial",
+      "Documents"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/business-services/document-decisions.webp",
+    "width": 469,
+    "height": 294,
+    "source": {
+      "file": "Screenshot (118).png",
+      "crop": [
+        356,
+        597,
+        825,
+        891
+      ]
+    },
+    "sha256": "fdb033dedf015e3dda48cbffeace38902acc466ce552f888d42353ef685da6b2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "company-knowledge",
+    "title": "Company knowledge",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "An exploded document illustration brings structure to a company-knowledge product.",
+    "tags": [
+      "Technical",
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/company-knowledge.webp",
+    "width": 469,
+    "height": 294,
+    "source": {
+      "file": "Screenshot (118).png",
+      "crop": [
+        876,
+        597,
+        1345,
+        891
+      ]
+    },
+    "sha256": "5cb7704740d92cffa510b5d7b0186e2fb4dafd1a4cf6c5d82cd4f7d5cf36bd29",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "adaptive-crm",
+    "title": "Adaptive CRM",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A crisp mint-accented landing page presents a configurable customer workspace.",
+    "tags": [
+      "CRM",
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/adaptive-crm.webp",
+    "width": 469,
+    "height": 294,
+    "source": {
+      "file": "Screenshot (118).png",
+      "crop": [
+        1395,
+        597,
+        1864,
+        891
+      ]
+    },
+    "sha256": "1b93860640297ba10e94d4eee58c98bde1e4b4739f44cd4d7a0238ea0c2e760b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "customer-data",
+    "title": "Customer data",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A technical mint data diagram anchors a focused customer-operations product page.",
+    "tags": [
+      "CRM",
+      "Data"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/customer-data.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (119).png",
+      "crop": [
+        356,
+        233,
+        825,
+        526
+      ]
+    },
+    "sha256": "1be522b0c9b9a628186632ade362c3ee951c8fd818dbe9e0394ad8cc219ea239",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "athlete-network",
+    "title": "Athlete network",
+    "category": "Education & communities",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A cloud of luminous particles creates an intriguing introduction to an athlete community.",
+    "tags": [
+      "Community",
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/education-communities/athlete-network.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (119).png",
+      "crop": [
+        876,
+        233,
+        1345,
+        526
+      ]
+    },
+    "sha256": "eb3602c1f750a4b01b114de101f88dae9ffba6d8eb86fe7c3f8cdb3be524bac1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "botanical-journal",
+    "title": "Botanical journal",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "An oversized red poppy turns a botanical editorial into a striking visual world.",
+    "tags": [
+      "Photography",
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/botanical-journal.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (119).png",
+      "crop": [
+        1395,
+        233,
+        1864,
+        526
+      ]
+    },
+    "sha256": "d76b08245ec5ecb6700e92283e163621ce74a11361ad1dfb2a71ad423951116c",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "personal-correspondence",
+    "title": "Personal correspondence",
+    "category": "Business & services",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A playful arrangement of stationery gives a correspondence service a human, tactile character.",
+    "tags": [
+      "Editorial",
+      "Illustration"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/business-services/personal-correspondence.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (119).png",
+      "crop": [
+        356,
+        617,
+        825,
+        910
+      ]
+    },
+    "sha256": "47d11714dc7e639b5305283c5e511d592af67cfb9d66c146a524cb555ba1e08e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "earth-imaging",
+    "title": "Earth imaging",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A sweeping view of Earth communicates the scale of a satellite-imaging platform.",
+    "tags": [
+      "Space",
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/earth-imaging.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (119).png",
+      "crop": [
+        876,
+        617,
+        1345,
+        910
+      ]
+    },
+    "sha256": "c10805d8164c4f6a706c83db2decc511efcab1e2b13a70431aca0bad311e3c17",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "alpine-expeditions",
+    "title": "Alpine expeditions",
+    "category": "Travel & hospitality",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A mapped mountain ridge turns an outdoor itinerary into a vivid invitation to explore.",
+    "tags": [
+      "Travel",
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/travel-hospitality/alpine-expeditions.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (119).png",
+      "crop": [
+        1395,
+        617,
+        1864,
+        910
+      ]
+    },
+    "sha256": "a79199a33d1e950531fd68b63915bea2f1dfc98196d076f272280e9996b4ead0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "sauna-club",
+    "title": "Sauna club",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Warm halftone imagery and oversized type introduce a distinctive social wellness space.",
+    "tags": [
+      "Wellness",
+      "Bold"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/health-wellness/sauna-club.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (120).png",
+      "crop": [
+        356,
+        252,
+        825,
+        545
+      ]
+    },
+    "sha256": "720511e6032b536edc5d1b4fe4ce74a815d5959850ef5964087735aa7d67d7c1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "illustration-archive",
+    "title": "Illustration archive",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Fine calligraphic type and botanical illustration give a portfolio a poetic identity.",
+    "tags": [
+      "Illustration",
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/illustration-archive.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (120).png",
+      "crop": [
+        876,
+        252,
+        1345,
+        545
+      ]
+    },
+    "sha256": "2caca3900e03321851835fe8ac128176f57a0fdbc32fd96a13030479f3e26fb5",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "finance-workspace",
+    "title": "Finance workspace",
+    "category": "Finance & fintech",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A calm sage palette and product illustration make an accounting workspace feel manageable.",
+    "tags": [
+      "Finance",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/finance-fintech/finance-workspace.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (120).png",
+      "crop": [
+        1395,
+        252,
+        1864,
+        545
+      ]
+    },
+    "sha256": "2e3bf2eda3d89b3142c3ab8938a2bdc8adb296a28451d64cfb19f1af3b1a1ae0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "support-platform",
+    "title": "Support platform",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A sculptural orbital illustration reinforces the precision of a customer-support product.",
+    "tags": [
+      "3D",
+      "Support"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/support-platform.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (120).png",
+      "crop": [
+        356,
+        636,
+        825,
+        929
+      ]
+    },
+    "sha256": "497a5c94dd3d0bbea2df3d4b8f76b4a6f0465edd8aecd781ff6b216f353492e1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "engineering-practice",
+    "title": "Engineering practice",
+    "category": "Business & services",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Technical tables and a vivid orange field give an engineering practice a clear visual system.",
+    "tags": [
+      "Engineering",
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/business-services/engineering-practice.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (120).png",
+      "crop": [
+        876,
+        636,
+        1345,
+        929
+      ]
+    },
+    "sha256": "9986d441548eb94f0d58d0c9b85c7dca01b72f776e4eabaa82856b6438d90b06",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "brand-director",
+    "title": "Brand director",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A compact editorial profile presents personal experience alongside a selection of client work.",
+    "tags": [
+      "Profile",
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/brand-director.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (120).png",
+      "crop": [
+        1395,
+        636,
+        1864,
+        929
+      ]
+    },
+    "sha256": "b0195db854e6bccc1a2795d89b17a287f1054fbc481693074a5f3baa7966589a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "full-stack-developer",
+    "title": "Full stack developer",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A warm paper layout presents a developer profile with a quiet editorial rhythm.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/full-stack-developer.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (121).png",
+      "crop": [
+        356,
+        304,
+        825,
+        597
+      ]
+    },
+    "sha256": "67cb3ba7c0cf78e1e4ec4a6057f77fb020f8f5e54c8e188bd87941fff2ef4fe3",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "desktop-portfolio",
+    "title": "Desktop portfolio",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A playful desktop-inspired portfolio arranges projects like personal objects.",
+    "tags": [
+      "Playful"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/desktop-portfolio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (121).png",
+      "crop": [
+        876,
+        304,
+        1345,
+        597
+      ]
+    },
+    "sha256": "18a72c8e29eb0e281c0b1107d2c72007c74f80445809e64440c7af61482a96b5",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "beauty-studio",
+    "title": "Beauty studio",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A dramatic portrait and violet accents give a beauty studio a polished introduction.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/health-wellness/beauty-studio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (121).png",
+      "crop": [
+        1395,
+        304,
+        1864,
+        597
+      ]
+    },
+    "sha256": "c5a6673919c77671da13bc20614e1929265f7f653c3660915c7e81f4d86b95d9",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "thoughtful-search",
+    "title": "Thoughtful search",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A minimal search product introduction puts the interface and its purpose first.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/thoughtful-search.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (121).png",
+      "crop": [
+        356,
+        688,
+        825,
+        981
+      ]
+    },
+    "sha256": "927470ef6103169fc460549bb5b0da051e9c95f23b98e50ba507ac6eeb81af05",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ai-chat-workspace",
+    "title": "AI chat workspace",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A spacious conversational interface pairs project navigation with a focused input.",
+    "tags": [
+      "AI"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/ai-chat-workspace.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (121).png",
+      "crop": [
+        876,
+        688,
+        1345,
+        981
+      ]
+    },
+    "sha256": "21b33f271bf85e2c6fb21e0fde520f278710879f12504d5febe93cf30113126e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "writing-assistant",
+    "title": "Writing assistant",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A soft blue glow draws attention to an AI writing product and its prompt.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/writing-assistant.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (121).png",
+      "crop": [
+        1395,
+        688,
+        1864,
+        981
+      ]
+    },
+    "sha256": "ae2604b095d4f894d2e4c391f8d30db14cbfbbba04b282d432461479955d8de4",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "component-building-blocks",
+    "title": "Component building blocks",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A clean component-library landing page uses modular demonstrations to explain its value.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/component-building-blocks.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (122).png",
+      "crop": [
+        356,
+        582,
+        825,
+        875
+      ]
+    },
+    "sha256": "4794ab821b5114d46f3818d1a9097e458667e9da4ba75c4b17ae0e6f00162bf1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "minimal-design-engineer",
+    "title": "Minimal design engineer",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A restrained personal page gives selected projects and experience room to breathe.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/minimal-design-engineer.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (122).png",
+      "crop": [
+        876,
+        582,
+        1345,
+        875
+      ]
+    },
+    "sha256": "60397e4580f40be0e45492950d0c5750594641bfc70068f6befc720025049be2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "invoice-and-fly",
+    "title": "Invoice and fly",
+    "category": "Finance & fintech",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "An electric orange field and a playful payment card give invoicing a lively identity.",
+    "tags": [
+      "Bold"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/finance-fintech/invoice-and-fly.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (122).png",
+      "crop": [
+        1395,
+        582,
+        1864,
+        875
+      ]
+    },
+    "sha256": "44698756431dd76a46fb012e4967482ff6fb056d0e6426d2c740eb44ab344b36",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "alder-and-tide",
+    "title": "Alder and Tide",
+    "category": "Travel & hospitality",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A sunny coastal photograph, expressive serif type and an arched frame introduce a boutique stay.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/travel-hospitality/alder-and-tide.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (123).png",
+      "crop": [
+        356,
+        217,
+        825,
+        510
+      ]
+    },
+    "sha256": "c514914e7c658b3660cc55cbf0d5b09bf0a6729aafbb0697f7dcb38dfe243dda",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "nightshift",
+    "title": "Nightshift",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "An illustrated moon and oversized condensed type give an overnight AI service a memorable voice.",
+    "tags": [
+      "Illustration"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/technology-ai/nightshift.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (123).png",
+      "crop": [
+        876,
+        217,
+        1345,
+        510
+      ]
+    },
+    "sha256": "4f1583dd00a897b9ceceb377b07eaf5f6e2e9a8db59328bf91dee45d937ea6ca",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "masterpiece-gallery",
+    "title": "Masterpiece gallery",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A fan of colorful project covers creates a tactile invitation to explore a collection.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/masterpiece-gallery.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (123).png",
+      "crop": [
+        1395,
+        217,
+        1864,
+        510
+      ]
+    },
+    "sha256": "b9437e94b69d110d308100ce6546ada4acea00c1d9cf198e54360d6bc5ae1b3a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "calm-project-board",
+    "title": "Calm project board",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A dark kanban board keeps tasks, teams and project status in one coherent workspace.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/calm-project-board.webp",
+    "width": 469,
+    "height": 291,
+    "source": {
+      "file": "Screenshot (123).png",
+      "crop": [
+        876,
+        602,
+        1345,
+        893
+      ]
+    },
+    "sha256": "34b9a29efde2c97448b93d588cc0f95066656582ea1837a4a99d5395517a6ae2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "independent-consultant",
+    "title": "Independent consultant",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A warm portrait and short promise give a solo consultant a direct, human introduction.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/independent-consultant.webp",
+    "width": 469,
+    "height": 291,
+    "source": {
+      "file": "Screenshot (123).png",
+      "crop": [
+        1395,
+        602,
+        1864,
+        893
+      ]
+    },
+    "sha256": "af16f226045a2febf2a62100c82bc9201c85888b5fe442ff39b73e2864a1f527",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "argent-studio",
+    "title": "Argent studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A chrome sculpture and a serif headline give a branding studio a refined visual identity.",
+    "tags": [
+      "3D"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/agencies-studios/argent-studio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (124).png",
+      "crop": [
+        356,
+        236,
+        825,
+        529
+      ]
+    },
+    "sha256": "768ca87eea5ad6fb744895d2db6ac7521fc792127511fb959f0cc066f2bf799e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "bunkum-illustration",
+    "title": "Bunkum illustration",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Giant yellow lettering and character illustrations turn a studio homepage into a vivid poster.",
+    "tags": [
+      "Illustration"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/agencies-studios/bunkum-illustration.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (124).png",
+      "crop": [
+        876,
+        236,
+        1345,
+        529
+      ]
+    },
+    "sha256": "50a37350528cfca4092ec8f84be028bc9d417e3dd2802036889a74aaba112575",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "inertia-motion-studio",
+    "title": "Inertia motion studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A typographic introduction uses small moving-image accents to express a motion practice.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/inertia-motion-studio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (124).png",
+      "crop": [
+        356,
+        621,
+        825,
+        914
+      ]
+    },
+    "sha256": "3bc63335617c5ef5bcbe0aef2ee1c0fbf2aeea9d1abd81283324c72b897b0fb3",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "agent-control-room",
+    "title": "Agent control room",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A technical blue control-room aesthetic presents an AI operations platform.",
+    "tags": [
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/agent-control-room.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (124).png",
+      "crop": [
+        1395,
+        621,
+        1864,
+        914
+      ]
+    },
+    "sha256": "233f7bc63def06733eb07fdc5e5c36d9b012e5632e6a50fb2768f97d05d49a57",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "honest-recommendations",
+    "title": "Honest recommendations",
+    "category": "Ecommerce & retail",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Floating product photographs surround an approachable, centered recommendation platform.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/ecommerce-retail/honest-recommendations.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (125).png",
+      "crop": [
+        356,
+        255,
+        825,
+        548
+      ]
+    },
+    "sha256": "c683150f594744ca2b6f735356d83211a8a771c23673b80476cf03fb7bb473a0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "notice-the-light",
+    "title": "Notice the light",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "An editorial headline sits among a scattered collection of character portraits.",
+    "tags": [
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/notice-the-light.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (125).png",
+      "crop": [
+        876,
+        255,
+        1345,
+        548
+      ]
+    },
+    "sha256": "3b81fc177f40924a97bf8e28bc921c40162c1221e1c284a371991c8d8570a4d1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "michael-digital-designer",
+    "title": "Michael digital designer",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A friendly portrait, playful stickers and violet accents give a designer profile personality.",
+    "tags": [
+      "Playful"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/michael-digital-designer.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (125).png",
+      "crop": [
+        1395,
+        255,
+        1864,
+        548
+      ]
+    },
+    "sha256": "7cb8651099adfb9be8daa5c11386ec455d737294f25a83b2997cc4e67cdb3235",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "mountain-workspace",
+    "title": "Mountain workspace",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "An expansive mountain landscape lends a team product a calm, aspirational atmosphere.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/mountain-workspace.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (125).png",
+      "crop": [
+        876,
+        640,
+        1345,
+        933
+      ]
+    },
+    "sha256": "817f610829571b8800af8f0c59e2487bae0d1be05f6f38d887cd86ea2698ec00",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "loud-quiet",
+    "title": "Loud Quiet",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Baroque sculpture, clouds and monumental typography create a dramatic editorial world.",
+    "tags": [
+      "Art"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/loud-quiet.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (125).png",
+      "crop": [
+        1395,
+        640,
+        1864,
+        933
+      ]
+    },
+    "sha256": "8d866e7806da3d7c3452deab40692341c3b8155727c3a25d7844a8ba8f463a05",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "grander-than-heaven",
+    "title": "Grander than heaven",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Decorative blue typography and a pink classical portrait create a distinctive type specimen.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/grander-than-heaven.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (126).png",
+      "crop": [
+        356,
+        274,
+        825,
+        567
+      ]
+    },
+    "sha256": "d05cf16fef4d30d8410bbc78107270da643d3ffa57d1bd14ede193c793777da8",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "lucia-personal-dashboard",
+    "title": "Lucia personal dashboard",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A compact personal dashboard combines a clock, music, messages and illustrated content cards.",
+    "tags": [
+      "Bento"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/lucia-personal-dashboard.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (126).png",
+      "crop": [
+        876,
+        274,
+        1345,
+        567
+      ]
+    },
+    "sha256": "adb52b118921a9b0418018bb63609bd49595da054ddd5dbf8d88a195253ea1cc",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "contractor-workspace",
+    "title": "Contractor workspace",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "A soft lavender product page introduces a contractor-focused customer workspace.",
+    "tags": [
+      "CRM"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/contractor-workspace.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (126).png",
+      "crop": [
+        1395,
+        274,
+        1864,
+        567
+      ]
+    },
+    "sha256": "e254f536a4b89f3119d15f5bbaaff0daf81bc4b811bed18253540b1235f166a6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "sakura-productivity",
+    "title": "Sakura productivity",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Cherry blossoms and a warm pink palette give a productivity platform an organic character.",
+    "tags": [
+      "Illustration"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/sakura-productivity.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (126).png",
+      "crop": [
+        356,
+        659,
+        825,
+        952
+      ]
+    },
+    "sha256": "6b357bc7e96918ecbacdb5e8c3670b2fe94d7a44b5089eb9d93a3ee2e6295036",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "kora-radio",
+    "title": "Kora radio",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Strong vertical typography and graphic album art give a radio schedule an independent editorial feel.",
+    "tags": [
+      "Editorial"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/kora-radio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (126).png",
+      "crop": [
+        876,
+        659,
+        1345,
+        952
+      ]
+    },
+    "sha256": "a6de6627a93b220ac1ee1cc3f3e5b5ea05499f130061fa5e4733037e887da310",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "orrin-automation",
+    "title": "Orrin automation",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A spare serif headline and luminous abstract visual introduce a business automation practice.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/orrin-automation.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (126).png",
+      "crop": [
+        1395,
+        659,
+        1864,
+        952
+      ]
+    },
+    "sha256": "3f5373975027085dd773bf931a15326d98bba3fa41ac62b3fca5fbedbc2c74a8",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "onward-event",
+    "title": "Onward event",
+    "category": "Education & communities",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "A patterned blue gradient and simple typography create a focused conference invitation.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/education-communities/onward-event.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (127).png",
+      "crop": [
+        356,
+        293,
+        825,
+        586
+      ]
+    },
+    "sha256": "2c34625e4e00e40cb4da8fa03b9ef1ec88b7b42e8a85d30896fb2067cd9860ca",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "build-what-comes-next",
+    "title": "Build what comes next",
+    "category": "Business & services",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A modular technical layout and orange highlights introduce a startup accelerator.",
+    "tags": [
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/business-services/build-what-comes-next.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (127).png",
+      "crop": [
+        876,
+        293,
+        1345,
+        586
+      ]
+    },
+    "sha256": "0182464db1b7cee8ec2cfcdc9bab363d9ae6c16c0c23b8934664b085df5561c2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "rio-motion-designer",
+    "title": "Rio motion designer",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Oversized serif lettering and playful labels give a motion designer a distinctive personal voice.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/portfolio-personal/rio-motion-designer.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (127).png",
+      "crop": [
+        1395,
+        293,
+        1864,
+        586
+      ]
+    },
+    "sha256": "865237961421a809ef04a7202cdb0ab5e84550e60a6011b8f4d0594fa68bfa59",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "coffee-rebrand-story",
+    "title": "Coffee rebrand story",
+    "category": "Portfolio & personal",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A concise editorial case-study introduction pairs a project story with team roles.",
+    "tags": [
+      "Editorial"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/portfolio-personal/coffee-rebrand-story.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (127).png",
+      "crop": [
+        356,
+        678,
+        825,
+        971
+      ]
+    },
+    "sha256": "a44b90f98aba8668ed21376d8c80b3c809f63c0ce837a65e80fc71caacac4eab",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "quiet-questions",
+    "title": "Quiet questions",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A spacious cream FAQ organizes common questions into a quiet accordion layout.",
+    "tags": [
+      "FAQ"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/quiet-questions.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (127).png",
+      "crop": [
+        876,
+        678,
+        1345,
+        971
+      ]
+    },
+    "sha256": "9803960c7a45eb4851799e28054e29c63490fd5f76622bc43d85a8e0931ca1d6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "colorful-visual-portfolio",
+    "title": "Colorful visual portfolio",
+    "category": "Portfolio & personal",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Bright tabs and layered typography organize a visually expressive design portfolio.",
+    "tags": [
+      "Bold"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/portfolio-personal/colorful-visual-portfolio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (127).png",
+      "crop": [
+        1395,
+        678,
+        1864,
+        971
+      ]
+    },
+    "sha256": "7e36b42373820959ab9fadd32ce17d14257898ef1ae86a42fd30913f0fce1054",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "drakon-typeface",
+    "title": "Drakon typeface",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "A dark sculptural dragon and vivid red field dramatize a display typeface.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/culture-editorial/drakon-typeface.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (128).png",
+      "crop": [
+        356,
+        462,
+        825,
+        755
+      ]
+    },
+    "sha256": "677f7ccb0eb4e23b79419978d7c8f89ca2cfa25525f0ba5abadfcd019db93a75",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "nexus-digital-studio",
+    "title": "Nexus digital studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A minimal dark hero introduces a digital studio through generous type and restrained color.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/agencies-studios/nexus-digital-studio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (128).png",
+      "crop": [
+        876,
+        462,
+        1345,
+        755
+      ]
+    },
+    "sha256": "a018493a209b6f951e5758417d83bd5365b7532052f73a03efdf9418829bca0a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "karate-academy",
+    "title": "Karate academy",
+    "category": "Health & wellness",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A clean martial-arts introduction combines an energetic red accent with a family training photograph.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/health-wellness/karate-academy.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (128).png",
+      "crop": [
+        1395,
+        462,
+        1864,
+        755
+      ]
+    },
+    "sha256": "81933ce63bea09906fd1ad5b1375f6c35aad54f14e07faa65bc577497adc2a00",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "gradient-analytics",
+    "title": "Gradient analytics",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Pastel summary cards and spacious charts organize a general analytics dashboard.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/gradient-analytics.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (129).png",
+      "crop": [
+        356,
+        231,
+        825,
+        524
+      ]
+    },
+    "sha256": "8703c6c88937611f4527c5137442e50314738aa26170d186f38e64f301a8b0b5",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "dashboard-kit",
+    "title": "Dashboard kit",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Violet metrics and carefully grouped charts create a clear administrative workspace.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/dashboard-kit.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (129).png",
+      "crop": [
+        876,
+        231,
+        1345,
+        524
+      ]
+    },
+    "sha256": "f2c770f6d0b797094c58d1803ae8f9c066d0b79c23815c29b15551299b103f83",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "horizon-sign-in",
+    "title": "Horizon sign in",
+    "category": "Forms & onboarding",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A split-screen sign-in pairs a simple form with a vivid purple product panel.",
+    "tags": [
+      "Forms"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/forms-onboarding/horizon-sign-in.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (129).png",
+      "crop": [
+        1395,
+        231,
+        1864,
+        524
+      ]
+    },
+    "sha256": "e1f72830085064ad09b083b3b5c351cf17b55cad7053c9428d80460f01b8a6da",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "illustrated-sign-in",
+    "title": "Illustrated sign in",
+    "category": "Forms & onboarding",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A security-themed illustration adds a warm visual counterpart to a simple login form.",
+    "tags": [
+      "Illustration"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/forms-onboarding/illustrated-sign-in.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (129).png",
+      "crop": [
+        1395,
+        615,
+        1864,
+        908
+      ]
+    },
+    "sha256": "d24f2b8f30da7a8670dcd0011600f251e5a2c36e726426a376386071ab07c2cf",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "mobile-app-starter",
+    "title": "Mobile app starter",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Blue geometric shapes and a phone preview explain a mobile-app development toolkit.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/mobile-app-starter.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (130).png",
+      "crop": [
+        356,
+        250,
+        825,
+        543
+      ]
+    },
+    "sha256": "896a04e1d859e0b99723e0c721806a8fc8df6b34a05848eb209a7bbfce74d4fc",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "vibe-marketing",
+    "title": "Vibe marketing",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Colorful",
+    "description": "Oversized black type and a neon portrait give a marketing agency a bold first impression.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/agencies-studios/vibe-marketing.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (130).png",
+      "crop": [
+        356,
+        635,
+        825,
+        927
+      ]
+    },
+    "sha256": "7cfb981d0eb33c92c30d2eff181a7a9f64ed354d29611a2201a8bac66075b86b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "dark-performance-dashboard",
+    "title": "Dark performance dashboard",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "A bright blue sidebar and fine-line charts present performance metrics against a dark canvas.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/dark-performance-dashboard.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (130).png",
+      "crop": [
+        876,
+        635,
+        1345,
+        927
+      ]
+    },
+    "sha256": "86c8c6a969e221d7f15b44617fb945911d7ab40df56e3473405e41ce8d3eda7b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "argon-analytics",
+    "title": "Argon analytics",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A cyan header and contrasting charts create a clear metrics dashboard.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/argon-analytics.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (130).png",
+      "crop": [
+        1395,
+        635,
+        1864,
+        927
+      ]
+    },
+    "sha256": "5ac3eb679e18c3dea3efcee09e7449847373a3ee0a51dbdf9c48b7b76034ce53",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "minimal-journal",
+    "title": "Minimal journal",
+    "category": "Culture & editorial",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A restrained text-first journal focuses on article titles and short descriptions.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/culture-editorial/minimal-journal.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (131).png",
+      "crop": [
+        356,
+        279,
+        825,
+        571
+      ]
+    },
+    "sha256": "c7c30724a1c70580919b001ddea41ba97d5c8da91289a8b86b455b5eea0b430e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "lytic-overview",
+    "title": "Lytic overview",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A clean revenue overview combines small summary metrics with a central line chart.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/lytic-overview.webp",
+    "width": 469,
+    "height": 292,
+    "source": {
+      "file": "Screenshot (131).png",
+      "crop": [
+        1395,
+        279,
+        1864,
+        571
+      ]
+    },
+    "sha256": "d9a8f47f4043a60559e6a489285bf2aa3ea91d7518c9a19968252d7ff9a3da51",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "business-analytics",
+    "title": "Business analytics",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A structured dashboard balances headline metrics with session and acquisition charts.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/business-analytics.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (131).png",
+      "crop": [
+        356,
+        663,
+        825,
+        956
+      ]
+    },
+    "sha256": "3a800a0ab8b6e51466bb3e97deebcf34dce6eb8ef3923cc43ac91afc1d50144b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "digital-product-studio",
+    "title": "Digital product studio",
+    "category": "Agencies & studios",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A confident typographic introduction presents a digital studio through clarity and generous white space.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/agencies-studios/digital-product-studio.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (131).png",
+      "crop": [
+        876,
+        663,
+        1345,
+        956
+      ]
+    },
+    "sha256": "536e4fd8ee60bdf73b30e19b6efcf1b11fcb0340b78aba067bf68cf192005197",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "acme-sales-dashboard",
+    "title": "Acme sales dashboard",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Compact sales cards and violet charts create an efficient business overview.",
+    "tags": [
+      "Dashboard"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/acme-sales-dashboard.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (131).png",
+      "crop": [
+        1395,
+        663,
+        1864,
+        956
+      ]
+    },
+    "sha256": "a8ccefc340f70958fdfa9d744a7685f89403f97a4affb70d5fa85d257aaeba99",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "artisan-marketplace",
+    "title": "Artisan marketplace",
+    "category": "Ecommerce & retail",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Warm terracotta accents and handmade product photographs create a welcoming craft marketplace.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/ecommerce-retail/artisan-marketplace.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (132).png",
+      "crop": [
+        356,
+        229,
+        825,
+        522
+      ]
+    },
+    "sha256": "8b0ff1698a857d36b3282907c0999b4c373e1f7e009bdb9f29dd6e71e6b67701",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "mainline-project-planning",
+    "title": "Mainline project planning",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A cream introduction and integrated issue board present a focused project-planning product.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/mainline-project-planning.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (132).png",
+      "crop": [
+        876,
+        229,
+        1345,
+        522
+      ]
+    },
+    "sha256": "563d6f37bea5e40d91c0947b4dda999a308345f13bf0d9317f62277579c2b9e0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "creative-resource-directory",
+    "title": "Creative resource directory",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "An organized dark directory combines category navigation with colorful resource cards.",
+    "tags": [
+      "Directory"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/creative-resource-directory.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (132).png",
+      "crop": [
+        1395,
+        229,
+        1864,
+        522
+      ]
+    },
+    "sha256": "33e5eb04f84a8d1422c99ab37a8cab9048332a849c4fa4dac706156a4d2a979e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "logo-generator",
+    "title": "Logo generator",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "Small sculptural logo samples explain an AI identity tool through visual variety.",
+    "tags": [
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/logo-generator.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (132).png",
+      "crop": [
+        356,
+        614,
+        825,
+        907
+      ]
+    },
+    "sha256": "27e4bff64bf3686eeea0fc944f0358bb75d4a5bb215c95251cca5c2533467ca7",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "travel-stash",
+    "title": "Travel stash",
+    "category": "Technology & AI",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A colorful phone preview introduces a travel-list product in a structured product layout.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/technology-ai/travel-stash.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (132).png",
+      "crop": [
+        876,
+        614,
+        1345,
+        907
+      ]
+    },
+    "sha256": "2fd85277ba61e5477ddf6a7b1f7c28586cc59c53031f196c0e29ab9e7d5de753",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "prompt-library",
+    "title": "Prompt library",
+    "category": "Dashboards & apps",
+    "kind": "Websites",
+    "tone": "Light",
+    "description": "A practical three-column workspace organizes prompts, categories and editing details.",
+    "tags": [
+      "Library"
+    ],
+    "featured": false,
+    "image": "/catalog/websites/dashboards-apps/prompt-library.webp",
+    "width": 469,
+    "height": 293,
+    "source": {
+      "file": "Screenshot (132).png",
+      "crop": [
+        1395,
+        614,
+        1864,
+        907
+      ]
+    },
+    "sha256": "fb78bbcc46e3fc6930e1a1ebda916509778a0872046d2353652805e6176bed1c",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "journey-beyond-earth",
+    "title": "Journey beyond Earth",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A glowing planetary horizon creates an immersive space-travel introduction.",
+    "tags": [
+      "Space"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/technology-ai/journey-beyond-earth.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (133).png",
+      "crop": [
+        356,
+        214,
+        825,
+        566
+      ]
+    },
+    "sha256": "7cc17b5707cfb33ce67394e01556136976f71e22fd7860a5095731e49d935d0f",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "saas-product-homepage",
+    "title": "SaaS product homepage",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A restrained dark introduction gives way to a detailed customer dashboard preview.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/saas-product-homepage.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (133).png",
+      "crop": [
+        876,
+        214,
+        1345,
+        566
+      ]
+    },
+    "sha256": "76df26b9ba180bd03657cbb3708ddc17f232df721c509a11da32822b2cb6bc6f",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ready-made-art-cards",
+    "title": "Ready made art cards",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Overlapping landscape cards create a tactile art-led introduction.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/ready-made-art-cards.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (133).png",
+      "crop": [
+        1395,
+        214,
+        1864,
+        566
+      ]
+    },
+    "sha256": "b1c6214bc8c4d5bac18d1b8a207bfa63a2e2ad4cb09ee84cfb6c03dad3924d01",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "modern-team-tools",
+    "title": "Modern team tools",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A monochrome planetary curve creates depth beneath a bold product headline.",
+    "tags": [
+      "Space"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/modern-team-tools.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (133).png",
+      "crop": [
+        356,
+        657,
+        825,
+        1009
+      ]
+    },
+    "sha256": "5a3d0a7465497b1ee99c34bf0c51ec413e30d08ce362e8ab0d2a0518c432cba6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "art-gallery-introduction",
+    "title": "Art gallery introduction",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A quiet serif introduction balances an offset arrangement of landscape cards.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/art-gallery-introduction.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (133).png",
+      "crop": [
+        876,
+        657,
+        1345,
+        1009
+      ]
+    },
+    "sha256": "fc818f5d4f37223d5c9f59f2657f896860eb2ad74d483b0d9a18dce9d8d74da4",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "nocturne-sleep-audio",
+    "title": "Nocturne sleep audio",
+    "category": "Health & wellness",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A moonlit blue atmosphere and elegant type introduce a calming sleep-audio product.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/health-wellness/nocturne-sleep-audio.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (133).png",
+      "crop": [
+        1395,
+        657,
+        1864,
+        1009
+      ]
+    },
+    "sha256": "a20ee9781a79e3a5342d606a7a36f754b7453e7a1b0cbba37014ae935897b66b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "digital-products-designer",
+    "title": "Digital products designer",
+    "category": "Portfolio & personal",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Oversized outlined type and small expressive symbols create a direct designer manifesto.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/portfolio-personal/digital-products-designer.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (134).png",
+      "crop": [
+        356,
+        225,
+        825,
+        577
+      ]
+    },
+    "sha256": "07c8dc6ba5c74b121efc60603ee25cf9cecbd37e20bf43463f58c9474e4f6fae",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "prebuilt-ui",
+    "title": "Prebuilt UI",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A warm subtle glow and a centered product headline introduce a component library.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/prebuilt-ui.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (134).png",
+      "crop": [
+        876,
+        225,
+        1345,
+        577
+      ]
+    },
+    "sha256": "6d522cbcc85b91abd75b17a0a9bdf7f431d72bc9adc50aa7666f9f7156a63152",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "minimal-fashion-hero",
+    "title": "Minimal fashion hero",
+    "category": "Ecommerce & retail",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A spare editorial list balances a clean fashion portrait in a split-screen composition.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/ecommerce-retail/minimal-fashion-hero.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (134).png",
+      "crop": [
+        1395,
+        225,
+        1864,
+        577
+      ]
+    },
+    "sha256": "3bdace2938235afda0dbb7fb51921b06d29b6813794b1f11f7f88088fdc374a1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "sustainable-solutions",
+    "title": "Sustainable solutions",
+    "category": "Business & services",
+    "kind": "Sections",
+    "tone": "Colorful",
+    "description": "Wind turbines and an ocean landscape give a clean-energy introduction a concrete sense of purpose.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/business-services/sustainable-solutions.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (134).png",
+      "crop": [
+        876,
+        668,
+        1345,
+        1019
+      ]
+    },
+    "sha256": "5f570fd1edf60695bb1195ed5a4087b959d24b24339ca025dd7feacd719a9747",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ruixen-design-systems",
+    "title": "Ruixen design systems",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A compact introduction and detailed email workspace give a design-system product practical context.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/ruixen-design-systems.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (135).png",
+      "crop": [
+        356,
+        237,
+        825,
+        589
+      ]
+    },
+    "sha256": "b2331cc702235fa1ef166ed95e8415b190cce108fb189ff9029b38641eb35ef4",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "email-campaign-builder",
+    "title": "Email campaign builder",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A simple conversion headline and a large reporting preview explain an email-marketing tool.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/email-campaign-builder.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (135).png",
+      "crop": [
+        876,
+        237,
+        1345,
+        589
+      ]
+    },
+    "sha256": "f3fc1ae9f8d1a9c0e963ab5e23c632a26166e96a64c7d92f277ed377c314bdb2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "floating-navigation",
+    "title": "Floating navigation",
+    "category": "Footers & navigation",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A rounded floating navigation bar keeps a dark introduction clean and focused.",
+    "tags": [
+      "Navigation"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/footers-navigation/floating-navigation.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (135).png",
+      "crop": [
+        1395,
+        237,
+        1864,
+        589
+      ]
+    },
+    "sha256": "d00fbc6887f6275773895402afb2fb0c6265a4b4dde08cae35c5e92fbfcee0cc",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "thoughtful-brand-studio",
+    "title": "Thoughtful brand studio",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Serif emphasis, a restrained glow and customer logos introduce a brand-design practice.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/agencies-studios/thoughtful-brand-studio.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (135).png",
+      "crop": [
+        356,
+        680,
+        825,
+        1031
+      ]
+    },
+    "sha256": "b3a604627dbdbff1d1f872ef78caa42b6d366ef311cde49031379d8c67c12838",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "interfaces-at-thought-speed",
+    "title": "Interfaces at thought speed",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A crisp two-line product promise and small social proof create a focused introduction.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/interfaces-at-thought-speed.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (135).png",
+      "crop": [
+        876,
+        680,
+        1345,
+        1031
+      ]
+    },
+    "sha256": "a6d36b0bb093e6e12ef38707f26ae1eea27651b95c186b8d752a2d1736491264",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "glass-fold",
+    "title": "Glass fold",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Luminous blue folds create a fluid, sculptural abstract backdrop.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": true,
+    "image": "/catalog/backgrounds/motion-backgrounds/glass-fold.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (135).png",
+      "crop": [
+        1395,
+        680,
+        1864,
+        1031
+      ]
+    },
+    "sha256": "3919529581c6a34148fe821704a098a4efcd828b77a90754b056e66927f4998f",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "digital-marketing-blocks",
+    "title": "Digital marketing blocks",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "An offset photo strip gives a compact marketing introduction visual texture.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/agencies-studios/digital-marketing-blocks.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (136).png",
+      "crop": [
+        356,
+        247,
+        825,
+        599
+      ]
+    },
+    "sha256": "055a5a744884e175c333711b2b87fa5219523a48fab9567ea383cf529b65cc1b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "signals-not-noise",
+    "title": "Signals not noise",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A fading dot matrix frames a strong product statement and two clear actions.",
+    "tags": [
+      "Pattern"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/signals-not-noise.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (136).png",
+      "crop": [
+        876,
+        247,
+        1345,
+        599
+      ]
+    },
+    "sha256": "0e6edff4a9aebc2027d3a56f9f356009aa54852d6bcc6dc51342ba53168e9291",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "interface-component-showcase",
+    "title": "Interface component showcase",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Layered product screens communicate a component library through its interface details.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/interface-component-showcase.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (136).png",
+      "crop": [
+        1395,
+        247,
+        1864,
+        599
+      ]
+    },
+    "sha256": "a333909e25ae0e801e3f00974908410bcb7cd9382a379a2852e008f7746a8b78",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "build-sites-that-sell",
+    "title": "Build sites that sell",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A clear headline, two actions and small social proof form a concise conversion section.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/build-sites-that-sell.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (136).png",
+      "crop": [
+        356,
+        691,
+        825,
+        1043
+      ]
+    },
+    "sha256": "bad547207b52c1661725977043a16c5b7161fb83f3ea7c650ad9013475276198",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "small-details-portfolio",
+    "title": "Small details portfolio",
+    "category": "Portfolio & personal",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A carefully organized project introduction pairs an interface preview with a concise case-study summary.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/portfolio-personal/small-details-portfolio.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (137).png",
+      "crop": [
+        356,
+        225,
+        825,
+        576
+      ]
+    },
+    "sha256": "151c7b690b9693f1bda3b54e343b9b07598f97af5ea603a3645ada07ed67b801",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "power-of-ai-agents",
+    "title": "Power of AI agents",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A soft gray gradient supports an AI product introduction and compact trust metrics.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/power-of-ai-agents.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (137).png",
+      "crop": [
+        876,
+        225,
+        1345,
+        576
+      ]
+    },
+    "sha256": "6d2889d21dd3c2fab16f93e2350448f822113ad2e84d7b4020569b9a21842a1a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "build-faster-scale",
+    "title": "Build faster scale",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Large contrasting typography sits above a developer-oriented command interface.",
+    "tags": [
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/build-faster-scale.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (137).png",
+      "crop": [
+        1395,
+        225,
+        1864,
+        576
+      ]
+    },
+    "sha256": "f2c7791dfeb6e3d255552ee98cb91e172df342bf5d27b6bfc68674f38322e7ad",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ai-engineering-agents",
+    "title": "AI engineering agents",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Desktop and mobile interface previews give an AI engineering platform a tangible product story.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/ai-engineering-agents.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (137).png",
+      "crop": [
+        356,
+        668,
+        825,
+        1019
+      ]
+    },
+    "sha256": "3b9101dff697e3980638d1b3d695a98ab2e5f263038143b9cb5ee66bede4f34b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "sea-glass-gradient",
+    "title": "Sea glass gradient",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Light",
+    "description": "A soft cyan-to-mint gradient creates a calm, airy background.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/sea-glass-gradient.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (137).png",
+      "crop": [
+        1395,
+        668,
+        1864,
+        1019
+      ]
+    },
+    "sha256": "afc9bd2c5a7490856c535d95818fcc6950915c16fb98db761a57efa63dcb5ff7",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "creative-community",
+    "title": "Creative community",
+    "category": "Culture & editorial",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A cinematic miniature landscape and oversized type create a distinctive creative-community introduction.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/culture-editorial/creative-community.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (138).png",
+      "crop": [
+        356,
+        236,
+        825,
+        587
+      ]
+    },
+    "sha256": "85585cd6833e45d2d6e570657cdbfe730f3df1f135ea6e83d72f262a9d96c7d2",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "less-is-more",
+    "title": "Less is more",
+    "category": "Portfolio & personal",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A monochrome portrait overlaps a bright yellow circle and bold editorial type.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/portfolio-personal/less-is-more.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (138).png",
+      "crop": [
+        876,
+        236,
+        1345,
+        587
+      ]
+    },
+    "sha256": "4901ba18915305baa937582d587e977ad06414581cc0a6555a2bb08d3b0b3ad5",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "violet-halo",
+    "title": "Violet halo",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A luminous violet ring gives a dark background a soft focal point.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/violet-halo.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (138).png",
+      "crop": [
+        1395,
+        236,
+        1864,
+        587
+      ]
+    },
+    "sha256": "9862528b39561ad47cb99f4fb63054d8b4cc9ee473659ef8406c79455cc92f04",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "component-collection",
+    "title": "Component collection",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A concise library introduction uses generous white space and compact social proof.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/component-collection.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (138).png",
+      "crop": [
+        356,
+        679,
+        825,
+        1030
+      ]
+    },
+    "sha256": "922277cdc4b8aace7b519446ad32e1d5833f46bd14a8e19561759006f6230111",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "chrome-lettering",
+    "title": "Chrome lettering",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Colorful",
+    "description": "Oversized polished-metal letterforms create a bold blue graphic background.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/chrome-lettering.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (138).png",
+      "crop": [
+        876,
+        679,
+        1345,
+        1030
+      ]
+    },
+    "sha256": "6181b87c7bf85f9517f4fe03685058bbecd8d148b9ca1fad5c973a91f8361421",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "blush-grain",
+    "title": "Blush grain",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Light",
+    "description": "A softly blurred blush field adds subtle texture through a fine grain.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/blush-grain.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (138).png",
+      "crop": [
+        1395,
+        679,
+        1864,
+        1030
+      ]
+    },
+    "sha256": "4c0ab45898ca7d6359f860ea9726856bfb754364d16f49c6275a07f1f562d804",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "video-content-studio",
+    "title": "Video content studio",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A curved strip of photographic covers gives a content studio an engaging introduction.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/agencies-studios/video-content-studio.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (139).png",
+      "crop": [
+        356,
+        235,
+        825,
+        587
+      ]
+    },
+    "sha256": "a25d9968ae3b29daea6986a24154ab93991a9e69c6e1f35442f1ac3ef82fd5e7",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "misty-forest",
+    "title": "Misty forest",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Colorful",
+    "description": "Tall green rock formations and drifting mist create an immersive nature backdrop.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/backgrounds/motion-backgrounds/misty-forest.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (139).png",
+      "crop": [
+        876,
+        235,
+        1345,
+        587
+      ]
+    },
+    "sha256": "cf16762f4aa3728569e9f262a3cc07fcc109c1e8617c9786dee14639c580ea16",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "prism-design",
+    "title": "Prism design",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A luminous rainbow ribbon creates a dramatic focus beneath a bold design headline.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/agencies-studios/prism-design.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (139).png",
+      "crop": [
+        1395,
+        235,
+        1864,
+        587
+      ]
+    },
+    "sha256": "fef9291d16a41754797f66ec86db04b08e34292eaf6be71572a6849013f0ac39",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "lunar-gravity",
+    "title": "Lunar gravity",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A textured moon and orbiting particles form a cinematic astronomical backdrop.",
+    "tags": [
+      "Space"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/lunar-gravity.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (139).png",
+      "crop": [
+        356,
+        678,
+        825,
+        1030
+      ]
+    },
+    "sha256": "0deee5853eefe1143b515351e3c6766ad06581f4478e06c2c3fb9a55de3172dc",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "circular-image-gallery",
+    "title": "Circular image gallery",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "An oval ring of photographic thumbnails turns a collection into a visual invitation.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/circular-image-gallery.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (139).png",
+      "crop": [
+        876,
+        678,
+        1345,
+        1030
+      ]
+    },
+    "sha256": "c1acbe35f91d64b6dac5b018328c3a2a5363ef624652e464583584af4aa7779e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "synapse-network",
+    "title": "Synapse network",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Fine cyan connections and particles create a technical network visual.",
+    "tags": [
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/synapse-network.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (139).png",
+      "crop": [
+        1395,
+        678,
+        1864,
+        1030
+      ]
+    },
+    "sha256": "f92d31526a76a93f04dd7225b2b712bbf8d4be2a7a9938b9216250db90cd80ea",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "immersive-vr",
+    "title": "Immersive VR",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Electric violet plasma frames a centered virtual-reality introduction.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/immersive-vr.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (140).png",
+      "crop": [
+        356,
+        247,
+        825,
+        599
+      ]
+    },
+    "sha256": "59984905d268aaa1d06fd58897a464a91eeb7e74652e2ceaa1fd256826b02864",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "olive-grain",
+    "title": "Olive grain",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A muted olive gradient with fine grain provides a warm atmospheric backdrop.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/olive-grain.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (140).png",
+      "crop": [
+        1395,
+        247,
+        1864,
+        599
+      ]
+    },
+    "sha256": "8103a581260d8e7061648f5a07961dbb2eb6db5723d89960fa4448b0be61d5d1",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "workflow-in-orbit",
+    "title": "Workflow in orbit",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Warm light trails and amber clouds create an energetic automation-product introduction.",
+    "tags": [
+      "Space"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/workflow-in-orbit.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (140).png",
+      "crop": [
+        356,
+        690,
+        825,
+        1042
+      ]
+    },
+    "sha256": "3a1571551cb53eec41ecc9d9421777d04fb188077698e5fe9b3225806862f928",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "form-answers-back",
+    "title": "Form answers back",
+    "category": "Architecture & interiors",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A flowing material sculpture and editorial typography introduce an independent design studio.",
+    "tags": [
+      "3D"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/architecture-interiors/form-answers-back.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (140).png",
+      "crop": [
+        1395,
+        690,
+        1864,
+        1042
+      ]
+    },
+    "sha256": "d89a9ce258834eca74b63bb5ede92525028dfe398b57b5e92800ccff266044f8",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "financial-operations",
+    "title": "Financial operations",
+    "category": "Finance & fintech",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A sky-blue backdrop gives a finance product a calm and approachable introduction.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/finance-fintech/financial-operations.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (141).png",
+      "crop": [
+        356,
+        212,
+        825,
+        564
+      ]
+    },
+    "sha256": "2423c1a188aa5b0f2bb53d406521be9ebb18f5a9d9ebbcaa0c6646f8aaa2ee26",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "social-club",
+    "title": "Social club",
+    "category": "Education & communities",
+    "kind": "Sections",
+    "tone": "Colorful",
+    "description": "Electric blue, lime accents and floating membership cards create a bold community introduction.",
+    "tags": [
+      "Bold"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/education-communities/social-club.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (141).png",
+      "crop": [
+        1395,
+        212,
+        1864,
+        564
+      ]
+    },
+    "sha256": "c56b21b8ece9f44634ce68ad75e7c6a438dcd31a98abf2d5d6020179a8e75220",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "fluid-design",
+    "title": "Fluid design",
+    "category": "Motion & backgrounds",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A reflective liquid-metal sculpture gives a dark introduction a sculptural focal point.",
+    "tags": [
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/motion-backgrounds/fluid-design.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (141).png",
+      "crop": [
+        356,
+        655,
+        825,
+        1007
+      ]
+    },
+    "sha256": "dbdd41aaafae8e1d0df88c3ac983dfe8d75684a3ba71651da2e2dbe1bb070570",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "train-anywhere",
+    "title": "Train anywhere",
+    "category": "Health & wellness",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A light fitness introduction balances clear typography with a row of activity photographs.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/health-wellness/train-anywhere.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (141).png",
+      "crop": [
+        876,
+        655,
+        1345,
+        1007
+      ]
+    },
+    "sha256": "c0b78a04512be6a3b99c9c1fa1fbc4b868dd801567a34da17c0b2b2724c5213a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "laptop-product-launch",
+    "title": "Laptop product launch",
+    "category": "Ecommerce & retail",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Stacked colorful laptops create a playful, product-focused launch composition.",
+    "tags": [
+      "Product"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/ecommerce-retail/laptop-product-launch.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (142).png",
+      "crop": [
+        356,
+        223,
+        825,
+        574
+      ]
+    },
+    "sha256": "ec466dc9cf86139b7b201b1dea6a6b377cc6a66bda044924947fa3c2b4c09e45",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "particle-sculpture",
+    "title": "Particle sculpture",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A finely textured white sculpture floats against a spare black field.",
+    "tags": [
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/particle-sculpture.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (142).png",
+      "crop": [
+        876,
+        223,
+        1345,
+        574
+      ]
+    },
+    "sha256": "2f9a100ea4ddbee47c4974ff682192377799f153896fcd290b1a2daf98880150",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "violet-dot-matrix",
+    "title": "Violet dot matrix",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A subtle violet dot grid creates a restrained technical pattern.",
+    "tags": [
+      "Pattern"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/violet-dot-matrix.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (142).png",
+      "crop": [
+        1395,
+        223,
+        1864,
+        574
+      ]
+    },
+    "sha256": "d4553a3fa9d46da267a32f9122c3dc90fcd33a82eaff206383f6cf9fc4437c7e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "better-food",
+    "title": "Better food",
+    "category": "Food & restaurants",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Floating food photographs surround a direct, friendly delivery-service headline.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/food-restaurants/better-food.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (142).png",
+      "crop": [
+        356,
+        667,
+        825,
+        1018
+      ]
+    },
+    "sha256": "22d8396e83be0d22907d1fc96d6764de205c16dfe07516d3aa3a744f401ec971",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "digital-experience-studio",
+    "title": "Digital experience studio",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Warm atmospheric photography and glass-like metrics create an expressive studio introduction.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/agencies-studios/digital-experience-studio.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (142).png",
+      "crop": [
+        876,
+        667,
+        1345,
+        1018
+      ]
+    },
+    "sha256": "31ccca023d178fbd0af099274ed596d7a589745a8ef0bc6ce5a88d805b7d54f7",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "global-testimonials",
+    "title": "Global testimonials",
+    "category": "Social proof",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A globe of customer portraits accompanies an organized review card and summary metrics.",
+    "tags": [
+      "Testimonials"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/social-proof/global-testimonials.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (142).png",
+      "crop": [
+        1395,
+        667,
+        1864,
+        1018
+      ]
+    },
+    "sha256": "42140486f086732054746fd81770bcf42b3fc1d9f05a28ebd2f0683a42f70aba",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "pastel-horizon",
+    "title": "Pastel horizon",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Light",
+    "description": "A gentle blue-to-pink gradient creates a bright, unobtrusive background.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/pastel-horizon.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (143).png",
+      "crop": [
+        356,
+        359,
+        825,
+        711
+      ]
+    },
+    "sha256": "ad92176e7b771be26ed9fb731727f47e7531436fcf8141ee8a6e4fdece4eb0a8",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "automotive-editorial",
+    "title": "Automotive editorial",
+    "category": "Ecommerce & retail",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A teal sports-car photograph and tall condensed type create a premium product introduction.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/ecommerce-retail/automotive-editorial.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (143).png",
+      "crop": [
+        876,
+        359,
+        1345,
+        711
+      ]
+    },
+    "sha256": "0c2bbc1b788de6fd73f73546d7edce12d7e7d60040de40e0be22c90b11a237ef",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ai-builder-horizon",
+    "title": "AI builder horizon",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A luminous planetary horizon frames a centered AI application prompt.",
+    "tags": [
+      "Space"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/ai-builder-horizon.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (143).png",
+      "crop": [
+        1395,
+        359,
+        1864,
+        711
+      ]
+    },
+    "sha256": "e2bdab6fdf784a24d6a20304dc0f4f793d70965c82d6783f27958b1253fea6f6",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "orbit-delivery",
+    "title": "Orbit delivery",
+    "category": "Business & services",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A colorful miniature globe and friendly serif accent introduce a delivery service with care.",
+    "tags": [
+      "3D"
+    ],
+    "featured": true,
+    "image": "/catalog/sections/business-services/orbit-delivery.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (144).png",
+      "crop": [
+        356,
+        280,
+        825,
+        632
+      ]
+    },
+    "sha256": "5e02295401573bbb1a8cbe62d4ca588da28504700e19052b74a11117b5f1ba28",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "curved-photo-gallery",
+    "title": "Curved photo gallery",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A panoramic curve of image cards brings the middle photograph into focus.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/curved-photo-gallery.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (144).png",
+      "crop": [
+        876,
+        280,
+        1345,
+        632
+      ]
+    },
+    "sha256": "a0d30270f7853d9d8b6f7516da6b7d0aac6869ade736dc66b510e02c152b7f33",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "purple-dusk",
+    "title": "Purple dusk",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Soft pink edges and a deep violet center create a moody gradient.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/purple-dusk.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (144).png",
+      "crop": [
+        1395,
+        280,
+        1864,
+        632
+      ]
+    },
+    "sha256": "6562a53aa1f80d6fbd6a7336143d0231fab9a30259f7ddeab297d09c9cc1a755",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "dark-spectrum",
+    "title": "Dark spectrum",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A nearly black backdrop reveals subtle blurred rainbow light.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/dark-spectrum.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (144).png",
+      "crop": [
+        356,
+        723,
+        825,
+        1074
+      ]
+    },
+    "sha256": "69805aaddbf7a062236629db9fdadfd9d6e2d0135d3a1c3a4a149ad4021bca76",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "coming-soon",
+    "title": "Coming soon",
+    "category": "Forms & onboarding",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A focused email form and restrained headline create a simple launch-waitlist page.",
+    "tags": [
+      "Forms"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/forms-onboarding/coming-soon.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (144).png",
+      "crop": [
+        876,
+        723,
+        1345,
+        1074
+      ]
+    },
+    "sha256": "6830bbaf959df8155a0f1b05f4c1b1a84aaf37106b75f5410034fcaf8a26f963",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "component-blocks",
+    "title": "Component blocks",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "A spare split composition pairs a clear library introduction with a geometric symbol.",
+    "tags": [
+      "Minimal"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/component-blocks.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (144).png",
+      "crop": [
+        1395,
+        723,
+        1864,
+        1074
+      ]
+    },
+    "sha256": "817239caf63b34deb6f4d454bd24a3fa7e2b93f9bf1abff57eae8f4852e72f21",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "product-collections",
+    "title": "Product collections",
+    "category": "Ecommerce & retail",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Three generous category cards organize products into simple visual collections.",
+    "tags": [
+      "Cards"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/ecommerce-retail/product-collections.webp",
+    "width": 469,
+    "height": 307,
+    "source": {
+      "file": "Screenshot (145).png",
+      "crop": [
+        356,
+        210,
+        825,
+        517
+      ]
+    },
+    "sha256": "8614fb4bf3ec556b3d95f9ed497a21f3567148c4337c9997935ab859f3975ca5",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "interactive-bubbles",
+    "title": "Interactive bubbles",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Reflective bubbles accumulate beneath a clean, centered introduction.",
+    "tags": [
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/interactive-bubbles.webp",
+    "width": 469,
+    "height": 307,
+    "source": {
+      "file": "Screenshot (145).png",
+      "crop": [
+        876,
+        210,
+        1345,
+        517
+      ]
+    },
+    "sha256": "3da9d0dd40345258ae1ee2385dc46a4ca03e39d3a139bf7959c1ed38909c586a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "wireframe-globe",
+    "title": "Wireframe globe",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Light",
+    "description": "A fine geometric wireframe globe gives a typographic introduction subtle structure.",
+    "tags": [
+      "Technical"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/wireframe-globe.webp",
+    "width": 469,
+    "height": 307,
+    "source": {
+      "file": "Screenshot (145).png",
+      "crop": [
+        1395,
+        210,
+        1864,
+        517
+      ]
+    },
+    "sha256": "dd7337cbf836726316206d9e3dd3524debb9c41800c0d20b5aa65d8db42d4983",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "hotel-booking-glow",
+    "title": "Hotel booking glow",
+    "category": "Travel & hospitality",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A flowing violet glow creates a cinematic backdrop for a booking introduction.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/travel-hospitality/hotel-booking-glow.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (145).png",
+      "crop": [
+        356,
+        609,
+        825,
+        961
+      ]
+    },
+    "sha256": "2deb558984aa3e0a2508557485392b343c08e3504c6b2cad74b84d0a06416174",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "symmetry-engine",
+    "title": "Symmetry engine",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Colorful",
+    "description": "Folded green geometry creates a vivid kaleidoscopic visual world.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/symmetry-engine.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (145).png",
+      "crop": [
+        876,
+        609,
+        1345,
+        961
+      ]
+    },
+    "sha256": "41a2d1cb213e6759a18c100114309fe1c0af9c13fa07e1882336c26cd2e9b2d9",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "spotlight-circles",
+    "title": "Spotlight circles",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Overlapping soft spotlights add quiet depth to a black background.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/spotlight-circles.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (145).png",
+      "crop": [
+        1395,
+        609,
+        1864,
+        961
+      ]
+    },
+    "sha256": "f30532065ec6b656d657f8fdf66993a64ffff415a2e597116a88bfc219b7885b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "warped-grid",
+    "title": "Warped grid",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A distorted fine-line grid and tiny blue lights create an interactive technical backdrop.",
+    "tags": [
+      "Pattern"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/warped-grid.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (146).png",
+      "crop": [
+        356,
+        245,
+        825,
+        597
+      ]
+    },
+    "sha256": "93f15b2ed0cb2b85a728d87a9435ea5d914b341f4d319d881e77e23caba8543b",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "tool-integrations",
+    "title": "Tool integrations",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Two rows of familiar app symbols support a clear integration feature statement.",
+    "tags": [
+      "Logos"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/tool-integrations.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (146).png",
+      "crop": [
+        876,
+        245,
+        1345,
+        597
+      ]
+    },
+    "sha256": "edd11613acb71e77816ab86709e6f21edfbaf0fe3113ae20713583eade2d7d31",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "animated-city-gallery",
+    "title": "Animated city gallery",
+    "category": "Galleries & media",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Floating city photographs surround a clean, centered introduction.",
+    "tags": [
+      "Gallery"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/galleries-media/animated-city-gallery.webp",
+    "width": 469,
+    "height": 352,
+    "source": {
+      "file": "Screenshot (146).png",
+      "crop": [
+        1395,
+        245,
+        1864,
+        597
+      ]
+    },
+    "sha256": "9ee832764e1704eda72e964205b0cdd43ebe52f873a52e6841a0532f92e60006",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "grain-spectrum",
+    "title": "Grain spectrum",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Luminous violet and cyan bands gain texture through dense fine grain.",
+    "tags": [
+      "Gradient"
+    ],
+    "featured": true,
+    "image": "/catalog/backgrounds/motion-backgrounds/grain-spectrum.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (146).png",
+      "crop": [
+        876,
+        689,
+        1345,
+        1040
+      ]
+    },
+    "sha256": "06593a89d00ac49531669a8ebb439fd52b1dbcb260bf5f2882a371a6a054e89e",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "comet-welcome",
+    "title": "Comet welcome",
+    "category": "Technology & AI",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Thin colorful orbital lines surround a restrained browser-download introduction.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/technology-ai/comet-welcome.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (146).png",
+      "crop": [
+        1395,
+        689,
+        1864,
+        1040
+      ]
+    },
+    "sha256": "aac3506e28a265afb0eb149ab85b89070b0b9b37cb9fb65de8982fecb3769c72",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "art-first",
+    "title": "Art first",
+    "category": "Agencies & studios",
+    "kind": "Sections",
+    "tone": "Colorful",
+    "description": "Angled black panels and oversized white type create a vivid orange studio manifesto.",
+    "tags": [
+      "Typography"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/agencies-studios/art-first.webp",
+    "width": 469,
+    "height": 297,
+    "source": {
+      "file": "Screenshot (147).png",
+      "crop": [
+        356,
+        265,
+        825,
+        562
+      ]
+    },
+    "sha256": "68e91ae44cf78c93e097e45a575dabb1de1d5a1c9b7e3af79d8f0c62e97b27d0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "isometric-process",
+    "title": "Isometric process",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "A miniature three-dimensional production scene makes a process explanation tangible.",
+    "tags": [
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/isometric-process.webp",
+    "width": 469,
+    "height": 297,
+    "source": {
+      "file": "Screenshot (147).png",
+      "crop": [
+        1395,
+        265,
+        1864,
+        562
+      ]
+    },
+    "sha256": "41de1f9665813754698d8f19bac4e5f9dcd1ac233c5ca577b1aa39443b3c9b56",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "cymatic-sculpture",
+    "title": "Cymatic sculpture",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Light",
+    "description": "A warm textured gold form gives an experimental visual a tactile, living quality.",
+    "tags": [
+      "3D"
+    ],
+    "featured": true,
+    "image": "/catalog/backgrounds/motion-backgrounds/cymatic-sculpture.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (147).png",
+      "crop": [
+        356,
+        654,
+        825,
+        1005
+      ]
+    },
+    "sha256": "29523f47d4817b989d3dfd99ba85fae7ce11b94048cddd1500fa00069661d4bb",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "pixel-portrait",
+    "title": "Pixel portrait",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "A luminous portrait built from small dots creates a distinctive digital-art background.",
+    "tags": [
+      "Illustration"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/pixel-portrait.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (147).png",
+      "crop": [
+        876,
+        654,
+        1345,
+        1005
+      ]
+    },
+    "sha256": "d3d77c8d436a144eb7f052b0fd8284c939660a6e297bcc5021221796849d0fc0",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "ai-feature-accordion",
+    "title": "AI feature accordion",
+    "category": "Features & services",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Tall expandable panels organize a set of AI capabilities beside a concise introduction.",
+    "tags": [
+      "Accordion"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/features-services/ai-feature-accordion.webp",
+    "width": 469,
+    "height": 351,
+    "source": {
+      "file": "Screenshot (147).png",
+      "crop": [
+        1395,
+        654,
+        1864,
+        1005
+      ]
+    },
+    "sha256": "602c6bf4c17e7fb39d36f852bbde2660cf3c405b864856d08469d830b962562a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "growth-insights",
+    "title": "Growth insights",
+    "category": "Dashboards & apps",
+    "kind": "Sections",
+    "tone": "Dark",
+    "description": "Luminous data panels bring a premium, focused feel to business analytics.",
+    "tags": [
+      "Data"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/dashboards-apps/growth-insights.webp",
+    "width": 287,
+    "height": 220,
+    "source": {
+      "file": "Screenshot 2026-11-18 030923.png",
+      "crop": [
+        93,
+        5,
+        380,
+        225
+      ]
+    },
+    "sha256": "e05432413917fee000afd358ce4141f7cbd701873af071ebd671c614aeffcf12",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "file-workspace",
+    "title": "File workspace",
+    "category": "Dashboards & apps",
+    "kind": "Sections",
+    "tone": "Light",
+    "description": "Layered folders and tactile depth turn a utility screen into an engaging workspace.",
+    "tags": [
+      "3D"
+    ],
+    "featured": false,
+    "image": "/catalog/sections/dashboards-apps/file-workspace.webp",
+    "width": 299,
+    "height": 217,
+    "source": {
+      "file": "Screenshot 2026-11-18 030945.png",
+      "crop": [
+        1,
+        5,
+        300,
+        222
+      ]
+    },
+    "sha256": "a910a98e5f995c428afd1930b8ddeae2e0b2c92a57e709502f4b591e27a3a40f",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "restaurant-homepage",
+    "title": "Restaurant homepage",
+    "category": "Food & restaurants",
+    "kind": "Websites",
+    "tone": "Dark",
+    "description": "Appetizing food photography and a refined menu layout set the table for discovery.",
+    "tags": [
+      "Photography"
+    ],
+    "featured": true,
+    "image": "/catalog/websites/food-restaurants/restaurant-homepage.webp",
+    "width": 294,
+    "height": 218,
+    "source": {
+      "file": "Screenshot 2026-11-18 031002.png",
+      "crop": [
+        2,
+        2,
+        296,
+        220
+      ]
+    },
+    "sha256": "3724f279b1cc21b26b21b3b156256ea7e1b34add3dee05141ef06a1ba605774a",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  },
+  {
+    "id": "motion-lines",
+    "title": "Motion lines",
+    "category": "Motion & backgrounds",
+    "kind": "Backgrounds",
+    "tone": "Dark",
+    "description": "Fine sweeping lines add movement behind a bold typographic statement.",
+    "tags": [
+      "Abstract"
+    ],
+    "featured": false,
+    "image": "/catalog/backgrounds/motion-backgrounds/motion-lines.webp",
+    "width": 349,
+    "height": 273,
+    "source": {
+      "file": "Screenshot 2026-11-18 031139.png",
+      "crop": [
+        428,
+        57,
+        777,
+        330
+      ]
+    },
+    "sha256": "259b8baad9ab6088f439535eebc75203c26579b175d85af1570bf61b9a117397",
+    "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
+  }
+]
