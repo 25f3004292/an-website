@@ -1301,19 +1301,26 @@
       "Editorial"
     ],
     "featured": true,
-    "image": "/catalog/websites/health-wellness/patient-reception.webp",
+    "image": "/catalog/websites/health-wellness/patient-reception-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (115).png",
       "crop": [
         356,
+        321,
+        825,
+        574
+      ],
+      "originalCrop": [
+        356,
         282,
         825,
         574
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "962a7d1af2cd2e92b750c30e4f20f087ff19ba6886f69f440f166888f65a5f4e",
+    "sha256": "589d9f31decddaf2f0c54f496b73c54cf22311161605f1b00575fa838ae810e3",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1328,19 +1335,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/email-workspace.webp",
+    "image": "/catalog/websites/dashboards-apps/email-workspace-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (115).png",
       "crop": [
         876,
+        321,
+        1345,
+        574
+      ],
+      "originalCrop": [
+        876,
         282,
         1345,
         574
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "3a1dbc8ed0946bd60cd77098ca7a565b4aa155c04e05abd135e4beb8489fa19b",
+    "sha256": "e4fd4206414a3105dcea1bfdbcab740df3c77746b552244a14c25a54a33f01c9",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1355,19 +1369,26 @@
       "Portfolio"
     ],
     "featured": true,
-    "image": "/catalog/websites/portfolio-personal/design-engineer.webp",
+    "image": "/catalog/websites/portfolio-personal/design-engineer-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (115).png",
       "crop": [
         1395,
+        321,
+        1864,
+        574
+      ],
+      "originalCrop": [
+        1395,
         282,
         1864,
         574
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "9a6317b21e4321e83d83117d7dec0b59d73334692bc08b913c8401d6337fcc45",
+    "sha256": "f92f70062a91ee778ad63ef1f22d319c4f608b26f62fe0705d29df50d445f3b5",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1382,19 +1403,26 @@
       "Dashboard"
     ],
     "featured": true,
-    "image": "/catalog/websites/finance-fintech/treasury-platform.webp",
+    "image": "/catalog/websites/finance-fintech/treasury-platform-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (115).png",
       "crop": [
         356,
+        705,
+        825,
+        958
+      ],
+      "originalCrop": [
+        356,
         666,
         825,
         958
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "56966b8924384ca33427288a07be6a73f4f70598687d06269dde2760f983dc79",
+    "sha256": "e5e045f828ae217a4b2ca9cb1e5dc61b9fad88c6301b759e9427d8c85ab7974b",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1409,19 +1437,26 @@
       "Community"
     ],
     "featured": false,
-    "image": "/catalog/websites/education-communities/astro-association.webp",
+    "image": "/catalog/websites/education-communities/astro-association-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (115).png",
       "crop": [
         876,
+        705,
+        1345,
+        958
+      ],
+      "originalCrop": [
+        876,
         666,
         1345,
         958
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "e6da8769e5cdba0213028e0d0b04964e377552a41ea8c665504683be862adf79",
+    "sha256": "fb7fd220fb72716a3ae6cbdcaa43b7ff98a31b9f972648c91f96920c9a4faad2",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1436,19 +1471,26 @@
       "Finance"
     ],
     "featured": true,
-    "image": "/catalog/websites/finance-fintech/savings-in-bloom.webp",
+    "image": "/catalog/websites/finance-fintech/savings-in-bloom-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (115).png",
       "crop": [
         1395,
+        705,
+        1864,
+        958
+      ],
+      "originalCrop": [
+        1395,
         666,
         1864,
         958
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "f5c850266631ac84eee053043ecb1ec23aaf663c445ecbb28a478616ddda218b",
+    "sha256": "dc95d5abbb53df87f81b58d6a76c3699dfb0b9d660d36c8871729bab70e1257f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1463,19 +1505,26 @@
       "Product design"
     ],
     "featured": false,
-    "image": "/catalog/websites/agencies-studios/product-design-bento.webp",
+    "image": "/catalog/websites/agencies-studios/product-design-bento-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (116).png",
       "crop": [
         356,
+        340,
+        825,
+        593
+      ],
+      "originalCrop": [
+        356,
         301,
         825,
         593
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "39f87431cd240a848c7b01d92be499e08144b0ecbc258a3584fc621907cbb975",
+    "sha256": "a5761c072b330f72116b6b0ff1ad14b708666ae4300512647807406c47523b4d",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1490,19 +1539,26 @@
       "Editorial"
     ],
     "featured": true,
-    "image": "/catalog/websites/culture-editorial/keepsake-albums.webp",
+    "image": "/catalog/websites/culture-editorial/keepsake-albums-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (116).png",
       "crop": [
         876,
+        340,
+        1345,
+        593
+      ],
+      "originalCrop": [
+        876,
         301,
         1345,
         593
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "b044d1d28daa229e86b3452598ab546b85f52563a9d17000412229b75a73d8c2",
+    "sha256": "68a2d436a485d2cb79bba5a781aacc111713b890074d1f923a84f686cfd86c8c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1517,19 +1573,26 @@
       "Studio"
     ],
     "featured": false,
-    "image": "/catalog/websites/agencies-studios/calm-design-studio.webp",
+    "image": "/catalog/websites/agencies-studios/calm-design-studio-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (116).png",
       "crop": [
         1395,
+        340,
+        1864,
+        593
+      ],
+      "originalCrop": [
+        1395,
         301,
         1864,
         593
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "98a4d1e2b47ed7b3c3b2e573db47af67cf27ecd328a94a1c78411f9a8cd2c6f3",
+    "sha256": "0a51f505461b2b1439f0ed3f00704f31b8659a2372b816d176f52c234ab38a6f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1544,19 +1607,26 @@
       "Products"
     ],
     "featured": true,
-    "image": "/catalog/websites/ecommerce-retail/hold-it-together.webp",
+    "image": "/catalog/websites/ecommerce-retail/hold-it-together-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (116).png",
       "crop": [
         356,
+        724,
+        825,
+        978
+      ],
+      "originalCrop": [
+        356,
         685,
         825,
         978
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "ca23975e6061287c6e66133104f9854408dc113c6dfb303533ad68db801403dd",
+    "sha256": "e88622b83dce5cae3ef808a49a10e9dce87a2c645aac4b31858eed7560cbe10c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1571,19 +1641,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/agencies-studios/forest-studio.webp",
+    "image": "/catalog/websites/agencies-studios/forest-studio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (116).png",
       "crop": [
         876,
+        724,
+        1345,
+        978
+      ],
+      "originalCrop": [
+        876,
         685,
         1345,
         978
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "5f1eb3dd38ec03b2ca0cb9a21859d189a10382c3b232cdf5b6bc7d6d5704ba25",
+    "sha256": "6a201f3aeda3fc856b17fbd9c10bc725b6de1cd4416b30ac5dd1b8905d9bb279",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1598,19 +1675,26 @@
       "Food"
     ],
     "featured": true,
-    "image": "/catalog/websites/food-restaurants/culinary-stories.webp",
+    "image": "/catalog/websites/food-restaurants/culinary-stories-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (116).png",
       "crop": [
         1395,
+        724,
+        1864,
+        978
+      ],
+      "originalCrop": [
+        1395,
         685,
         1864,
         978
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "355d3fe56ba62f96fab9da30e2cc889801616b734624d89b7179a8d796f388c6",
+    "sha256": "f2f250ba828cd0254e84810994b7ad6d3230ef6a2f415c93bc2f1304f4f5a169",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1625,19 +1709,26 @@
       "Photography"
     ],
     "featured": true,
-    "image": "/catalog/websites/food-restaurants/volcano-coffee.webp",
+    "image": "/catalog/websites/food-restaurants/volcano-coffee-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (117).png",
       "crop": [
         356,
+        359,
+        825,
+        613
+      ],
+      "originalCrop": [
+        356,
         320,
         825,
         613
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "6b3bec6209f92cd440d026c3e15d77d5b63970723c0a138aff3e0c0c8528c6a6",
+    "sha256": "bfd35991dc9b2317ba1ab406ab4c5f0fa50d2843a755f99f36ad0b520fdd07da",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1652,19 +1743,26 @@
       "Editorial"
     ],
     "featured": false,
-    "image": "/catalog/websites/health-wellness/henna-artistry.webp",
+    "image": "/catalog/websites/health-wellness/henna-artistry-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (117).png",
       "crop": [
         876,
+        359,
+        1345,
+        613
+      ],
+      "originalCrop": [
+        876,
         320,
         1345,
         613
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "f88bc91b4b70b5555ed4728fa55d8afd81bb061415669ecdfeaa3f3bd8e496fa",
+    "sha256": "4cd136ea2020e68c966ee49476d37943220b9d15873d087fbab4453effc2b60d",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1679,19 +1777,26 @@
       "Product"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/ai-app-builder.webp",
+    "image": "/catalog/websites/technology-ai/ai-app-builder-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (117).png",
       "crop": [
         1395,
+        359,
+        1864,
+        613
+      ],
+      "originalCrop": [
+        1395,
         320,
         1864,
         613
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "f9623565deecb3eda6e236635440a8dbcec0ca41d2f4998aaa490888a06954d3",
+    "sha256": "727b387d34a1183e0583f0d695635ed1cca818d8d7d39defc416b10a0f32cdad",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1706,19 +1811,26 @@
       "Editorial"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/agent-platform.webp",
+    "image": "/catalog/websites/technology-ai/agent-platform-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (117).png",
       "crop": [
         356,
+        743,
+        825,
+        997
+      ],
+      "originalCrop": [
+        356,
         704,
         825,
         997
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "e777d0bc310b374e102877ac5dea8793b5fb44e1e2accf1edf854309ec353caa",
+    "sha256": "27382e4ebd307e216f2926bc6d4a78724e8c57c5bf8fa3bacbd6741999ce15ee",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1733,19 +1845,26 @@
       "Photography"
     ],
     "featured": true,
-    "image": "/catalog/websites/health-wellness/strength-nutrition.webp",
+    "image": "/catalog/websites/health-wellness/strength-nutrition-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (117).png",
       "crop": [
         876,
+        743,
+        1345,
+        997
+      ],
+      "originalCrop": [
+        876,
         704,
         1345,
         997
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "7820f44ea2a231e90f131357088c86ae33961ca443ab9422111e8c16985b936a",
+    "sha256": "484978ecaf8e1c3408b0fe8c975221ae5f74adea580b8ad0bbf8de230a5b0154",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1760,19 +1879,26 @@
       "Typography"
     ],
     "featured": true,
-    "image": "/catalog/websites/portfolio-personal/serif-portfolio.webp",
+    "image": "/catalog/websites/portfolio-personal/serif-portfolio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (117).png",
       "crop": [
         1395,
+        743,
+        1864,
+        997
+      ],
+      "originalCrop": [
+        1395,
         704,
         1864,
         997
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "1bab572255d28a82b19973a682a110051b64e9638b886842bc154a228715e9d6",
+    "sha256": "e149bdfe91f0d3f33af01a30577a4f06f4fb72e2acb53fcd2e1e146b9da38488",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1787,19 +1913,26 @@
       "Editorial"
     ],
     "featured": false,
-    "image": "/catalog/websites/business-services/managed-it.webp",
+    "image": "/catalog/websites/business-services/managed-it-clean.webp",
     "width": 469,
-    "height": 294,
+    "height": 255,
     "source": {
       "file": "Screenshot (118).png",
       "crop": [
         356,
+        252,
+        825,
+        507
+      ],
+      "originalCrop": [
+        356,
         213,
         825,
         507
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "084231d177ceab6a024e5accb7648b29815655a51d9434665e67132435fb509e",
+    "sha256": "fd91ca829858696d5081f3ff6dd25cc4851dae5ef4c0605bf28cef4315ae4589",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1814,19 +1947,26 @@
       "Technical"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/document-intelligence.webp",
+    "image": "/catalog/websites/technology-ai/document-intelligence-clean.webp",
     "width": 469,
-    "height": 294,
+    "height": 255,
     "source": {
       "file": "Screenshot (118).png",
       "crop": [
         876,
+        252,
+        1345,
+        507
+      ],
+      "originalCrop": [
+        876,
         213,
         1345,
         507
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "f3beeb89a09dfb40c597ae78acddfc7d34d4ec1d591cf50af9979fbf483766b0",
+    "sha256": "b6e7421b7e80f29b71e18edf31785a76d0a115b33af307be014a269c312f091b",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1841,19 +1981,26 @@
       "Documents"
     ],
     "featured": false,
-    "image": "/catalog/websites/business-services/document-decisions.webp",
+    "image": "/catalog/websites/business-services/document-decisions-clean.webp",
     "width": 469,
-    "height": 294,
+    "height": 255,
     "source": {
       "file": "Screenshot (118).png",
       "crop": [
         356,
+        636,
+        825,
+        891
+      ],
+      "originalCrop": [
+        356,
         597,
         825,
         891
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "fdb033dedf015e3dda48cbffeace38902acc466ce552f888d42353ef685da6b2",
+    "sha256": "429b1772d912033d7c55f3d2f8dbad33b88844814a39461be567c30bf3131b3b",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1868,19 +2015,26 @@
       "3D"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/company-knowledge.webp",
+    "image": "/catalog/websites/technology-ai/company-knowledge-clean.webp",
     "width": 469,
-    "height": 294,
+    "height": 255,
     "source": {
       "file": "Screenshot (118).png",
       "crop": [
         876,
+        636,
+        1345,
+        891
+      ],
+      "originalCrop": [
+        876,
         597,
         1345,
         891
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "5cb7704740d92cffa510b5d7b0186e2fb4dafd1a4cf6c5d82cd4f7d5cf36bd29",
+    "sha256": "c9fbdf8071dd4e3710351f5639372388dbf0502e8969520ff86af644ab3cfe1b",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1895,19 +2049,26 @@
       "Technical"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/adaptive-crm.webp",
+    "image": "/catalog/websites/dashboards-apps/adaptive-crm-clean.webp",
     "width": 469,
-    "height": 294,
+    "height": 255,
     "source": {
       "file": "Screenshot (118).png",
       "crop": [
         1395,
+        636,
+        1864,
+        891
+      ],
+      "originalCrop": [
+        1395,
         597,
         1864,
         891
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "1b93860640297ba10e94d4eee58c98bde1e4b4739f44cd4d7a0238ea0c2e760b",
+    "sha256": "b4137e8bb977b775132abc40e29ddbfe26e954d84a0484f652a54a56a903e811",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1922,19 +2083,26 @@
       "Data"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/customer-data.webp",
-    "width": 469,
+    "image": "/catalog/websites/dashboards-apps/customer-data-clean.webp",
+    "width": 399,
     "height": 293,
     "source": {
       "file": "Screenshot (119).png",
       "crop": [
         356,
         233,
+        755,
+        526
+      ],
+      "originalCrop": [
+        356,
+        233,
         825,
         526
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "1be522b0c9b9a628186632ade362c3ee951c8fd818dbe9e0394ad8cc219ea239",
+    "sha256": "eaf3820b3ed1b47f2a48da709badb35a1979633752d145cf719b6f349a14d08b",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1949,19 +2117,26 @@
       "3D"
     ],
     "featured": false,
-    "image": "/catalog/websites/education-communities/athlete-network.webp",
+    "image": "/catalog/websites/education-communities/athlete-network-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (119).png",
       "crop": [
         876,
+        272,
+        1345,
+        526
+      ],
+      "originalCrop": [
+        876,
         233,
         1345,
         526
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "eb3602c1f750a4b01b114de101f88dae9ffba6d8eb86fe7c3f8cdb3be524bac1",
+    "sha256": "3cbab497c3b4c5e5c832c7d6d2751ab8f9986afa5a7e463e25096e21bf42e41f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -1976,19 +2151,26 @@
       "Editorial"
     ],
     "featured": true,
-    "image": "/catalog/websites/culture-editorial/botanical-journal.webp",
+    "image": "/catalog/websites/culture-editorial/botanical-journal-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (119).png",
       "crop": [
         1395,
+        272,
+        1864,
+        526
+      ],
+      "originalCrop": [
+        1395,
         233,
         1864,
         526
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "d76b08245ec5ecb6700e92283e163621ce74a11361ad1dfb2a71ad423951116c",
+    "sha256": "9998aac4268dfb996b36e18ea7d6ff5b8ca2484fc86604796f2e33d7be70c991",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2003,19 +2185,26 @@
       "Illustration"
     ],
     "featured": false,
-    "image": "/catalog/websites/business-services/personal-correspondence.webp",
+    "image": "/catalog/websites/business-services/personal-correspondence-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (119).png",
       "crop": [
         356,
+        656,
+        825,
+        910
+      ],
+      "originalCrop": [
+        356,
         617,
         825,
         910
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "47d11714dc7e639b5305283c5e511d592af67cfb9d66c146a524cb555ba1e08e",
+    "sha256": "490d46012fb2487c6a00cc5b2a9c1767b0a54ae23313f4424f4acdace7ebbf00",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2030,19 +2219,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/earth-imaging.webp",
+    "image": "/catalog/websites/technology-ai/earth-imaging-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (119).png",
       "crop": [
         876,
+        656,
+        1345,
+        910
+      ],
+      "originalCrop": [
+        876,
         617,
         1345,
         910
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "c10805d8164c4f6a706c83db2decc511efcab1e2b13a70431aca0bad311e3c17",
+    "sha256": "52fbf5092cdc4a337c649f0edca1883f451a339d34db546a461e9623d65c0627",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2057,19 +2253,26 @@
       "Photography"
     ],
     "featured": true,
-    "image": "/catalog/websites/travel-hospitality/alpine-expeditions.webp",
+    "image": "/catalog/websites/travel-hospitality/alpine-expeditions-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (119).png",
       "crop": [
         1395,
+        656,
+        1864,
+        910
+      ],
+      "originalCrop": [
+        1395,
         617,
         1864,
         910
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "a79199a33d1e950531fd68b63915bea2f1dfc98196d076f272280e9996b4ead0",
+    "sha256": "5cf5eb315db297a2531e4fd75f654971c2a68f8ebf34f9a9027c284b41020103",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2084,19 +2287,26 @@
       "Bold"
     ],
     "featured": false,
-    "image": "/catalog/websites/health-wellness/sauna-club.webp",
+    "image": "/catalog/websites/health-wellness/sauna-club-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (120).png",
       "crop": [
         356,
+        291,
+        825,
+        545
+      ],
+      "originalCrop": [
+        356,
         252,
         825,
         545
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "720511e6032b536edc5d1b4fe4ce74a815d5959850ef5964087735aa7d67d7c1",
+    "sha256": "a8a1e8d18381963df70230d09326bc03fc5d8f7071fa667ba6d5e50db8a9f7c2",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2111,19 +2321,26 @@
       "Editorial"
     ],
     "featured": true,
-    "image": "/catalog/websites/portfolio-personal/illustration-archive.webp",
+    "image": "/catalog/websites/portfolio-personal/illustration-archive-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (120).png",
       "crop": [
         876,
+        291,
+        1345,
+        545
+      ],
+      "originalCrop": [
+        876,
         252,
         1345,
         545
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "2caca3900e03321851835fe8ac128176f57a0fdbc32fd96a13030479f3e26fb5",
+    "sha256": "3f075bfcf0a10bb6b72ee4df3ffe125c215c6287fa43630b3fda4bc0ea1767ce",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2138,19 +2355,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/finance-fintech/finance-workspace.webp",
+    "image": "/catalog/websites/finance-fintech/finance-workspace-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (120).png",
       "crop": [
         1395,
+        291,
+        1864,
+        545
+      ],
+      "originalCrop": [
+        1395,
         252,
         1864,
         545
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "2e3bf2eda3d89b3142c3ab8938a2bdc8adb296a28451d64cfb19f1af3b1a1ae0",
+    "sha256": "fd0e41ba2a13ef8ede68a8ded3d33c9c224b4a6e41e2403a9478419bd086d75f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2165,19 +2389,26 @@
       "Support"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/support-platform.webp",
+    "image": "/catalog/websites/technology-ai/support-platform-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (120).png",
       "crop": [
         356,
+        675,
+        825,
+        929
+      ],
+      "originalCrop": [
+        356,
         636,
         825,
         929
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "497a5c94dd3d0bbea2df3d4b8f76b4a6f0465edd8aecd781ff6b216f353492e1",
+    "sha256": "9b6fd7927e3c25f3351d63be3a50ecf4312e945413892617b82708f3f07fa05d",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2192,19 +2423,26 @@
       "Editorial"
     ],
     "featured": false,
-    "image": "/catalog/websites/business-services/engineering-practice.webp",
-    "width": 469,
+    "image": "/catalog/websites/business-services/engineering-practice-clean.webp",
+    "width": 399,
     "height": 293,
     "source": {
       "file": "Screenshot (120).png",
       "crop": [
         876,
         636,
+        1275,
+        929
+      ],
+      "originalCrop": [
+        876,
+        636,
         1345,
         929
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "9986d441548eb94f0d58d0c9b85c7dca01b72f776e4eabaa82856b6438d90b06",
+    "sha256": "4c240c049faf341942a97d5c4c57e5dbf2937a9c769dad1728ce0fc6d0306a55",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2219,19 +2457,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/portfolio-personal/brand-director.webp",
+    "image": "/catalog/websites/portfolio-personal/brand-director-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (120).png",
       "crop": [
         1395,
+        675,
+        1864,
+        929
+      ],
+      "originalCrop": [
+        1395,
         636,
         1864,
         929
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "b0195db854e6bccc1a2795d89b17a287f1054fbc481693074a5f3baa7966589a",
+    "sha256": "a383fb4ef89de9bf0e96b0df51e498535ec75d6e35dd0a2e6bd3349b340dcd02",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2245,19 +2490,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/portfolio-personal/full-stack-developer.webp",
+    "image": "/catalog/websites/portfolio-personal/full-stack-developer-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (121).png",
       "crop": [
         356,
+        343,
+        825,
+        597
+      ],
+      "originalCrop": [
+        356,
         304,
         825,
         597
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "67cb3ba7c0cf78e1e4ec4a6057f77fb020f8f5e54c8e188bd87941fff2ef4fe3",
+    "sha256": "0de1a6cfab1a6e3fba5b51add999aec43cff2c3bd9b28a4a63f24f50eae62bb4",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2271,19 +2523,26 @@
       "Playful"
     ],
     "featured": true,
-    "image": "/catalog/websites/portfolio-personal/desktop-portfolio.webp",
+    "image": "/catalog/websites/portfolio-personal/desktop-portfolio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (121).png",
       "crop": [
         876,
+        343,
+        1345,
+        597
+      ],
+      "originalCrop": [
+        876,
         304,
         1345,
         597
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "18a72c8e29eb0e281c0b1107d2c72007c74f80445809e64440c7af61482a96b5",
+    "sha256": "1963cbaecbc2a644525101f958c384ec49bbbd10669ac5c2141b0e987f16df4a",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2297,19 +2556,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/health-wellness/beauty-studio.webp",
+    "image": "/catalog/websites/health-wellness/beauty-studio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (121).png",
       "crop": [
         1395,
+        343,
+        1864,
+        597
+      ],
+      "originalCrop": [
+        1395,
         304,
         1864,
         597
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "c5a6673919c77671da13bc20614e1929265f7f653c3660915c7e81f4d86b95d9",
+    "sha256": "cee9f3ce69fcaaa1b02c95f51ec5b489ac67b7760f034dd50ec43ad32f7ad210",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2323,19 +2589,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/thoughtful-search.webp",
+    "image": "/catalog/websites/technology-ai/thoughtful-search-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (121).png",
       "crop": [
         356,
+        727,
+        825,
+        981
+      ],
+      "originalCrop": [
+        356,
         688,
         825,
         981
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "927470ef6103169fc460549bb5b0da051e9c95f23b98e50ba507ac6eeb81af05",
+    "sha256": "9761d7161c5a4001ba7c2257414d904eb1dc4bda5183b3b40b50c92d252c3d0f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2349,19 +2622,26 @@
       "AI"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/ai-chat-workspace.webp",
+    "image": "/catalog/websites/dashboards-apps/ai-chat-workspace-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (121).png",
       "crop": [
         876,
+        727,
+        1345,
+        981
+      ],
+      "originalCrop": [
+        876,
         688,
         1345,
         981
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "21b33f271bf85e2c6fb21e0fde520f278710879f12504d5febe93cf30113126e",
+    "sha256": "aeffc48e5a94bd15c63ce9a4f5ac40f21b08fdd61da909a320f504cffe82cc6e",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2375,19 +2655,26 @@
       "Gradient"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/writing-assistant.webp",
+    "image": "/catalog/websites/technology-ai/writing-assistant-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (121).png",
       "crop": [
         1395,
+        727,
+        1864,
+        981
+      ],
+      "originalCrop": [
+        1395,
         688,
         1864,
         981
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "ae2604b095d4f894d2e4c391f8d30db14cbfbbba04b282d432461479955d8de4",
+    "sha256": "03dd912f23f6f4be92cca0c91c238afd6cf24454c54081dc98d0ab170dac6b7c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2401,19 +2688,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/component-building-blocks.webp",
+    "image": "/catalog/websites/technology-ai/component-building-blocks-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (122).png",
       "crop": [
         356,
+        621,
+        825,
+        875
+      ],
+      "originalCrop": [
+        356,
         582,
         825,
         875
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "4794ab821b5114d46f3818d1a9097e458667e9da4ba75c4b17ae0e6f00162bf1",
+    "sha256": "6463e26ccb1541e179954c97a0ed16c2f5aab963fa61919d3d8d00e1996854c0",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2427,19 +2721,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/portfolio-personal/minimal-design-engineer.webp",
+    "image": "/catalog/websites/portfolio-personal/minimal-design-engineer-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (122).png",
       "crop": [
         876,
+        621,
+        1345,
+        875
+      ],
+      "originalCrop": [
+        876,
         582,
         1345,
         875
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "60397e4580f40be0e45492950d0c5750594641bfc70068f6befc720025049be2",
+    "sha256": "b57a85701e3a388db3f85515266710a1099b374a01f556223ce5fb39388814eb",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2453,19 +2754,26 @@
       "Bold"
     ],
     "featured": true,
-    "image": "/catalog/websites/finance-fintech/invoice-and-fly.webp",
-    "width": 469,
+    "image": "/catalog/websites/finance-fintech/invoice-and-fly-clean.webp",
+    "width": 399,
     "height": 293,
     "source": {
       "file": "Screenshot (122).png",
       "crop": [
         1395,
         582,
+        1794,
+        875
+      ],
+      "originalCrop": [
+        1395,
+        582,
         1864,
         875
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "44698756431dd76a46fb012e4967482ff6fb056d0e6426d2c740eb44ab344b36",
+    "sha256": "8bb242be2a2b055bf89b88245c6b79be5eae0f99cd3909ae0d5087d70c4e727e",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2479,19 +2787,26 @@
       "Photography"
     ],
     "featured": true,
-    "image": "/catalog/websites/travel-hospitality/alder-and-tide.webp",
+    "image": "/catalog/websites/travel-hospitality/alder-and-tide-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (123).png",
       "crop": [
         356,
+        256,
+        825,
+        510
+      ],
+      "originalCrop": [
+        356,
         217,
         825,
         510
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "c514914e7c658b3660cc55cbf0d5b09bf0a6729aafbb0697f7dcb38dfe243dda",
+    "sha256": "84703b1af1d36c2916d493e3553ff386a0c45a9f320d877ea99a8f8d5374899e",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2505,19 +2820,26 @@
       "Illustration"
     ],
     "featured": true,
-    "image": "/catalog/websites/technology-ai/nightshift.webp",
-    "width": 469,
+    "image": "/catalog/websites/technology-ai/nightshift-clean.webp",
+    "width": 399,
     "height": 293,
     "source": {
       "file": "Screenshot (123).png",
       "crop": [
         876,
         217,
+        1275,
+        510
+      ],
+      "originalCrop": [
+        876,
+        217,
         1345,
         510
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "4f1583dd00a897b9ceceb377b07eaf5f6e2e9a8db59328bf91dee45d937ea6ca",
+    "sha256": "7cb04779c0eb221ce34e3861e4e7ffcbe3fa76d16654374fe0b09d84fb148103",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2531,19 +2853,26 @@
       "Gallery"
     ],
     "featured": false,
-    "image": "/catalog/sections/galleries-media/masterpiece-gallery.webp",
+    "image": "/catalog/sections/galleries-media/masterpiece-gallery-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (123).png",
       "crop": [
         1395,
+        256,
+        1864,
+        510
+      ],
+      "originalCrop": [
+        1395,
         217,
         1864,
         510
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "b9437e94b69d110d308100ce6546ada4acea00c1d9cf198e54360d6bc5ae1b3a",
+    "sha256": "4412e545e6e1224294bbe5cecdff80b41ffed2b1160e28622985abed1607fbbe",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2557,19 +2886,26 @@
       "Product"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/calm-project-board.webp",
-    "width": 469,
+    "image": "/catalog/websites/dashboards-apps/calm-project-board-clean.webp",
+    "width": 399,
     "height": 291,
     "source": {
       "file": "Screenshot (123).png",
       "crop": [
         876,
         602,
+        1275,
+        893
+      ],
+      "originalCrop": [
+        876,
+        602,
         1345,
         893
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "34b9a29efde2c97448b93d588cc0f95066656582ea1837a4a99d5395517a6ae2",
+    "sha256": "ba8b8ee9b701741a9032f1dada2d33e0d41c5578c3cc9fb6f74acf3d7492ad84",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2583,19 +2919,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/portfolio-personal/independent-consultant.webp",
+    "image": "/catalog/websites/portfolio-personal/independent-consultant-clean.webp",
     "width": 469,
-    "height": 291,
+    "height": 252,
     "source": {
       "file": "Screenshot (123).png",
       "crop": [
         1395,
+        641,
+        1864,
+        893
+      ],
+      "originalCrop": [
+        1395,
         602,
         1864,
         893
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "af16f226045a2febf2a62100c82bc9201c85888b5fe442ff39b73e2864a1f527",
+    "sha256": "033c40f979147e46546fc0898fb743acf58b4a74bbb363c537287e082d3a1b44",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2609,19 +2952,26 @@
       "3D"
     ],
     "featured": true,
-    "image": "/catalog/websites/agencies-studios/argent-studio.webp",
+    "image": "/catalog/websites/agencies-studios/argent-studio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (124).png",
       "crop": [
         356,
+        275,
+        825,
+        529
+      ],
+      "originalCrop": [
+        356,
         236,
         825,
         529
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "768ca87eea5ad6fb744895d2db6ac7521fc792127511fb959f0cc066f2bf799e",
+    "sha256": "1262ef18cf572e5abc332c352c161ab2c266a5ee29695ddd3e8f63f517509100",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2635,19 +2985,26 @@
       "Illustration"
     ],
     "featured": true,
-    "image": "/catalog/websites/agencies-studios/bunkum-illustration.webp",
-    "width": 469,
+    "image": "/catalog/websites/agencies-studios/bunkum-illustration-clean.webp",
+    "width": 399,
     "height": 293,
     "source": {
       "file": "Screenshot (124).png",
       "crop": [
         876,
         236,
+        1275,
+        529
+      ],
+      "originalCrop": [
+        876,
+        236,
         1345,
         529
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "50a37350528cfca4092ec8f84be028bc9d417e3dd2802036889a74aaba112575",
+    "sha256": "1efaae18c315a62fd46696227a3fa9a4c71f5998315668669cf9b3611352868e",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2661,19 +3018,26 @@
       "Typography"
     ],
     "featured": false,
-    "image": "/catalog/websites/agencies-studios/inertia-motion-studio.webp",
+    "image": "/catalog/websites/agencies-studios/inertia-motion-studio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (124).png",
       "crop": [
         356,
+        660,
+        825,
+        914
+      ],
+      "originalCrop": [
+        356,
         621,
         825,
         914
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "3bc63335617c5ef5bcbe0aef2ee1c0fbf2aeea9d1abd81283324c72b897b0fb3",
+    "sha256": "50efa9d24dd8b57d4f87dfefddc154205b3d9eb1dc671cc88c8058a996461f0f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2687,19 +3051,26 @@
       "Technical"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/agent-control-room.webp",
+    "image": "/catalog/websites/technology-ai/agent-control-room-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (124).png",
       "crop": [
         1395,
+        660,
+        1864,
+        914
+      ],
+      "originalCrop": [
+        1395,
         621,
         1864,
         914
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "233f7bc63def06733eb07fdc5e5c36d9b012e5632e6a50fb2768f97d05d49a57",
+    "sha256": "73e8d150e4fdae1de18ddbccdb2755b26241514c05c310d8e43f9a21298a37fe",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2713,19 +3084,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/ecommerce-retail/honest-recommendations.webp",
+    "image": "/catalog/websites/ecommerce-retail/honest-recommendations-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (125).png",
       "crop": [
         356,
+        294,
+        825,
+        548
+      ],
+      "originalCrop": [
+        356,
         255,
         825,
         548
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "c683150f594744ca2b6f735356d83211a8a771c23673b80476cf03fb7bb473a0",
+    "sha256": "556ca7bf15cfa058ccc169c39e50ebd9d9caf9ddcab0f7b0c6481ae6e00cd6a8",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2739,19 +3117,26 @@
       "Editorial"
     ],
     "featured": true,
-    "image": "/catalog/websites/portfolio-personal/notice-the-light.webp",
+    "image": "/catalog/websites/portfolio-personal/notice-the-light-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (125).png",
       "crop": [
         876,
+        294,
+        1345,
+        548
+      ],
+      "originalCrop": [
+        876,
         255,
         1345,
         548
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "3b81fc177f40924a97bf8e28bc921c40162c1221e1c284a371991c8d8570a4d1",
+    "sha256": "611eb3d6f226f135b8004e23e1c4f4feeb79ab70f40f6705e98a8e675d8f37c0",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2765,19 +3150,26 @@
       "Playful"
     ],
     "featured": false,
-    "image": "/catalog/websites/portfolio-personal/michael-digital-designer.webp",
+    "image": "/catalog/websites/portfolio-personal/michael-digital-designer-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (125).png",
       "crop": [
         1395,
+        294,
+        1864,
+        548
+      ],
+      "originalCrop": [
+        1395,
         255,
         1864,
         548
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "7cb8651099adfb9be8daa5c11386ec455d737294f25a83b2997cc4e67cdb3235",
+    "sha256": "426f0416c474503f09100119db171d231a85ff8455b28a52f6b3c46852121b66",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2791,19 +3183,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/mountain-workspace.webp",
+    "image": "/catalog/websites/technology-ai/mountain-workspace-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (125).png",
       "crop": [
         876,
+        679,
+        1345,
+        933
+      ],
+      "originalCrop": [
+        876,
         640,
         1345,
         933
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "817f610829571b8800af8f0c59e2487bae0d1be05f6f38d887cd86ea2698ec00",
+    "sha256": "ac44a10bf378bf1c74a8c01be9754427d213717690754922c3dc0e5b93f1400c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2817,19 +3216,26 @@
       "Art"
     ],
     "featured": true,
-    "image": "/catalog/websites/culture-editorial/loud-quiet.webp",
+    "image": "/catalog/websites/culture-editorial/loud-quiet-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (125).png",
       "crop": [
         1395,
+        679,
+        1864,
+        933
+      ],
+      "originalCrop": [
+        1395,
         640,
         1864,
         933
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "8d866e7806da3d7c3452deab40692341c3b8155727c3a25d7844a8ba8f463a05",
+    "sha256": "f387775893a75c83fa3e9a4ab56dc496b4ac0f498def2986ada735d5f5730d05",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2843,19 +3249,26 @@
       "Typography"
     ],
     "featured": true,
-    "image": "/catalog/websites/culture-editorial/grander-than-heaven.webp",
+    "image": "/catalog/websites/culture-editorial/grander-than-heaven-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (126).png",
       "crop": [
         356,
+        313,
+        825,
+        567
+      ],
+      "originalCrop": [
+        356,
         274,
         825,
         567
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "d05cf16fef4d30d8410bbc78107270da643d3ffa57d1bd14ede193c793777da8",
+    "sha256": "93c341827d1061a3321e487f168115dbf4607b3294c22d27e0348892aee0e0ec",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2869,19 +3282,26 @@
       "Bento"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/lucia-personal-dashboard.webp",
+    "image": "/catalog/websites/dashboards-apps/lucia-personal-dashboard-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (126).png",
       "crop": [
         876,
+        313,
+        1345,
+        567
+      ],
+      "originalCrop": [
+        876,
         274,
         1345,
         567
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "adb52b118921a9b0418018bb63609bd49595da054ddd5dbf8d88a195253ea1cc",
+    "sha256": "72266e307edfd6ee3a5195802d01e8745f0ae826ebe1b17abbf58fee439c083f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2895,19 +3315,26 @@
       "CRM"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/contractor-workspace.webp",
+    "image": "/catalog/websites/dashboards-apps/contractor-workspace-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (126).png",
       "crop": [
         1395,
+        313,
+        1864,
+        567
+      ],
+      "originalCrop": [
+        1395,
         274,
         1864,
         567
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "e254f536a4b89f3119d15f5bbaaff0daf81bc4b811bed18253540b1235f166a6",
+    "sha256": "cb37d44bb869938c0ee4ca981db56de2766386647693360457a103c819e4795c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2921,19 +3348,26 @@
       "Illustration"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/sakura-productivity.webp",
+    "image": "/catalog/websites/technology-ai/sakura-productivity-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (126).png",
       "crop": [
         356,
+        698,
+        825,
+        952
+      ],
+      "originalCrop": [
+        356,
         659,
         825,
         952
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "6b357bc7e96918ecbacdb5e8c3670b2fe94d7a44b5089eb9d93a3ee2e6295036",
+    "sha256": "7a15e42b803a4fa0199f25ef153e066e3ad1f691d8470e820a6a1d64b050c0b2",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2947,19 +3381,26 @@
       "Editorial"
     ],
     "featured": true,
-    "image": "/catalog/websites/culture-editorial/kora-radio.webp",
+    "image": "/catalog/websites/culture-editorial/kora-radio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (126).png",
       "crop": [
         876,
+        698,
+        1345,
+        952
+      ],
+      "originalCrop": [
+        876,
         659,
         1345,
         952
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "a6de6627a93b220ac1ee1cc3f3e5b5ea05499f130061fa5e4733037e887da310",
+    "sha256": "cc908e5b2373a8374641fac1e05d59526d30a6015a0e4c3b8b199c9f8b43c981",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2973,19 +3414,26 @@
       "Gradient"
     ],
     "featured": false,
-    "image": "/catalog/websites/agencies-studios/orrin-automation.webp",
+    "image": "/catalog/websites/agencies-studios/orrin-automation-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (126).png",
       "crop": [
         1395,
+        698,
+        1864,
+        952
+      ],
+      "originalCrop": [
+        1395,
         659,
         1864,
         952
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "3f5373975027085dd773bf931a15326d98bba3fa41ac62b3fca5fbedbc2c74a8",
+    "sha256": "55e1012869b985560fd3c6bba1ac07921347af004ddd326b5bc9fbd59c81c52f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -2999,19 +3447,26 @@
       "Gradient"
     ],
     "featured": false,
-    "image": "/catalog/websites/education-communities/onward-event.webp",
+    "image": "/catalog/websites/education-communities/onward-event-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (127).png",
       "crop": [
         356,
+        332,
+        825,
+        586
+      ],
+      "originalCrop": [
+        356,
         293,
         825,
         586
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "2c34625e4e00e40cb4da8fa03b9ef1ec88b7b42e8a85d30896fb2067cd9860ca",
+    "sha256": "6c8215098730f0dda869258248b6b0c8bc687002946a83d0312856c298bf63d3",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3025,19 +3480,26 @@
       "Technical"
     ],
     "featured": false,
-    "image": "/catalog/websites/business-services/build-what-comes-next.webp",
+    "image": "/catalog/websites/business-services/build-what-comes-next-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (127).png",
       "crop": [
         876,
+        332,
+        1345,
+        586
+      ],
+      "originalCrop": [
+        876,
         293,
         1345,
         586
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "0182464db1b7cee8ec2cfcdc9bab363d9ae6c16c0c23b8934664b085df5561c2",
+    "sha256": "775a3c155fd80b9a9252c4ac707f3af7ecdd62e0eea9462280bbbcf17337d875",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3051,19 +3513,26 @@
       "Typography"
     ],
     "featured": true,
-    "image": "/catalog/websites/portfolio-personal/rio-motion-designer.webp",
+    "image": "/catalog/websites/portfolio-personal/rio-motion-designer-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (127).png",
       "crop": [
         1395,
+        332,
+        1864,
+        586
+      ],
+      "originalCrop": [
+        1395,
         293,
         1864,
         586
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "865237961421a809ef04a7202cdb0ab5e84550e60a6011b8f4d0594fa68bfa59",
+    "sha256": "3c8eec1cb605b090fa4c72806ebff9049b5bddfb4bfbf6426177b03e3b6f9dd9",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3077,19 +3546,26 @@
       "Editorial"
     ],
     "featured": false,
-    "image": "/catalog/sections/portfolio-personal/coffee-rebrand-story.webp",
+    "image": "/catalog/sections/portfolio-personal/coffee-rebrand-story-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (127).png",
       "crop": [
         356,
+        717,
+        825,
+        971
+      ],
+      "originalCrop": [
+        356,
         678,
         825,
         971
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "a44b90f98aba8668ed21376d8c80b3c809f63c0ce837a65e80fc71caacac4eab",
+    "sha256": "6e2d8ac124b85cfc386a346e19aa8c89a54f66dfd04e1b473a67b1849267a966",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3103,19 +3579,26 @@
       "FAQ"
     ],
     "featured": false,
-    "image": "/catalog/sections/features-services/quiet-questions.webp",
+    "image": "/catalog/sections/features-services/quiet-questions-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (127).png",
       "crop": [
         876,
+        717,
+        1345,
+        971
+      ],
+      "originalCrop": [
+        876,
         678,
         1345,
         971
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "9803960c7a45eb4851799e28054e29c63490fd5f76622bc43d85a8e0931ca1d6",
+    "sha256": "b78d332b99b5471e6fde4ad6f0dbb39cebe89f9c0262b048ee19b7c6cfedcd51",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3129,19 +3612,26 @@
       "Bold"
     ],
     "featured": false,
-    "image": "/catalog/websites/portfolio-personal/colorful-visual-portfolio.webp",
+    "image": "/catalog/websites/portfolio-personal/colorful-visual-portfolio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (127).png",
       "crop": [
         1395,
+        717,
+        1864,
+        971
+      ],
+      "originalCrop": [
+        1395,
         678,
         1864,
         971
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "7e36b42373820959ab9fadd32ce17d14257898ef1ae86a42fd30913f0fce1054",
+    "sha256": "6f3e0d5229aaa4370ac214deaa012aa3ae595821f8c6b29ff1aa48f86bf06857",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3155,19 +3645,26 @@
       "Typography"
     ],
     "featured": true,
-    "image": "/catalog/websites/culture-editorial/drakon-typeface.webp",
+    "image": "/catalog/websites/culture-editorial/drakon-typeface-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (128).png",
       "crop": [
         356,
+        501,
+        825,
+        755
+      ],
+      "originalCrop": [
+        356,
         462,
         825,
         755
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "677f7ccb0eb4e23b79419978d7c8f89ca2cfa25525f0ba5abadfcd019db93a75",
+    "sha256": "b67f5743f1548d7d60068f118789bd9fd6ef3f189ffefba427e37ba0e59e37b4",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3181,19 +3678,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/agencies-studios/nexus-digital-studio.webp",
+    "image": "/catalog/websites/agencies-studios/nexus-digital-studio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (128).png",
       "crop": [
         876,
+        501,
+        1345,
+        755
+      ],
+      "originalCrop": [
+        876,
         462,
         1345,
         755
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "a018493a209b6f951e5758417d83bd5365b7532052f73a03efdf9418829bca0a",
+    "sha256": "7e618415736bbc50c4f17e2b8282c58d0669cd15fb68832a0d0a11d09b83c9d0",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3207,19 +3711,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/health-wellness/karate-academy.webp",
+    "image": "/catalog/websites/health-wellness/karate-academy-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (128).png",
       "crop": [
         1395,
+        501,
+        1864,
+        755
+      ],
+      "originalCrop": [
+        1395,
         462,
         1864,
         755
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "81933ce63bea09906fd1ad5b1375f6c35aad54f14e07faa65bc577497adc2a00",
+    "sha256": "1837cc925483b43b41846dc47f77f7c5ded0b15ce8e0d101a8c5842d05f79aab",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3233,19 +3744,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/gradient-analytics.webp",
+    "image": "/catalog/websites/dashboards-apps/gradient-analytics-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (129).png",
       "crop": [
         356,
+        270,
+        825,
+        524
+      ],
+      "originalCrop": [
+        356,
         231,
         825,
         524
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "8703c6c88937611f4527c5137442e50314738aa26170d186f38e64f301a8b0b5",
+    "sha256": "a5930024197645e8a13ac62c64edb03d99b15dbe54801eb263768e1a2b5e697e",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3259,19 +3777,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/dashboard-kit.webp",
+    "image": "/catalog/websites/dashboards-apps/dashboard-kit-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (129).png",
       "crop": [
         876,
+        270,
+        1345,
+        524
+      ],
+      "originalCrop": [
+        876,
         231,
         1345,
         524
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "f2c770f6d0b797094c58d1803ae8f9c066d0b79c23815c29b15551299b103f83",
+    "sha256": "4a08d9369eaccd0899def5d357f931dec09ec8c85142821cd6238008580b34a4",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3285,19 +3810,26 @@
       "Forms"
     ],
     "featured": false,
-    "image": "/catalog/sections/forms-onboarding/horizon-sign-in.webp",
+    "image": "/catalog/sections/forms-onboarding/horizon-sign-in-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (129).png",
       "crop": [
         1395,
+        270,
+        1864,
+        524
+      ],
+      "originalCrop": [
+        1395,
         231,
         1864,
         524
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "e1f72830085064ad09b083b3b5c351cf17b55cad7053c9428d80460f01b8a6da",
+    "sha256": "075b23fc847711c88559819a1d39676ae1f64cc055048eb8086cdfa696dbdfe3",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3311,19 +3843,26 @@
       "Illustration"
     ],
     "featured": false,
-    "image": "/catalog/sections/forms-onboarding/illustrated-sign-in.webp",
+    "image": "/catalog/sections/forms-onboarding/illustrated-sign-in-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (129).png",
       "crop": [
         1395,
+        654,
+        1864,
+        908
+      ],
+      "originalCrop": [
+        1395,
         615,
         1864,
         908
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "d24f2b8f30da7a8670dcd0011600f251e5a2c36e726426a376386071ab07c2cf",
+    "sha256": "af129b11793b4dc01427cf7ab7d88032867dd79775021d40bc8ce019b1c5ac31",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3337,19 +3876,26 @@
       "Product"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/mobile-app-starter.webp",
+    "image": "/catalog/websites/technology-ai/mobile-app-starter-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (130).png",
       "crop": [
         356,
+        289,
+        825,
+        543
+      ],
+      "originalCrop": [
+        356,
         250,
         825,
         543
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "896a04e1d859e0b99723e0c721806a8fc8df6b34a05848eb209a7bbfce74d4fc",
+    "sha256": "4afc3066e7236f3fe8c5f9b84a69bcddcad888406b4bed7144a0a011e6c3b41c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3363,19 +3909,26 @@
       "Photography"
     ],
     "featured": true,
-    "image": "/catalog/websites/agencies-studios/vibe-marketing.webp",
+    "image": "/catalog/websites/agencies-studios/vibe-marketing-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (130).png",
       "crop": [
         356,
+        674,
+        825,
+        927
+      ],
+      "originalCrop": [
+        356,
         635,
         825,
         927
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "7cfb981d0eb33c92c30d2eff181a7a9f64ed354d29611a2201a8bac66075b86b",
+    "sha256": "d1064e5f712e1c56225f196d16a67e74919053caa008cbb1ba593e32029dbd89",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3389,19 +3942,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/dark-performance-dashboard.webp",
+    "image": "/catalog/websites/dashboards-apps/dark-performance-dashboard-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (130).png",
       "crop": [
         876,
+        674,
+        1345,
+        927
+      ],
+      "originalCrop": [
+        876,
         635,
         1345,
         927
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "86c8c6a969e221d7f15b44617fb945911d7ab40df56e3473405e41ce8d3eda7b",
+    "sha256": "a50ffe9938b195c11b405e83a6fb0054561534ce7179e1a0a1b6a3c9e680f139",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3415,19 +3975,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/argon-analytics.webp",
+    "image": "/catalog/websites/dashboards-apps/argon-analytics-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (130).png",
       "crop": [
         1395,
+        674,
+        1864,
+        927
+      ],
+      "originalCrop": [
+        1395,
         635,
         1864,
         927
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "5ac3eb679e18c3dea3efcee09e7449847373a3ee0a51dbdf9c48b7b76034ce53",
+    "sha256": "f40f1e6c22b820ea696268ce6878cf0e495fc4c8856156949b503a84458c3913",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3441,19 +4008,26 @@
       "Minimal"
     ],
     "featured": false,
-    "image": "/catalog/websites/culture-editorial/minimal-journal.webp",
+    "image": "/catalog/websites/culture-editorial/minimal-journal-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (131).png",
       "crop": [
         356,
+        318,
+        825,
+        571
+      ],
+      "originalCrop": [
+        356,
         279,
         825,
         571
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "c7c30724a1c70580919b001ddea41ba97d5c8da91289a8b86b455b5eea0b430e",
+    "sha256": "5d0b8094746320be1ebfae92d90f589e7be59074c046f1a91ab49b7edc11352f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3467,19 +4041,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/lytic-overview.webp",
+    "image": "/catalog/websites/dashboards-apps/lytic-overview-clean.webp",
     "width": 469,
-    "height": 292,
+    "height": 253,
     "source": {
       "file": "Screenshot (131).png",
       "crop": [
         1395,
+        318,
+        1864,
+        571
+      ],
+      "originalCrop": [
+        1395,
         279,
         1864,
         571
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "d9a8f47f4043a60559e6a489285bf2aa3ea91d7518c9a19968252d7ff9a3da51",
+    "sha256": "2c294ff87351ed9a7295fe5d7635c1cb0eca65610f802fba16dd19bb08ae5281",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3493,19 +4074,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/business-analytics.webp",
+    "image": "/catalog/websites/dashboards-apps/business-analytics-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (131).png",
       "crop": [
         356,
+        702,
+        825,
+        956
+      ],
+      "originalCrop": [
+        356,
         663,
         825,
         956
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "3a800a0ab8b6e51466bb3e97deebcf34dce6eb8ef3923cc43ac91afc1d50144b",
+    "sha256": "3b5ff608fbe9c83b36b973a82775a216bc2ebf3641f98557766b0aac63eb502a",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3519,19 +4107,26 @@
       "Minimal"
     ],
     "featured": true,
-    "image": "/catalog/websites/agencies-studios/digital-product-studio.webp",
+    "image": "/catalog/websites/agencies-studios/digital-product-studio-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (131).png",
       "crop": [
         876,
+        702,
+        1345,
+        956
+      ],
+      "originalCrop": [
+        876,
         663,
         1345,
         956
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "536e4fd8ee60bdf73b30e19b6efcf1b11fcb0340b78aba067bf68cf192005197",
+    "sha256": "aea0b5a7836a0ccab1ff5e02af8d1b684b34fe782df8a7170091594e45d94013",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3545,19 +4140,26 @@
       "Dashboard"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/acme-sales-dashboard.webp",
+    "image": "/catalog/websites/dashboards-apps/acme-sales-dashboard-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (131).png",
       "crop": [
         1395,
+        702,
+        1864,
+        956
+      ],
+      "originalCrop": [
+        1395,
         663,
         1864,
         956
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "a8ccefc340f70958fdfa9d744a7685f89403f97a4affb70d5fa85d257aaeba99",
+    "sha256": "e15b9a0d238783a519e49013bedf24a3ad65daa5a2e9af0a4a85a3641808d83d",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3571,19 +4173,26 @@
       "Photography"
     ],
     "featured": false,
-    "image": "/catalog/websites/ecommerce-retail/artisan-marketplace.webp",
+    "image": "/catalog/websites/ecommerce-retail/artisan-marketplace-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (132).png",
       "crop": [
         356,
+        268,
+        825,
+        522
+      ],
+      "originalCrop": [
+        356,
         229,
         825,
         522
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "8b0ff1698a857d36b3282907c0999b4c373e1f7e009bdb9f29dd6e71e6b67701",
+    "sha256": "a9752840aac9ce8607604f3bce852d2ef5bb8c4c215ad6e4acdc15a929cee83f",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3597,19 +4206,26 @@
       "Product"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/mainline-project-planning.webp",
+    "image": "/catalog/websites/technology-ai/mainline-project-planning-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (132).png",
       "crop": [
         876,
+        268,
+        1345,
+        522
+      ],
+      "originalCrop": [
+        876,
         229,
         1345,
         522
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "563d6f37bea5e40d91c0947b4dda999a308345f13bf0d9317f62277579c2b9e0",
+    "sha256": "9f43d6f8bbcdf64a84898d36f89ad8af9fd633a04366ddae486066f1841fa17a",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3623,19 +4239,26 @@
       "Directory"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/creative-resource-directory.webp",
+    "image": "/catalog/websites/dashboards-apps/creative-resource-directory-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (132).png",
       "crop": [
         1395,
+        268,
+        1864,
+        522
+      ],
+      "originalCrop": [
+        1395,
         229,
         1864,
         522
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "33e5eb04f84a8d1422c99ab37a8cab9048332a849c4fa4dac706156a4d2a979e",
+    "sha256": "289bd6537805ee86d52d6d12f8942ad37e35f504e65b01b0e91ccafc80175c84",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3649,19 +4272,26 @@
       "3D"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/logo-generator.webp",
+    "image": "/catalog/websites/technology-ai/logo-generator-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (132).png",
       "crop": [
         356,
+        653,
+        825,
+        907
+      ],
+      "originalCrop": [
+        356,
         614,
         825,
         907
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "27e4bff64bf3686eeea0fc944f0358bb75d4a5bb215c95251cca5c2533467ca7",
+    "sha256": "d4ba24971af3f89cd1984c009f15e04d3b7f6ab8bafe4c550e79506b6ef30e5c",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3675,19 +4305,26 @@
       "Product"
     ],
     "featured": false,
-    "image": "/catalog/websites/technology-ai/travel-stash.webp",
+    "image": "/catalog/websites/technology-ai/travel-stash-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (132).png",
       "crop": [
         876,
+        653,
+        1345,
+        907
+      ],
+      "originalCrop": [
+        876,
         614,
         1345,
         907
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "2fd85277ba61e5477ddf6a7b1f7c28586cc59c53031f196c0e29ab9e7d5de753",
+    "sha256": "36398fbd618aff370a3779a55a95a6465c3bcc49de178de2baa565c03fe7a7bc",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {
@@ -3701,19 +4338,26 @@
       "Library"
     ],
     "featured": false,
-    "image": "/catalog/websites/dashboards-apps/prompt-library.webp",
+    "image": "/catalog/websites/dashboards-apps/prompt-library-clean.webp",
     "width": 469,
-    "height": 293,
+    "height": 254,
     "source": {
       "file": "Screenshot (132).png",
       "crop": [
         1395,
+        653,
+        1864,
+        907
+      ],
+      "originalCrop": [
+        1395,
         614,
         1864,
         907
-      ]
+      ],
+      "edit": "Gallery Free badge excluded by re-cropping from the original screenshot."
     },
-    "sha256": "fb78bbcc46e3fc6930e1a1ebda916509778a0872046d2353652805e6176bed1c",
+    "sha256": "c96646a0a82d929a396d966a7f87d0fb53fd32564451064f6078fa1001656a88",
     "licenseStatus": "User-supplied reference; source license to be checked before implementing the original template."
   },
   {

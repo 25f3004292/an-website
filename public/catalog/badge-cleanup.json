@@ -1,0 +1,1566 @@
+[
+  {
+    "id": "patient-reception",
+    "oldImage": "/catalog/websites/health-wellness/patient-reception.webp",
+    "originalCrop": [
+      356,
+      282,
+      825,
+      574
+    ],
+    "crop": [
+      356,
+      321,
+      825,
+      574
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "email-workspace",
+    "oldImage": "/catalog/websites/dashboards-apps/email-workspace.webp",
+    "originalCrop": [
+      876,
+      282,
+      1345,
+      574
+    ],
+    "crop": [
+      876,
+      321,
+      1345,
+      574
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "design-engineer",
+    "oldImage": "/catalog/websites/portfolio-personal/design-engineer.webp",
+    "originalCrop": [
+      1395,
+      282,
+      1864,
+      574
+    ],
+    "crop": [
+      1395,
+      321,
+      1864,
+      574
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "treasury-platform",
+    "oldImage": "/catalog/websites/finance-fintech/treasury-platform.webp",
+    "originalCrop": [
+      356,
+      666,
+      825,
+      958
+    ],
+    "crop": [
+      356,
+      705,
+      825,
+      958
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "astro-association",
+    "oldImage": "/catalog/websites/education-communities/astro-association.webp",
+    "originalCrop": [
+      876,
+      666,
+      1345,
+      958
+    ],
+    "crop": [
+      876,
+      705,
+      1345,
+      958
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "savings-in-bloom",
+    "oldImage": "/catalog/websites/finance-fintech/savings-in-bloom.webp",
+    "originalCrop": [
+      1395,
+      666,
+      1864,
+      958
+    ],
+    "crop": [
+      1395,
+      705,
+      1864,
+      958
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "product-design-bento",
+    "oldImage": "/catalog/websites/agencies-studios/product-design-bento.webp",
+    "originalCrop": [
+      356,
+      301,
+      825,
+      593
+    ],
+    "crop": [
+      356,
+      340,
+      825,
+      593
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "keepsake-albums",
+    "oldImage": "/catalog/websites/culture-editorial/keepsake-albums.webp",
+    "originalCrop": [
+      876,
+      301,
+      1345,
+      593
+    ],
+    "crop": [
+      876,
+      340,
+      1345,
+      593
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "calm-design-studio",
+    "oldImage": "/catalog/websites/agencies-studios/calm-design-studio.webp",
+    "originalCrop": [
+      1395,
+      301,
+      1864,
+      593
+    ],
+    "crop": [
+      1395,
+      340,
+      1864,
+      593
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "hold-it-together",
+    "oldImage": "/catalog/websites/ecommerce-retail/hold-it-together.webp",
+    "originalCrop": [
+      356,
+      685,
+      825,
+      978
+    ],
+    "crop": [
+      356,
+      724,
+      825,
+      978
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "forest-studio",
+    "oldImage": "/catalog/websites/agencies-studios/forest-studio.webp",
+    "originalCrop": [
+      876,
+      685,
+      1345,
+      978
+    ],
+    "crop": [
+      876,
+      724,
+      1345,
+      978
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "culinary-stories",
+    "oldImage": "/catalog/websites/food-restaurants/culinary-stories.webp",
+    "originalCrop": [
+      1395,
+      685,
+      1864,
+      978
+    ],
+    "crop": [
+      1395,
+      724,
+      1864,
+      978
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "volcano-coffee",
+    "oldImage": "/catalog/websites/food-restaurants/volcano-coffee.webp",
+    "originalCrop": [
+      356,
+      320,
+      825,
+      613
+    ],
+    "crop": [
+      356,
+      359,
+      825,
+      613
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "henna-artistry",
+    "oldImage": "/catalog/websites/health-wellness/henna-artistry.webp",
+    "originalCrop": [
+      876,
+      320,
+      1345,
+      613
+    ],
+    "crop": [
+      876,
+      359,
+      1345,
+      613
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "ai-app-builder",
+    "oldImage": "/catalog/websites/technology-ai/ai-app-builder.webp",
+    "originalCrop": [
+      1395,
+      320,
+      1864,
+      613
+    ],
+    "crop": [
+      1395,
+      359,
+      1864,
+      613
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "agent-platform",
+    "oldImage": "/catalog/websites/technology-ai/agent-platform.webp",
+    "originalCrop": [
+      356,
+      704,
+      825,
+      997
+    ],
+    "crop": [
+      356,
+      743,
+      825,
+      997
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "strength-nutrition",
+    "oldImage": "/catalog/websites/health-wellness/strength-nutrition.webp",
+    "originalCrop": [
+      876,
+      704,
+      1345,
+      997
+    ],
+    "crop": [
+      876,
+      743,
+      1345,
+      997
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "serif-portfolio",
+    "oldImage": "/catalog/websites/portfolio-personal/serif-portfolio.webp",
+    "originalCrop": [
+      1395,
+      704,
+      1864,
+      997
+    ],
+    "crop": [
+      1395,
+      743,
+      1864,
+      997
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "managed-it",
+    "oldImage": "/catalog/websites/business-services/managed-it.webp",
+    "originalCrop": [
+      356,
+      213,
+      825,
+      507
+    ],
+    "crop": [
+      356,
+      252,
+      825,
+      507
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "document-intelligence",
+    "oldImage": "/catalog/websites/technology-ai/document-intelligence.webp",
+    "originalCrop": [
+      876,
+      213,
+      1345,
+      507
+    ],
+    "crop": [
+      876,
+      252,
+      1345,
+      507
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "document-decisions",
+    "oldImage": "/catalog/websites/business-services/document-decisions.webp",
+    "originalCrop": [
+      356,
+      597,
+      825,
+      891
+    ],
+    "crop": [
+      356,
+      636,
+      825,
+      891
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "company-knowledge",
+    "oldImage": "/catalog/websites/technology-ai/company-knowledge.webp",
+    "originalCrop": [
+      876,
+      597,
+      1345,
+      891
+    ],
+    "crop": [
+      876,
+      636,
+      1345,
+      891
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "adaptive-crm",
+    "oldImage": "/catalog/websites/dashboards-apps/adaptive-crm.webp",
+    "originalCrop": [
+      1395,
+      597,
+      1864,
+      891
+    ],
+    "crop": [
+      1395,
+      636,
+      1864,
+      891
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "customer-data",
+    "oldImage": "/catalog/websites/dashboards-apps/customer-data.webp",
+    "originalCrop": [
+      356,
+      233,
+      825,
+      526
+    ],
+    "crop": [
+      356,
+      233,
+      755,
+      526
+    ],
+    "method": "right-edge crop"
+  },
+  {
+    "id": "athlete-network",
+    "oldImage": "/catalog/websites/education-communities/athlete-network.webp",
+    "originalCrop": [
+      876,
+      233,
+      1345,
+      526
+    ],
+    "crop": [
+      876,
+      272,
+      1345,
+      526
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "botanical-journal",
+    "oldImage": "/catalog/websites/culture-editorial/botanical-journal.webp",
+    "originalCrop": [
+      1395,
+      233,
+      1864,
+      526
+    ],
+    "crop": [
+      1395,
+      272,
+      1864,
+      526
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "personal-correspondence",
+    "oldImage": "/catalog/websites/business-services/personal-correspondence.webp",
+    "originalCrop": [
+      356,
+      617,
+      825,
+      910
+    ],
+    "crop": [
+      356,
+      656,
+      825,
+      910
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "earth-imaging",
+    "oldImage": "/catalog/websites/technology-ai/earth-imaging.webp",
+    "originalCrop": [
+      876,
+      617,
+      1345,
+      910
+    ],
+    "crop": [
+      876,
+      656,
+      1345,
+      910
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "alpine-expeditions",
+    "oldImage": "/catalog/websites/travel-hospitality/alpine-expeditions.webp",
+    "originalCrop": [
+      1395,
+      617,
+      1864,
+      910
+    ],
+    "crop": [
+      1395,
+      656,
+      1864,
+      910
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "sauna-club",
+    "oldImage": "/catalog/websites/health-wellness/sauna-club.webp",
+    "originalCrop": [
+      356,
+      252,
+      825,
+      545
+    ],
+    "crop": [
+      356,
+      291,
+      825,
+      545
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "illustration-archive",
+    "oldImage": "/catalog/websites/portfolio-personal/illustration-archive.webp",
+    "originalCrop": [
+      876,
+      252,
+      1345,
+      545
+    ],
+    "crop": [
+      876,
+      291,
+      1345,
+      545
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "finance-workspace",
+    "oldImage": "/catalog/websites/finance-fintech/finance-workspace.webp",
+    "originalCrop": [
+      1395,
+      252,
+      1864,
+      545
+    ],
+    "crop": [
+      1395,
+      291,
+      1864,
+      545
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "support-platform",
+    "oldImage": "/catalog/websites/technology-ai/support-platform.webp",
+    "originalCrop": [
+      356,
+      636,
+      825,
+      929
+    ],
+    "crop": [
+      356,
+      675,
+      825,
+      929
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "engineering-practice",
+    "oldImage": "/catalog/websites/business-services/engineering-practice.webp",
+    "originalCrop": [
+      876,
+      636,
+      1345,
+      929
+    ],
+    "crop": [
+      876,
+      636,
+      1275,
+      929
+    ],
+    "method": "right-edge crop"
+  },
+  {
+    "id": "brand-director",
+    "oldImage": "/catalog/websites/portfolio-personal/brand-director.webp",
+    "originalCrop": [
+      1395,
+      636,
+      1864,
+      929
+    ],
+    "crop": [
+      1395,
+      675,
+      1864,
+      929
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "full-stack-developer",
+    "oldImage": "/catalog/websites/portfolio-personal/full-stack-developer.webp",
+    "originalCrop": [
+      356,
+      304,
+      825,
+      597
+    ],
+    "crop": [
+      356,
+      343,
+      825,
+      597
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "desktop-portfolio",
+    "oldImage": "/catalog/websites/portfolio-personal/desktop-portfolio.webp",
+    "originalCrop": [
+      876,
+      304,
+      1345,
+      597
+    ],
+    "crop": [
+      876,
+      343,
+      1345,
+      597
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "beauty-studio",
+    "oldImage": "/catalog/websites/health-wellness/beauty-studio.webp",
+    "originalCrop": [
+      1395,
+      304,
+      1864,
+      597
+    ],
+    "crop": [
+      1395,
+      343,
+      1864,
+      597
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "thoughtful-search",
+    "oldImage": "/catalog/websites/technology-ai/thoughtful-search.webp",
+    "originalCrop": [
+      356,
+      688,
+      825,
+      981
+    ],
+    "crop": [
+      356,
+      727,
+      825,
+      981
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "ai-chat-workspace",
+    "oldImage": "/catalog/websites/dashboards-apps/ai-chat-workspace.webp",
+    "originalCrop": [
+      876,
+      688,
+      1345,
+      981
+    ],
+    "crop": [
+      876,
+      727,
+      1345,
+      981
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "writing-assistant",
+    "oldImage": "/catalog/websites/technology-ai/writing-assistant.webp",
+    "originalCrop": [
+      1395,
+      688,
+      1864,
+      981
+    ],
+    "crop": [
+      1395,
+      727,
+      1864,
+      981
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "component-building-blocks",
+    "oldImage": "/catalog/websites/technology-ai/component-building-blocks.webp",
+    "originalCrop": [
+      356,
+      582,
+      825,
+      875
+    ],
+    "crop": [
+      356,
+      621,
+      825,
+      875
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "minimal-design-engineer",
+    "oldImage": "/catalog/websites/portfolio-personal/minimal-design-engineer.webp",
+    "originalCrop": [
+      876,
+      582,
+      1345,
+      875
+    ],
+    "crop": [
+      876,
+      621,
+      1345,
+      875
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "invoice-and-fly",
+    "oldImage": "/catalog/websites/finance-fintech/invoice-and-fly.webp",
+    "originalCrop": [
+      1395,
+      582,
+      1864,
+      875
+    ],
+    "crop": [
+      1395,
+      582,
+      1794,
+      875
+    ],
+    "method": "right-edge crop"
+  },
+  {
+    "id": "alder-and-tide",
+    "oldImage": "/catalog/websites/travel-hospitality/alder-and-tide.webp",
+    "originalCrop": [
+      356,
+      217,
+      825,
+      510
+    ],
+    "crop": [
+      356,
+      256,
+      825,
+      510
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "nightshift",
+    "oldImage": "/catalog/websites/technology-ai/nightshift.webp",
+    "originalCrop": [
+      876,
+      217,
+      1345,
+      510
+    ],
+    "crop": [
+      876,
+      217,
+      1275,
+      510
+    ],
+    "method": "right-edge crop"
+  },
+  {
+    "id": "masterpiece-gallery",
+    "oldImage": "/catalog/sections/galleries-media/masterpiece-gallery.webp",
+    "originalCrop": [
+      1395,
+      217,
+      1864,
+      510
+    ],
+    "crop": [
+      1395,
+      256,
+      1864,
+      510
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "calm-project-board",
+    "oldImage": "/catalog/websites/dashboards-apps/calm-project-board.webp",
+    "originalCrop": [
+      876,
+      602,
+      1345,
+      893
+    ],
+    "crop": [
+      876,
+      602,
+      1275,
+      893
+    ],
+    "method": "right-edge crop"
+  },
+  {
+    "id": "independent-consultant",
+    "oldImage": "/catalog/websites/portfolio-personal/independent-consultant.webp",
+    "originalCrop": [
+      1395,
+      602,
+      1864,
+      893
+    ],
+    "crop": [
+      1395,
+      641,
+      1864,
+      893
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "argent-studio",
+    "oldImage": "/catalog/websites/agencies-studios/argent-studio.webp",
+    "originalCrop": [
+      356,
+      236,
+      825,
+      529
+    ],
+    "crop": [
+      356,
+      275,
+      825,
+      529
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "bunkum-illustration",
+    "oldImage": "/catalog/websites/agencies-studios/bunkum-illustration.webp",
+    "originalCrop": [
+      876,
+      236,
+      1345,
+      529
+    ],
+    "crop": [
+      876,
+      236,
+      1275,
+      529
+    ],
+    "method": "right-edge crop"
+  },
+  {
+    "id": "inertia-motion-studio",
+    "oldImage": "/catalog/websites/agencies-studios/inertia-motion-studio.webp",
+    "originalCrop": [
+      356,
+      621,
+      825,
+      914
+    ],
+    "crop": [
+      356,
+      660,
+      825,
+      914
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "agent-control-room",
+    "oldImage": "/catalog/websites/technology-ai/agent-control-room.webp",
+    "originalCrop": [
+      1395,
+      621,
+      1864,
+      914
+    ],
+    "crop": [
+      1395,
+      660,
+      1864,
+      914
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "honest-recommendations",
+    "oldImage": "/catalog/websites/ecommerce-retail/honest-recommendations.webp",
+    "originalCrop": [
+      356,
+      255,
+      825,
+      548
+    ],
+    "crop": [
+      356,
+      294,
+      825,
+      548
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "notice-the-light",
+    "oldImage": "/catalog/websites/portfolio-personal/notice-the-light.webp",
+    "originalCrop": [
+      876,
+      255,
+      1345,
+      548
+    ],
+    "crop": [
+      876,
+      294,
+      1345,
+      548
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "michael-digital-designer",
+    "oldImage": "/catalog/websites/portfolio-personal/michael-digital-designer.webp",
+    "originalCrop": [
+      1395,
+      255,
+      1864,
+      548
+    ],
+    "crop": [
+      1395,
+      294,
+      1864,
+      548
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "mountain-workspace",
+    "oldImage": "/catalog/websites/technology-ai/mountain-workspace.webp",
+    "originalCrop": [
+      876,
+      640,
+      1345,
+      933
+    ],
+    "crop": [
+      876,
+      679,
+      1345,
+      933
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "loud-quiet",
+    "oldImage": "/catalog/websites/culture-editorial/loud-quiet.webp",
+    "originalCrop": [
+      1395,
+      640,
+      1864,
+      933
+    ],
+    "crop": [
+      1395,
+      679,
+      1864,
+      933
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "grander-than-heaven",
+    "oldImage": "/catalog/websites/culture-editorial/grander-than-heaven.webp",
+    "originalCrop": [
+      356,
+      274,
+      825,
+      567
+    ],
+    "crop": [
+      356,
+      313,
+      825,
+      567
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "lucia-personal-dashboard",
+    "oldImage": "/catalog/websites/dashboards-apps/lucia-personal-dashboard.webp",
+    "originalCrop": [
+      876,
+      274,
+      1345,
+      567
+    ],
+    "crop": [
+      876,
+      313,
+      1345,
+      567
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "contractor-workspace",
+    "oldImage": "/catalog/websites/dashboards-apps/contractor-workspace.webp",
+    "originalCrop": [
+      1395,
+      274,
+      1864,
+      567
+    ],
+    "crop": [
+      1395,
+      313,
+      1864,
+      567
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "sakura-productivity",
+    "oldImage": "/catalog/websites/technology-ai/sakura-productivity.webp",
+    "originalCrop": [
+      356,
+      659,
+      825,
+      952
+    ],
+    "crop": [
+      356,
+      698,
+      825,
+      952
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "kora-radio",
+    "oldImage": "/catalog/websites/culture-editorial/kora-radio.webp",
+    "originalCrop": [
+      876,
+      659,
+      1345,
+      952
+    ],
+    "crop": [
+      876,
+      698,
+      1345,
+      952
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "orrin-automation",
+    "oldImage": "/catalog/websites/agencies-studios/orrin-automation.webp",
+    "originalCrop": [
+      1395,
+      659,
+      1864,
+      952
+    ],
+    "crop": [
+      1395,
+      698,
+      1864,
+      952
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "onward-event",
+    "oldImage": "/catalog/websites/education-communities/onward-event.webp",
+    "originalCrop": [
+      356,
+      293,
+      825,
+      586
+    ],
+    "crop": [
+      356,
+      332,
+      825,
+      586
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "build-what-comes-next",
+    "oldImage": "/catalog/websites/business-services/build-what-comes-next.webp",
+    "originalCrop": [
+      876,
+      293,
+      1345,
+      586
+    ],
+    "crop": [
+      876,
+      332,
+      1345,
+      586
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "rio-motion-designer",
+    "oldImage": "/catalog/websites/portfolio-personal/rio-motion-designer.webp",
+    "originalCrop": [
+      1395,
+      293,
+      1864,
+      586
+    ],
+    "crop": [
+      1395,
+      332,
+      1864,
+      586
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "coffee-rebrand-story",
+    "oldImage": "/catalog/sections/portfolio-personal/coffee-rebrand-story.webp",
+    "originalCrop": [
+      356,
+      678,
+      825,
+      971
+    ],
+    "crop": [
+      356,
+      717,
+      825,
+      971
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "quiet-questions",
+    "oldImage": "/catalog/sections/features-services/quiet-questions.webp",
+    "originalCrop": [
+      876,
+      678,
+      1345,
+      971
+    ],
+    "crop": [
+      876,
+      717,
+      1345,
+      971
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "colorful-visual-portfolio",
+    "oldImage": "/catalog/websites/portfolio-personal/colorful-visual-portfolio.webp",
+    "originalCrop": [
+      1395,
+      678,
+      1864,
+      971
+    ],
+    "crop": [
+      1395,
+      717,
+      1864,
+      971
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "drakon-typeface",
+    "oldImage": "/catalog/websites/culture-editorial/drakon-typeface.webp",
+    "originalCrop": [
+      356,
+      462,
+      825,
+      755
+    ],
+    "crop": [
+      356,
+      501,
+      825,
+      755
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "nexus-digital-studio",
+    "oldImage": "/catalog/websites/agencies-studios/nexus-digital-studio.webp",
+    "originalCrop": [
+      876,
+      462,
+      1345,
+      755
+    ],
+    "crop": [
+      876,
+      501,
+      1345,
+      755
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "karate-academy",
+    "oldImage": "/catalog/websites/health-wellness/karate-academy.webp",
+    "originalCrop": [
+      1395,
+      462,
+      1864,
+      755
+    ],
+    "crop": [
+      1395,
+      501,
+      1864,
+      755
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "gradient-analytics",
+    "oldImage": "/catalog/websites/dashboards-apps/gradient-analytics.webp",
+    "originalCrop": [
+      356,
+      231,
+      825,
+      524
+    ],
+    "crop": [
+      356,
+      270,
+      825,
+      524
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "dashboard-kit",
+    "oldImage": "/catalog/websites/dashboards-apps/dashboard-kit.webp",
+    "originalCrop": [
+      876,
+      231,
+      1345,
+      524
+    ],
+    "crop": [
+      876,
+      270,
+      1345,
+      524
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "horizon-sign-in",
+    "oldImage": "/catalog/sections/forms-onboarding/horizon-sign-in.webp",
+    "originalCrop": [
+      1395,
+      231,
+      1864,
+      524
+    ],
+    "crop": [
+      1395,
+      270,
+      1864,
+      524
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "illustrated-sign-in",
+    "oldImage": "/catalog/sections/forms-onboarding/illustrated-sign-in.webp",
+    "originalCrop": [
+      1395,
+      615,
+      1864,
+      908
+    ],
+    "crop": [
+      1395,
+      654,
+      1864,
+      908
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "mobile-app-starter",
+    "oldImage": "/catalog/websites/technology-ai/mobile-app-starter.webp",
+    "originalCrop": [
+      356,
+      250,
+      825,
+      543
+    ],
+    "crop": [
+      356,
+      289,
+      825,
+      543
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "vibe-marketing",
+    "oldImage": "/catalog/websites/agencies-studios/vibe-marketing.webp",
+    "originalCrop": [
+      356,
+      635,
+      825,
+      927
+    ],
+    "crop": [
+      356,
+      674,
+      825,
+      927
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "dark-performance-dashboard",
+    "oldImage": "/catalog/websites/dashboards-apps/dark-performance-dashboard.webp",
+    "originalCrop": [
+      876,
+      635,
+      1345,
+      927
+    ],
+    "crop": [
+      876,
+      674,
+      1345,
+      927
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "argon-analytics",
+    "oldImage": "/catalog/websites/dashboards-apps/argon-analytics.webp",
+    "originalCrop": [
+      1395,
+      635,
+      1864,
+      927
+    ],
+    "crop": [
+      1395,
+      674,
+      1864,
+      927
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "minimal-journal",
+    "oldImage": "/catalog/websites/culture-editorial/minimal-journal.webp",
+    "originalCrop": [
+      356,
+      279,
+      825,
+      571
+    ],
+    "crop": [
+      356,
+      318,
+      825,
+      571
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "lytic-overview",
+    "oldImage": "/catalog/websites/dashboards-apps/lytic-overview.webp",
+    "originalCrop": [
+      1395,
+      279,
+      1864,
+      571
+    ],
+    "crop": [
+      1395,
+      318,
+      1864,
+      571
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "business-analytics",
+    "oldImage": "/catalog/websites/dashboards-apps/business-analytics.webp",
+    "originalCrop": [
+      356,
+      663,
+      825,
+      956
+    ],
+    "crop": [
+      356,
+      702,
+      825,
+      956
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "digital-product-studio",
+    "oldImage": "/catalog/websites/agencies-studios/digital-product-studio.webp",
+    "originalCrop": [
+      876,
+      663,
+      1345,
+      956
+    ],
+    "crop": [
+      876,
+      702,
+      1345,
+      956
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "acme-sales-dashboard",
+    "oldImage": "/catalog/websites/dashboards-apps/acme-sales-dashboard.webp",
+    "originalCrop": [
+      1395,
+      663,
+      1864,
+      956
+    ],
+    "crop": [
+      1395,
+      702,
+      1864,
+      956
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "artisan-marketplace",
+    "oldImage": "/catalog/websites/ecommerce-retail/artisan-marketplace.webp",
+    "originalCrop": [
+      356,
+      229,
+      825,
+      522
+    ],
+    "crop": [
+      356,
+      268,
+      825,
+      522
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "mainline-project-planning",
+    "oldImage": "/catalog/websites/technology-ai/mainline-project-planning.webp",
+    "originalCrop": [
+      876,
+      229,
+      1345,
+      522
+    ],
+    "crop": [
+      876,
+      268,
+      1345,
+      522
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "creative-resource-directory",
+    "oldImage": "/catalog/websites/dashboards-apps/creative-resource-directory.webp",
+    "originalCrop": [
+      1395,
+      229,
+      1864,
+      522
+    ],
+    "crop": [
+      1395,
+      268,
+      1864,
+      522
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "logo-generator",
+    "oldImage": "/catalog/websites/technology-ai/logo-generator.webp",
+    "originalCrop": [
+      356,
+      614,
+      825,
+      907
+    ],
+    "crop": [
+      356,
+      653,
+      825,
+      907
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "travel-stash",
+    "oldImage": "/catalog/websites/technology-ai/travel-stash.webp",
+    "originalCrop": [
+      876,
+      614,
+      1345,
+      907
+    ],
+    "crop": [
+      876,
+      653,
+      1345,
+      907
+    ],
+    "method": "top overlay-strip crop"
+  },
+  {
+    "id": "prompt-library",
+    "oldImage": "/catalog/websites/dashboards-apps/prompt-library.webp",
+    "originalCrop": [
+      1395,
+      614,
+      1864,
+      907
+    ],
+    "crop": [
+      1395,
+      653,
+      1864,
+      907
+    ],
+    "method": "top overlay-strip crop"
+  }
+]
