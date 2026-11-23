@@ -10,6 +10,7 @@ import './showcase-refinement.css';
 import './contact.css';
 import './ui-refresh.css';
 import AnimatedTextCycle from './components/ui/animated-text-cycle';
+import OpeningIntro,{shouldPlayOpeningIntro,rememberOpeningIntro} from './components/ui/opening-intro';
 import {LiquidMetalEffects,LiquidMetalButton} from './components/ui/liquid-metal-button';
 const WorkPage=lazy(()=>import('./work-page'));
 import {workItems} from './work-data';
@@ -39,8 +40,14 @@ function App(){
   const deck = useRef<HTMLElement>(null);
   const wheel = useRef<HTMLElement>(null);
   const [menu,setMenu] = useState(false);
+  const [showIntro,setShowIntro]=useState(shouldPlayOpeningIntro);
+  const [revealed,setRevealed]=useState(!showIntro);
+  useEffect(()=>{if(!showIntro)document.getElementById('boot-intro')?.remove()},[showIntro]);
+  const finishIntro=()=>{rememberOpeningIntro();setRevealed(true);setShowIntro(false)};
   return <>
     <LiquidMetalEffects/>
+    {showIntro&&<OpeningIntro onReveal={()=>setRevealed(true)} onComplete={finishIntro}/>}
+    <div className={revealed?'site-content is-revealed':'site-content'} inert={showIntro} aria-hidden={showIntro||undefined}>
     <a href="#main" className="skip-link">Skip to content</a>
     <header className="site-header">
       <a className="brand" href="/" aria-label="Ekohra home"><span className="brand-mark"><img src="/ekohra-logo-transparent.png" width={1254} height={1254} alt=""/></span>ekohra</a>
@@ -61,9 +68,12 @@ function App(){
 
     </main>}
     <div id="contact" className={isContact ? 'contact-footer' : undefined}><DoodleCrewFooter contactHeading="See something that feels like you?" wordmark="EKOHRA" brand="ekohra" blurb="An independent team building websites and looking after the businesses behind them." tagline="A little imagination. A lot of care. Your kind of website." copyright="© 2026 Ekohra. Built with care." legal={[]} socials={[]} height="700px" palette={{background:'#f6f5ef',ink:'#20241e',accent:'#7d904b'}} columns={[{title:'Explore',links:[{label:'Our work',href:'/work/'},{label:'Our approach',href:'/#approach'},{label:'Say hello',href:'/contact/'}]},{title:'What we do',links:[{label:'Website design',href:'/#approach'},{label:'Development',href:'/#approach'},{label:'Website management',href:'/#approach'}]}]} actions={[{label:'Let’s make it yours',icon:'plane',href:'/contact/'}]} crew={[{kind:'yeti',letter:0,seat:'front',scale:0.55,offset:-0.48,says:'Big ideas welcome.'},{kind:'bird',letter:1,seat:'top',says:'Hello, you!'},{kind:'mushroom',letter:2,seat:'front',says:'Room to grow.'},{kind:'kid',letter:3,seat:'top',says:'Your website next?'},{kind:'ghost',letter:4,seat:'behind',says:'We’re here for the long run.'},{kind:'cat',letter:5,seat:'front',says:'Made with care.'}]}/></div>
+    </div>
   </>;
 }
-createRoot(document.getElementById('root')!).render(<App/>);
+const appRoot=createRoot(document.getElementById('root')!);
+appRoot.render(<App/>);
+if(import.meta.hot)import.meta.hot.dispose(()=>appRoot.unmount());
 
 
 

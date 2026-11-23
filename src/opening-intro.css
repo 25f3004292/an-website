@@ -1,0 +1,52 @@
+.opening-intro{position:fixed;inset:0;z-index:1000;overflow:hidden;background:#f6f5ef;color:#20241e;isolation:isolate;min-height:100svh}
+.site-content{transition:opacity .45s ease;opacity:0}.site-content.is-revealed{opacity:1}
+.intro-atmosphere{position:absolute;inset:0;overflow:hidden;pointer-events:none;transition:opacity .6s;z-index:-1}
+.intro-color-field{position:absolute;border-radius:50%;filter:blur(80px);opacity:.2;animation:intro-drift 8s ease-in-out infinite alternate}
+.field-one{width:65vw;height:65vh;left:-20%;bottom:-25%;background:#b8cc97}.field-two{width:58vw;height:62vh;right:-18%;bottom:-25%;background:#a9c7bd;animation-direction:alternate-reverse}.field-three{width:50vw;height:45vh;left:25%;bottom:-20%;background:#d5e7ee}
+.intro-beams{position:absolute;inset:0;width:100%;height:100%;opacity:.7;transition:opacity .4s}
+.intro-crowd{position:absolute;inset:0;opacity:.12;transition:opacity .45s}
+.intro-person{position:absolute;bottom:-65px;width:clamp(130px,18vw,240px);height:clamp(190px,25vw,330px);animation:intro-walk 7s linear infinite alternate;transform-origin:50% 90%}
+.intro-person img{width:100%;height:100%;object-fit:contain;filter:grayscale(1)}
+.person-0{left:-7%;animation-delay:-1s}.person-1{left:11%;bottom:-100px;animation-delay:-3s;opacity:.6}.person-2{left:30%;animation-delay:-5s}.person-3{left:49%;bottom:-95px;animation-delay:-2s;opacity:.55}.person-4{left:68%;animation-delay:-4s}.person-5{left:89%;bottom:-80px;animation-delay:-6s;opacity:.7}
+.intro-atmosphere.is-quiet .intro-crowd,.intro-atmosphere.is-quiet .intro-beams{opacity:0}
+.intro-center{position:absolute;inset:0;display:grid;place-items:center;padding:5vw}
+.intro-logo-stage{width:clamp(118px,15vw,180px);height:clamp(118px,15vw,180px)}
+.intro-logo-stage img{display:block;width:100%;height:100%;object-fit:contain}
+.intro-wordmark{width:min(1020px,90vw);position:relative;margin-top:-15px}
+.opening-intro .intro-wordmark .dcf{background:transparent!important;min-height:0!important;overflow:visible}
+.opening-intro .intro-wordmark .dcf-top,.opening-intro .intro-wordmark .dcf-cta,.opening-intro .intro-wordmark .dcf-bar{display:none!important}
+.opening-intro .intro-wordmark .dcf-world{padding:0!important;justify-content:center;max-width:none}
+.opening-intro .intro-wordmark .dcf-stage{width:100%}
+.opening-intro .intro-skip{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));right:4%;z-index:2;font-size:13px!important;min-height:38px;padding:9px 15px!important}
+.opening-intro [data-liquid-metal]{box-shadow:0 2px 5px #15200f20!important}
+@keyframes intro-drift{to{transform:translate(8%,-8%) scale(1.12)}}
+@keyframes intro-walk{from{transform:translateX(-40px) rotate(-1deg)}to{transform:translateX(50px) rotate(1deg)}}
+@media(max-width:600px){.intro-wordmark{width:96vw}.intro-center{padding:2vw}.intro-person{bottom:-40px;width:150px;height:205px}.intro-crowd{opacity:.09}.opening-intro .intro-skip{right:6%;bottom:25px}.intro-color-field{filter:blur(55px)}}
+@media(prefers-reduced-motion:reduce){.opening-intro *{animation:none!important;transition:none!important}.intro-atmosphere{display:none}.site-content{transition:none}}
+/* A spring entrance, orbital material and split-curtain reveal add momentum. */
+.opening-intro{background:transparent}
+.intro-curtain{position:absolute;left:0;width:100%;height:51%;z-index:0;background:#f6f5ef;transition:transform .52s cubic-bezier(.76,0,.24,1);will-change:transform}
+.curtain-top{top:0;transform-origin:50% 0}.curtain-bottom{bottom:0;transform-origin:50% 100%}
+.opening-intro[data-intro-phase=leaving] .curtain-top{transform:translateY(-102%)}
+.opening-intro[data-intro-phase=leaving] .curtain-bottom{transform:translateY(102%)}
+.intro-atmosphere{z-index:1}.intro-center{z-index:3;perspective:1200px}
+.opening-intro[data-intro-phase=leaving] .intro-atmosphere{opacity:0;transition:opacity .25s}
+.opening-intro[data-intro-phase=leaving] .intro-wordmark{opacity:0!important;transform:translateY(-20px) scale(1.12)!important;filter:blur(5px);transition:opacity .2s,transform .4s,filter .3s}
+.opening-intro[data-intro-phase=leaving] .intro-skip{opacity:0;pointer-events:none}
+.intro-color-field{opacity:.3;animation-duration:3.5s}
+.intro-crowd{opacity:.15}.intro-person{animation-duration:5s}.intro-person img{animation:intro-bob 1.25s ease-in-out infinite alternate}.person-1 img,.person-3 img,.person-5 img{animation-delay:-.7s}
+.intro-logo-stage{position:relative;transform-style:preserve-3d}.intro-logo-stage img{position:relative;z-index:3}
+.intro-logo-aura{position:absolute;inset:-40%;border-radius:50%;background:radial-gradient(circle,#a9bd8338,transparent 65%);animation:intro-aura 1.5s ease-out both}
+.intro-orbit{position:absolute;inset:-30%;border:1px solid #7f976276;border-radius:50%;transform:rotateX(62deg) rotateZ(-25deg);animation:intro-orbit-spin 2.4s linear infinite;pointer-events:none}
+.intro-orbit:before{content:'';position:absolute;left:11%;top:11%;width:7px;height:7px;border-radius:50%;background:#7a9157;box-shadow:0 0 14px #8da66b6b}
+.orbit-two{inset:-48%;border-color:#9aa7a04d;animation-direction:reverse;animation-duration:3s;transform:rotateY(65deg) rotateZ(35deg)}
+.intro-transition-burst{position:absolute;inset:0;z-index:2;pointer-events:none}
+.intro-transition-burst span{position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:2px;background:#7d965c;animation:intro-burst .95s cubic-bezier(.2,.7,.3,1) both;transform:rotate(var(--burst-angle)) translateX(70px)}
+.intro-transition-burst span:nth-child(3n){background:#9eb7ad;width:3px;height:8px}
+.opening-intro .intro-wordmark .dcf[data-play='1'] .dcf-letter{animation:intro-letter-stamp .68s cubic-bezier(.2,.8,.25,1.15) var(--d) both}
+@keyframes intro-letter-stamp{0%{opacity:0;transform:translateY(60%) scale(.6) rotate(var(--r))}55%{opacity:1;transform:translateY(-5%) scale(1.04,.97) rotate(0)}78%{transform:translateY(1%) scale(.99,1.02)}100%{opacity:1;transform:none}}
+@keyframes intro-orbit-spin{to{transform:rotateX(62deg) rotateZ(335deg)}}
+@keyframes intro-aura{0%{opacity:0;transform:scale(.4)}65%{opacity:1;transform:scale(1.1)}100%{opacity:.5;transform:scale(1)}}
+@keyframes intro-bob{to{transform:translateY(-9px) rotate(.5deg)}}
+@keyframes intro-burst{0%{opacity:0;transform:rotate(var(--burst-angle)) translateX(70px) scale(.3)}18%{opacity:.65}100%{opacity:0;transform:rotate(var(--burst-angle)) translateX(min(32vw,290px)) scale(0)}}
+@media(prefers-reduced-motion:reduce){.intro-orbit,.intro-logo-aura,.intro-transition-burst{display:none}.intro-curtain{transition:none}.opening-intro[data-intro-phase=leaving]{opacity:0}}
