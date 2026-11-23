@@ -43,7 +43,7 @@ function App(){
     <LiquidMetalEffects/>
     <a href="#main" className="skip-link">Skip to content</a>
     <header className="site-header">
-      <a className="brand" href="/" aria-label="Ekohra home"><span className="brand-mark"><img src="/ekohra-logo.png" width={65} height={67} alt=""/></span>ekohra</a>
+      <a className="brand" href="/" aria-label="Ekohra home"><span className="brand-mark"><img src="/ekohra-logo-transparent.png" width={1254} height={1254} alt=""/></span>ekohra</a>
       <nav className={menu?'nav open':'nav'} aria-label="Main navigation"><a href="/work/" aria-current={isWork ? 'page' : undefined} onClick={()=>setMenu(false)}>Our work</a><a href="/#approach" onClick={()=>setMenu(false)}>Our approach</a><a href="/contact/" className="nav-contact-link" aria-current={isContact ? 'page' : undefined} onClick={()=>setMenu(false)}>Let’s talk <ArrowUpRight size={15}/></a></nav>
       <LiquidMetalButton className="menu-toggle" aria-label={menu?'Close menu':'Open menu'} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X/>:<Plus/>}</LiquidMetalButton>
     </header>
