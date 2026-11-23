@@ -6,3 +6,6 @@ mkdirSync('dist/contact',{recursive:true});
 const contact=readFileSync('dist/index.html','utf8').replace('Ekohra — A better place on the web.','Contact — Ekohra').replace('Ekohra designs, builds and manages thoughtful websites for growing businesses.','Start a conversation with Ekohra about your website design, development, or ongoing website care.');
 writeFileSync('dist/contact/index.html',contact);
 
+mkdirSync('dist/services',{recursive:true});
+const services=readFileSync('dist/index.html','utf8').replace('Ekohra — A better place on the web.','Our Services — Ekohra').replace('Ekohra designs, builds and manages thoughtful websites for growing businesses.','Website development and ongoing website management for businesses worldwide. Explore the right service for your next chapter.');
+writeFileSync('dist/services/index.html',services);
