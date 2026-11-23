@@ -49,3 +49,18 @@ a>.lucide-arrow-up-right,a>.lucide-arrow-down,[data-liquid-metal]>.lucide-arrow-
 .bridge{scroll-margin-top:0}#explore{scroll-margin-top:0}
 .catalog-preview-action svg.lucide-arrow-up-right{display:none}
 @media(min-width:521px) and (max-width:800px){.deck-art{top:51%;height:48%}}
+
+
+/* Keep the showcase unobstructed and the catalog controls together. */
+.hero-bottom .scroll-prompt{font-size:14px;letter-spacing:0;color:#4d5c40}
+.wheel-bottom{bottom:14px}
+.wheel-bottom a[data-liquid-metal]{font-size:12px!important;min-height:32px;padding:7px 12px!important;box-shadow:0 2px 4px #15200f20!important}
+.catalog-toolbar{gap:12px;align-items:center}
+.catalog-mobile-filter[data-liquid-metal]{display:inline-flex!important;flex-shrink:0;min-height:44px;white-space:nowrap;font-size:14px!important;padding:10px 16px!important}
+.catalog-search{max-width:none}
+@media(min-width:761px){.catalog-sidebar{position:sticky;top:110px;align-self:start;max-height:calc(100dvh - 132px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#879779 transparent;padding-right:16px}.catalog-sidebar::-webkit-scrollbar{width:5px}.catalog-sidebar::-webkit-scrollbar-thumb{background:#879779;border-radius:10px}.catalog-sidebar::-webkit-scrollbar-track{background:transparent}.catalog-sort>span{display:none}}
+@media(max-width:760px){.catalog-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto}.catalog-search{grid-column:1 / -1}.catalog-mobile-filter[data-liquid-metal]{justify-self:start;min-height:40px;padding:9px 15px!important}.catalog-sort{justify-self:end;margin-left:0}}
+@media(max-width:520px){.hero-bottom .scroll-prompt{font-size:12px}.wheel-bottom a[data-liquid-metal]{font-size:11px!important;min-height:30px;padding:6px 10px!important}}
+.catalog-results .catalog-toolbar{justify-content:flex-start;gap:10px}
+.catalog-toolbar .catalog-search{max-width:none;flex:1}
+@media(max-width:760px){.catalog-results .catalog-toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto}.catalog-toolbar .catalog-search{grid-column:1 / -1}}

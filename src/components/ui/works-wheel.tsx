@@ -395,25 +395,7 @@ export function WorksWheel({
         <div key={active} className="wheel-category-entry"><span className="wheel-category-count">{String(active + 1).padStart(2, '0')} / {String(count).padStart(2, '0')}</span><span className="wheel-category-mask"><span className="wheel-category">{items[active]?.title}</span></span><span className="wheel-project-description">{items[active]?.description}</span></div>
       </div>
 
-      <ol
-        className="text-muted-foreground absolute top-[7.5%] right-[2.5%] text-right leading-[1.75]"
-        style={{ fontSize: metrics.index }}
-      >
-        {items.map((item, i) => (
-          <li key={item.title}>
-            <button
-              type="button"
-              onClick={() => to(i + 1)}
-              className={cn(
-                "focus-visible:outline-foreground cursor-pointer transition-colors outline-none focus-visible:outline-1",
-                i === active && "text-foreground font-medium",
-              )}
-            >
-              {item.title}
-            </button>
-          </li>
-        ))}
-      </ol>
+
     </section>
   );
 }
