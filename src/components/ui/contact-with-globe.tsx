@@ -80,6 +80,6 @@ export default function ContactWithGlobe(){
         </form>
       </motion.div>
     </section>
-    <div className="contact-page-signoff"><span>✳</span><p>Big idea or small question.<br/>There’s always room for a conversation.</p><a href="/work/">A little inspiration? Explore our work <ArrowUpRight size={15}/></a></div>
+    <div className="contact-page-signoff"><p>Big idea or small question.<br/>There’s always room for a conversation.</p><a href="/work/">A little inspiration? Explore our work <ArrowUpRight size={15}/></a></div>
   </main>
 }
