@@ -56,3 +56,16 @@
 .catalog-tags span,.catalog-viewer-arrows button{border-color:#748665;color:#3c542e}
 @media(max-width:760px){.catalog-page{padding-top:88px}.catalog-shell{padding-top:17px}.catalog-search input{font-size:12px}.catalog-sort select{font-size:11px;max-width:132px}.catalog-toolbar{gap:9px}.catalog-search{padding:0 10px;gap:7px}.catalog-drawer .catalog-filter-content legend{background:#f6f5ef}.catalog-card{padding:10px}}
 @media(max-width:460px){.catalog-sort select{max-width:115px}.catalog-search input{font-size:11px}.catalog-reference-note{display:none}}
+
+/* A short, one-shot perspective entrance, using the live catalog itself. */
+.catalog-reveal-heading{height:180px;box-sizing:border-box;padding:22px 6% 28px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.catalog-reveal-heading>p{font-size:clamp(30px,3.5vw,52px);line-height:1.05;letter-spacing:-.045em;margin:0;color:#27351f}
+.catalog-reveal-heading>div{display:flex;align-items:center;gap:22px;font-size:14px;color:#4b5d3d}
+.catalog-reveal-heading button{border:1px solid #657d50;border-radius:24px;background:#edf2e4;padding:9px 17px;font:inherit;color:#273b1e}
+.catalog-perspective{perspective:1600px;perspective-origin:50% 0}
+.catalog-reveal-surface{transform-origin:50% 0;background:#f6f5ef;backface-visibility:hidden}
+.catalog-perspective:not(.settled) .catalog-reveal-surface{will-change:transform;border:1px solid #7a886c;border-radius:16px;box-shadow:0 35px 70px #263a2026}
+.catalog-perspective.settled{perspective:none}
+@media(max-width:760px){.catalog-reveal-heading{height:150px;padding:15px 5% 22px}.catalog-reveal-heading>div{font-size:12px;gap:12px}.catalog-perspective{perspective:1000px}}
+@media(prefers-reduced-motion:reduce){.catalog-reveal-surface{transform:none!important}}
+.catalog-page{overflow-x:clip}

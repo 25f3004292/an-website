@@ -2,6 +2,7 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {ArrowDown,ArrowLeft,ArrowRight,ChevronLeft,ChevronRight,ArrowUpRight,Search,SlidersHorizontal,X} from 'lucide-react';
 import catalog from '../../data/catalog.json';
 import '../../catalog.css';
+import CatalogScrollReveal from './catalog-scroll-reveal';
 // Catalog structure follows the supplied Hirael ecommerce-04 reference
 // (Mohammad Shehadeh, MIT), adapted for visual design references.
 type Design=typeof catalog[number];
@@ -29,7 +30,7 @@ export default function DesignCatalog(){
   </div>;
   return <main id="main" className="catalog-page">
     <h1 className="sr-only">Design library</h1>
-    <section className="catalog-shell" aria-label="Design library"><aside className="catalog-sidebar" aria-label="Design filters">{filters()}</aside><div className="catalog-results">
+    <CatalogScrollReveal><section className="catalog-shell" aria-label="Design library"><aside className="catalog-sidebar" aria-label="Design filters">{filters()}</aside><div className="catalog-results">
       <div className="catalog-toolbar"><label className="catalog-search"><Search size={17}/><input type="search" aria-label="Search designs" placeholder="Search designs or categories…" value={query} onChange={e=>setQuery(e.target.value)}/>{query&&<button onClick={()=>setQuery('')} aria-label="Clear search"><X size={15}/></button>}</label><button className="catalog-mobile-filter" onClick={()=>drawer.current?.showModal()}><SlidersHorizontal size={15}/> Filters{count>0&&<span>{count}</span>}</button><label className="catalog-sort"><span>Sort by</span><select value={sort} onChange={e=>setSort(e.target.value)} aria-label="Sort designs"><option value="curated">Curated picks</option><option value="az">Name: A–Z</option><option value="za">Name: Z–A</option></select></label></div>
       <div className="catalog-results-top"><p aria-live="polite"><strong>{filtered.length}</strong> {filtered.length===1?'design':'designs'} to discover</p><span className="catalog-reference-note">CURATED REFERENCES · NOT CLIENT PROJECTS</span></div>
       {count>0&&<div className="catalog-active">{kind!=='All'&&<button onClick={()=>{setKind('All');setCategory('All')}}>{kind}<X size={12}/></button>}{category!=='All'&&<button onClick={()=>setCategory('All')}>{category}<X size={12}/></button>}{tone!=='All'&&<button onClick={()=>setTone('All')}>{tone}<X size={12}/></button>}{query.trim()&&<button onClick={()=>setQuery('')}>“{query}”<X size={12}/></button>}<button className="catalog-clear" onClick={reset}>Clear all</button></div>}
@@ -37,8 +38,9 @@ export default function DesignCatalog(){
       {!filtered.length&&<div className="catalog-empty"><h2>A little too specific?</h2><p>Try another search or open up your filters.</p><button onClick={reset}>See all designs <ArrowRight size={16}/></button></div>}
       {limit<filtered.length&&<div className="catalog-load"><p>Showing {Math.min(limit,filtered.length)} of {filtered.length} designs</p><button onClick={()=>setLimit(v=>v+24)}>A little more inspiration <ArrowDown size={16}/></button></div>}
       <div className="catalog-bottom-note"><p>These are visual starting points.<br/>Your website will have its own story.</p><a href="/contact/">Let’s find your direction <ArrowUpRight size={15}/></a></div>
-    </div></section>
+    </div></section></CatalogScrollReveal>
     <dialog ref={drawer} className="catalog-drawer" aria-labelledby="filter-title" onClick={e=>{if(e.target===drawer.current)drawer.current.close()}}><div className="catalog-drawer-header"><h2 id="filter-title">Find your direction</h2><button onClick={()=>drawer.current?.close()} aria-label="Close filters"><X/></button></div>{filters(true)}</dialog>
     <dialog ref={viewer} className="catalog-viewer" aria-labelledby="catalog-preview-title" onCancel={()=>setSelected(null)} onClick={e=>{if(e.target===viewer.current)setSelected(null)}} onKeyDown={e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}}}>{selected&&<><div className="catalog-viewer-top"><span>{selected.kind} / {selected.category}</span><button onClick={()=>setSelected(null)} aria-label="Close preview"><X size={22}/></button></div><div className="catalog-viewer-image"><img src={selected.image} alt={selected.title+' full preview'} width={selected.width} height={selected.height}/></div><div className="catalog-viewer-caption"><div><h2 id="catalog-preview-title">{selected.title}</h2><p>{selected.description}</p><div className="catalog-tags">{selected.tags.map(t=><span key={t}>{t}</span>)}</div></div><div className="catalog-viewer-arrows"><button onClick={()=>step(-1)} aria-label="Previous design"><ChevronLeft size={19}/></button><button onClick={()=>step(1)} aria-label="Next design"><ChevronRight size={19}/></button></div></div><div className="catalog-viewer-foot"><span>REFERENCE {position+1} / {filtered.length}</span><a href="/contact/">Inspired? Let’s talk <ArrowUpRight size={14}/></a></div></>}</dialog>
   </main>
 }
+
