@@ -248,9 +248,9 @@ export function WorksWheel({
       const sync = () => {
         const track = scrollTrack.current;
         if (!track) return;
-        target.current = clamp(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - window.innerHeight), 0, 1) * (last + 1);
+        target.current = clamp(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - (track.querySelector<HTMLElement>('.wheel-pin')?.clientHeight||window.innerHeight)), 0, 1) * (last + 1);
         window.clearTimeout(idle);
-        idle = window.setTimeout(() => { target.current = Math.round(target.current); }, 180);
+
       };
       window.addEventListener('scroll',sync,{passive:true});
       window.addEventListener('resize',sync);
@@ -297,16 +297,18 @@ export function WorksWheel({
         aria-label={label}
         aria-activedescendant={`works-wheel-${active}`}
         className="focus-visible:outline-foreground absolute inset-0 cursor-grab touch-pan-x outline-none focus-visible:outline-2 focus-visible:-outline-offset-4 active:cursor-grabbing"
-        style={{ perspective: `${metrics.depth}px` }}
+        style={{ perspective: `${metrics.depth}px`,touchAction:scrollTrack?'pan-y':'pan-x' }}
         onPointerDown={(event) => {
+          if(scrollTrack)return;
           drag.current = event.clientY;
           event.currentTarget.setPointerCapture(event.pointerId);
         }}
         onPointerMove={(event) => {
-          if (drag.current === null) return;
+          if (scrollTrack || drag.current === null) return;
           to(target.current + (drag.current - event.clientY) / DRAG_UNITS);
           drag.current = event.clientY;
         }}
+        onPointerCancel={() => {drag.current=null}}
         onPointerUp={() => {
           // Land on an item rather than between two.
           drag.current = null;

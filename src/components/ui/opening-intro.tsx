@@ -17,13 +17,13 @@ export default function OpeningIntro({onReveal,onComplete}:{onReveal:()=>void;on
   const reduced=useReducedMotion();
   const [phase,setPhase]=useState<'logo'|'wordmark'|'leaving'>('logo');
   const [ready,setReady]=useState(false),[minimumDone,setMinimumDone]=useState(false),[wordmarkSettled,setWordmarkSettled]=useState(false);
-  const finished=useRef(false),skip=useRef<HTMLButtonElement>(null);
+  const finished=useRef(false),intro=useRef<HTMLElement>(null);
   const callbacks=useRef({onReveal,onComplete});callbacks.current={onReveal,onComplete};
   const finish=()=>{if(finished.current)return;finished.current=true;setPhase('leaving');callbacks.current.onReveal()};
   useLayoutEffect(()=>{
     document.getElementById('boot-intro')?.remove();
     const oldOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
-    skip.current?.focus({preventScroll:true});
+    intro.current?.focus({preventScroll:true});
     return()=>{document.body.style.overflow=oldOverflow;requestAnimationFrame(()=>{const main=document.getElementById('main');if(main){main.setAttribute('tabindex','-1');main.focus({preventScroll:true})}})};
   },[]);
   useEffect(()=>{
@@ -43,13 +43,13 @@ export default function OpeningIntro({onReveal,onComplete}:{onReveal:()=>void;on
       Promise.race([assets,timeout]).then(()=>{if(!cancelled)setReady(true)});
     };
     const observer=new MutationObserver(check);const content=document.querySelector('.site-content');if(content)observer.observe(content,{childList:true,subtree:true});check();
-    const escape=(event:KeyboardEvent)=>{if(event.key==='Escape')finish();if(event.key==='Tab'){event.preventDefault();skip.current?.focus({preventScroll:true})}};document.addEventListener('keydown',escape);
+    const escape=(event:KeyboardEvent)=>{if(event.key==='Escape')finish();if(event.key==='Tab'){event.preventDefault();intro.current?.focus({preventScroll:true})}};document.addEventListener('keydown',escape);
     return()=>{cancelled=true;observer.disconnect();timers.forEach(clearTimeout);document.removeEventListener('keydown',escape)};
   },[reduced]);
   useEffect(()=>{if(ready&&minimumDone&&(wordmarkSettled||reduced))finish()},[ready,minimumDone,wordmarkSettled,reduced]);
   useEffect(()=>{if(phase!=='leaving')return;const timer=setTimeout(()=>callbacks.current.onComplete(),reduced?0:560);return()=>clearTimeout(timer)},[phase,reduced]);
-  return <motion.section className="opening-intro" role="dialog" aria-modal="true" aria-label="Welcome to Ekohra" data-intro-phase={phase} data-wordmark-ready={wordmarkSettled} initial={false} animate={{opacity:phase==='leaving'&&reduced?0:1}} transition={{duration:reduced?0:.48,ease:[.76,0,.24,1]}}>
-    <p className="sr-only" role="status">Opening Ekohra. You can skip this introduction.</p>
+  return <motion.section ref={intro} tabIndex={-1} className="opening-intro" role="dialog" aria-modal="true" aria-label="Welcome to Ekohra" data-intro-phase={phase} data-wordmark-ready={wordmarkSettled} initial={false} animate={{opacity:phase==='leaving'&&reduced?0:1}} transition={{duration:reduced?0:.48,ease:[.76,0,.24,1]}}>
+    <p className="sr-only" role="status">Opening Ekohra.</p>
     <div className="intro-curtain curtain-top" aria-hidden="true"/><div className="intro-curtain curtain-bottom" aria-hidden="true"/>
     <IntroCrowdBackdrop quiet={phase!=='logo'} reduced={!!reduced}/>
     {phase!=='logo'&&<div className="intro-transition-burst" aria-hidden="true">{Array.from({length:12},(_,i)=><span key={i} style={{'--burst-angle':(i*30)+'deg'} as CSSProperties}/>)}</div>}
@@ -58,7 +58,7 @@ export default function OpeningIntro({onReveal,onComplete}:{onReveal:()=>void;on
         <DoodleCrewFooter wordmark="EKOHRA" brand="" blurb="" tagline="" copyright="" columns={[]} actions={[]} legal={[]} socials={[]} backToTop={false} interactive={false} doodles={[]} doodleCount={0} height="0px" palette={{background:'#f6f5ef',ink:'#20241e',accent:'#7d904b'}} crew={[{kind:'yeti',letter:0,seat:'front',scale:.55,offset:-.48},{kind:'bird',letter:1,seat:'top'},{kind:'mushroom',letter:2,seat:'front'},{kind:'kid',letter:3,seat:'top'},{kind:'ghost',letter:4,seat:'behind'},{kind:'cat',letter:5,seat:'front'}]}/>
       </motion.div>}</AnimatePresence>
     </div>
-    <button ref={skip} className="intro-skip" type="button" onClick={finish}>Skip intro</button>
+
   </motion.section>;
 }
 

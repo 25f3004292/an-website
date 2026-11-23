@@ -266,7 +266,7 @@ export default function TumbleDeckShowcase({
       const sync = () => {
         const track = scrollTrack.current
         if (!track) return
-        const progress = clamp01(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - window.innerHeight))
+        const progress = clamp01(-track.getBoundingClientRect().top / Math.max(1, track.offsetHeight - (track.querySelector<HTMLElement>('.deck-pin')?.clientHeight||window.innerHeight)))
         target = progress * (n - 1)
         if (reduce) { s.pos = Math.round(target); paint() }
         else if (!running) { running = true; gsap.ticker.add(follow) }
@@ -275,7 +275,7 @@ export default function TumbleDeckShowcase({
         const track = scrollTrack.current
         if (!track) return
         const start = window.scrollY + track.getBoundingClientRect().top
-        window.scrollTo({top: start + clamp01((Math.round(target) + dir) / (n - 1)) * (track.offsetHeight - window.innerHeight), behavior: reduce ? 'instant' : 'smooth'})
+        window.scrollTo({top: start + clamp01((Math.round(target) + dir) / (n - 1)) * (track.offsetHeight - (track.querySelector<HTMLElement>('.deck-pin')?.clientHeight||window.innerHeight)), behavior: reduce ? 'instant' : 'smooth'})
       }
       api.current.step = jump
       window.addEventListener('scroll', sync, {passive:true})
@@ -319,12 +319,12 @@ export default function TumbleDeckShowcase({
       tabIndex={0}
       onKeyDown={onKey}
       onClick={() => {
-        if (!dragged.current) api.current.step(1)
+        if (!scrollTrack && !dragged.current) api.current.step(1)
       }}
       className={["td-root relative w-full touch-none overflow-hidden outline-none select-none", className]
         .filter(Boolean)
         .join(" ")}
-      style={{ height, background, ...style }}
+      style={{ height, background, touchAction:scrollTrack?'pan-y':'none', ...style }}
     >
       <style>{`
         .td-scene { position: absolute; inset: 0; transform-style: preserve-3d; }

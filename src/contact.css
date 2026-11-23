@@ -65,3 +65,4 @@
 .contact-section-label{color:#4d6240}
 .contact-section-label>span{border-color:#728660;color:#435937}
 @media(max-width:700px){.contact-page{padding-top:90px}.contact-page-content{padding-top:10px}}
+.project-brief-form .service-choices>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.project-brief-form .service-choice[data-liquid-metal]{margin:0;min-width:0;width:100%;min-height:48px;text-align:center;justify-content:center;padding:10px 8px!important;font-size:13px!important}.project-brief-form .service-choice span{white-space:normal;line-height:1.35}

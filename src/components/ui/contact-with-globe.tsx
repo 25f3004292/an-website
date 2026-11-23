@@ -2,7 +2,7 @@
 
 import {useEffect, useRef, useState, type FormEvent} from 'react';
 import {motion, useReducedMotion} from 'motion/react';
-import {ArrowDown, ArrowRight, ArrowUpRight, Check, Globe2, Mail, Pause, Play, Plus, Phone} from 'lucide-react';
+import {ArrowDown, ArrowRight, ArrowUpRight, Check, Globe2, Mail, Plus, Phone} from 'lucide-react';
 import {Button} from './button';
 import {FormDots, GlobeWireframe} from './globe-wireframe';
 
@@ -13,7 +13,6 @@ const smoothEase=[0.25,0.1,0.25,1] as const;
 
 export default function ContactWithGlobe(){
   const reduced=useReducedMotion();
-  const [paused,setPaused]=useState(false);
   const [brief,setBrief]=useState<Brief>(initial);
   const [saved,setSaved]=useState(false);
   const [saveError,setSaveError]=useState(false);
@@ -56,9 +55,9 @@ export default function ContactWithGlobe(){
         </div>
         <div className="contact-globe-scene">
           <div className="contact-globe-label"><Globe2 size={13}/><span>GOOD IDEAS CAN START ANYWHERE.</span></div>
-          <GlobeWireframe className="contact-globe" variant="wireframesolid" autoRotate={!paused&&!reduced} autoRotateSpeed={0.07} strokeColor="#61744a" sphereOutlineColor="#879477" strokeWidth={0.65} initialRotation={[-65,-18]}/>
+          <GlobeWireframe className="contact-globe" variant="wireframesolid" autoRotate={!reduced} autoRotateSpeed={0.07} strokeColor="#61744a" sphereOutlineColor="#879477" strokeWidth={0.65} initialRotation={[-65,-18]}/>
           <div className="contact-globe-fade"/>
-          <div className="globe-controls"><span>Drag to explore <span aria-hidden="true">↔</span></span>{!reduced&&<button type="button" onClick={()=>setPaused(!paused)} aria-label={paused?'Resume globe rotation':'Pause globe rotation'}>{paused?<Play size={12}/>:<Pause size={12}/>}<span>{paused?'Resume':'Pause'}</span></button>}</div>
+          <div className="globe-controls"><span>Drag to explore <span aria-hidden="true">↔</span></span></div>
         </div>
         <p className="contact-map-credit">Map geometry: Natural Earth, via world-atlas.</p>
       </motion.div>
