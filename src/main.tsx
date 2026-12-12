@@ -1,7 +1,8 @@
 import React, {useEffect, useRef, useState, lazy, Suspense} from 'react';
 import {createRoot} from 'react-dom/client';
 import {ArrowDown, ArrowUpRight, Plus} from 'lucide-react';
-import {CONTACT, instagramLink, whatsappLink} from './config/contact';
+import {CONTACT, instagramLink} from './config/contact';
+import PolicyDialog from './components/ui/policy-dialog';
 import TumbleDeckShowcase from './components/ui/tumble-deck-showcase';
 import WorksWheel from './components/ui/works-wheel';
 import DoodleCrewFooter from './components/ui/doodle-crew-footer';
@@ -60,9 +61,9 @@ function App(){
     {isServices ? <Suspense fallback={<main id="main" className="services-page" aria-busy="true"><p className="page-loading">Loading services…</p></main>}><ServicesPage/></Suspense> : isContact ? <Suspense fallback={<main id="main" className="contact-page" aria-busy="true"><p className="page-loading" role="status">Loading contact form…</p></main>}><ContactWithGlobe/></Suspense> : isWork ? <Suspense fallback={<main id="main" className="catalog-page" aria-busy="true"><p className="page-loading" role="status">Loading designs…</p></main>}><WorkPage/></Suspense> : <main id="main">
       <section className="deck-track" id="work" ref={deck}>
         <div className="deck-pin">
-          <div className="hero-heading"><h1><AnimatedTextCycle words={headlineVariants} interval={4000}/><br/>on the <em>web.</em></h1><p className="hero-copy">We design it. We build it. We look after it.<br/>Your business, beautifully online.</p></div>
+          <div className="hero-heading"><h1><AnimatedTextCycle words={headlineVariants} interval={4000}/><br/>on the <em>web.</em></h1><p className="hero-copy">We design it. We build it. We launch it.<br/>Your business, beautifully online.</p></div>
           <div className="deck-art"><TumbleDeckShowcase cards={cards} scrollTrack={deck} height="100%" aspect={4/3} depth={5} background="transparent" className="integrated-deck"/></div>
-          <div className="hero-bottom"><span><span className="tiny-dot"/> MADE WITH INTENTION. MANAGED WITH CARE.</span><span className="scroll-prompt">Scroll to explore</span><span className="concept-note">CURATED WEB DESIGN / 01—06</span></div>
+          <div className="hero-bottom"><span><span className="tiny-dot"/> MADE WITH INTENTION. BUILT WITH CARE.</span><span className="scroll-prompt">Scroll to explore</span><span className="concept-note">CURATED WEB DESIGN / 01—06</span></div>
           
         </div>
       </section>
@@ -70,7 +71,8 @@ function App(){
       <section className="wheel-track" ref={wheel} id="explore"><div className="wheel-pin"><WorksWheel items={projects} label="Built around you." action="" scrollTrack={wheel} className="works-wheel"/><div className="wheel-bottom"><span>CURATED DESIGN REFERENCES</span><p>Same care. Every angle.</p><a className="liquid-link" href="/work/">Explore all {catalogCount} designs <ArrowUpRight size={15}/></a></div></div></section>
 
     </main>}
-    <div id="contact" className={isContact ? 'contact-footer' : undefined}><DoodleCrewFooter contactHeading="See something that feels like you?" wordmark="EKOHRA" brand="ekohra" blurb="An independent team building websites for the people and businesses behind them." tagline="A little imagination. A lot of care. Your kind of website." copyright="© 2026 Ekohra. Built with care." legal={[]} socials={[...(instagramLink()?[{label:'Instagram',href:instagramLink()}]:[]),...(whatsappLink()?[{label:'WhatsApp',href:whatsappLink('Hi Ekohra! I’d like to talk about a website.')}]:[])]} height="700px" palette={{background:'#f6f5ef',ink:'#20241e',accent:'#7d904b'}} columns={[{title:'Explore',links:[{label:'Our work',href:'/work/'},{label:'Our services',href:'/services/'},{label:'Our approach',href:'/#approach'},{label:'Say hello',href:'/contact/'}]},{title:'What we do',links:[{label:'Website design',href:'/#approach'},{label:'Development',href:'/services/'},{label:'Pricing',href:'/services/#pricing'}]}]} actions={[{label:'Let’s make it yours',icon:'plane',href:'/contact/'},...(instagramLink()?[{label:'Message on Instagram',icon:'heart' as const,variant:'outline' as const,href:`https://ig.me/m/${CONTACT.instagram}`}]:[])]} crew={[{kind:'yeti',letter:0,seat:'front',scale:0.55,offset:-0.48,says:'Big ideas welcome.'},{kind:'bird',letter:1,seat:'top',says:'Hello, you!'},{kind:'mushroom',letter:2,seat:'front',says:'Room to grow.'},{kind:'kid',letter:3,seat:'top',says:'Your website next?'},{kind:'ghost',letter:4,seat:'behind',says:'We’re here for the long run.'},{kind:'cat',letter:5,seat:'front',says:'Made with care.'}]}/></div>
+    <PolicyDialog/>
+    <div id="contact" className={isContact ? 'contact-footer' : undefined}><DoodleCrewFooter contactHeading="See something that feels like you?" wordmark="EKOHRA" brand="ekohra" blurb="An independent team building websites for the people and businesses behind them." tagline="A little imagination. A lot of care. Your kind of website." copyright="© 2026 Ekohra. Built with care." legal={[{label:'Terms, Refund & Privacy Policy',href:'#policy'}]} socials={[...(instagramLink()?[{label:'Instagram',href:instagramLink()}]:[])]} height="700px" palette={{background:'#f6f5ef',ink:'#20241e',accent:'#7d904b'}} columns={[{title:'Explore',links:[{label:'Our work',href:'/work/'},{label:'Our services',href:'/services/'},{label:'Our approach',href:'/#approach'},{label:'Say hello',href:'/contact/'}]},{title:'What we do',links:[{label:'Website design',href:'/#approach'},{label:'Development',href:'/services/'},{label:'Pricing',href:'/services/#pricing'}]}]} actions={[{label:'Let’s make it yours',icon:'plane',href:'/contact/'},...(instagramLink()?[{label:'Message on Instagram',icon:'heart' as const,variant:'outline' as const,href:`https://ig.me/m/${CONTACT.instagram}`}]:[])]} crew={[{kind:'yeti',letter:0,seat:'front',scale:0.55,offset:-0.48,says:'Big ideas welcome.'},{kind:'bird',letter:1,seat:'top',says:'Hello, you!'},{kind:'mushroom',letter:2,seat:'front',says:'Room to grow.'},{kind:'kid',letter:3,seat:'top',says:'Your website next?'},{kind:'ghost',letter:4,seat:'behind',says:'We’re here for the long run.'},{kind:'cat',letter:5,seat:'front',says:'Made with care.'}]}/></div>
     </div>
   </>;
 }
