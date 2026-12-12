@@ -15,7 +15,7 @@ export function LiquidMetalEffects(){
   const ring=useRef<HTMLDivElement>(null);
   const ripple=useRef<HTMLDivElement>(null);
   useEffect(()=>{
-    const selector='button:not(.catalog-preview):not(.work-image-button),a.liquid-link,.site-header .nav>a,a.dcf-btn,label.service-choice';
+    const selector='button:not(.catalog-preview):not(.work-image-button):not([data-no-liquid-metal]),a.liquid-link,.site-header .nav>a,a.dcf-btn,label.service-choice';
     const enhance=()=>document.querySelectorAll<HTMLElement>(selector).forEach(el=>el.dataset.liquidMetal='true');
     enhance();const observer=new MutationObserver(enhance);observer.observe(document.getElementById('root')!,{childList:true,subtree:true});
     const reduced=matchMedia('(prefers-reduced-motion: reduce)');

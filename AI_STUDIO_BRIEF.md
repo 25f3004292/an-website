@@ -69,7 +69,8 @@ Current values in `src/config/contact.ts`. **These are correct; leave them as th
    - No full redesign after a design is approved.
    - Hosting, domain and email are not included.
    - Privacy section covering the contact form.
-7. **Mobile polish:**
+7. **Thank-you card after sending:** the form is replaced by an animated card that says "Thank you, sincerely." (the handwritten word changes when tapped). It has draggable website-themed stickers and two buttons: "Submit another response" and "Message on Instagram". File: `src/components/ui/thank-you-card.tsx`.
+8. **Mobile polish:**
    - scrollbars hidden on phones (except the Our Work filter drawer)
    - smooth "+" menu animation
    - centred Our Work preview pop-up

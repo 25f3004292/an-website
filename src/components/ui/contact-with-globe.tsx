@@ -2,11 +2,12 @@
 
 import {useEffect, useRef, useState, type FormEvent} from 'react';
 import {motion, useReducedMotion} from 'motion/react';
-import {ArrowRight, ArrowUpRight, Check, Globe2, Instagram, Mail} from 'lucide-react';
+import {ArrowRight, ArrowUpRight, Globe2, Instagram, Mail} from 'lucide-react';
 import {Button} from './button';
 import {FormDots, GlobeWireframe} from './globe-wireframe';
 import {CONTACT, instagramLink} from '../../config/contact';
 import {openPolicy} from './policy-dialog';
+import ThankYouCard from './thank-you-card';
 
 type Brief={name:string;company:string;email:string;service:string;message:string};
 const initial:Brief={name:'',company:'',email:'',service:'A portfolio website',message:''};
@@ -41,7 +42,7 @@ export default function ContactWithGlobe(){
     setBrief(current=>{const next={...current,[key]:value};try{localStorage.setItem(DRAFT_KEY,JSON.stringify(next))}catch{/* Draft saving is optional. */}return next});
     if(status!=='sending')setStatus('idle');setRestored(false);
   };
-  const finish=()=>{setStatus('sent');setBrief(initial);try{localStorage.removeItem(DRAFT_KEY)}catch{/* optional */}};
+  const finish=()=>{requestAnimationFrame(()=>document.getElementById('project-brief')?.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'}));setStatus('sent');setBrief(initial);try{localStorage.removeItem(DRAFT_KEY)}catch{/* optional */}};
   const send=async(event:FormEvent<HTMLFormElement>)=>{
     event.preventDefault();
     if(status==='sending')return;
@@ -84,6 +85,10 @@ export default function ContactWithGlobe(){
       </motion.div>
 
       <motion.div {...entrance} transition={{...entrance.transition,delay:reduced?0:.15}} className="contact-form-panel" id="project-brief">
+        {status==='sent'?<ThankYouCard className="contact-thanks">
+          <button type="button" className="thanks-again" onClick={()=>{setStatus('idle');setCopied(false)}}>Submit another response</button>
+          {ig&&<a className="liquid-link thanks-instagram" href={ig} target="_blank" rel="noopener"><Instagram size={17}/>Message on Instagram</a>}
+        </ThankYouCard>:<>
         <div className="contact-form-heading"><div><p className="eyebrow">02 / YOUR PROJECT</p><h2>What’s on<br/><em>your mind?</em></h2></div><span aria-hidden="true" className="form-arrow">↗</span></div>
         <p className="brief-invitation">A few details are all we need to get the idea going.</p>
         <FormDots className="contact-form-dots"/>
@@ -96,11 +101,11 @@ export default function ContactWithGlobe(){
           <div className="brief-submit-row"><Button type="submit" className="brief-submit" disabled={status==='sending'}>{status==='sending'?'Sending…':'Send message'}<ArrowRight size={17}/></Button>{ig&&<button type="button" className="brief-instagram" onClick={sendOnInstagram}><Instagram size={17}/>Message on Instagram</button>}</div>
           <p className="brief-policy-link">By sending, you agree to our <a href="#policy" onClick={e=>{e.preventDefault();openPolicy()}}>Terms, Refund &amp; Privacy Policy</a>.</p>
           <div className="brief-draft-note"><span className="draft-status-dot"/><p>We usually reply within a day. Your draft is kept on this device until you send it.</p></div>
-          {status==='sent'&&<div className="brief-result" role="status"><Check size={16}/><p>Thank you! Your message is on its way. We’ll get back to you within a day.</p></div>}
           {status==='error'&&<div className="brief-result is-error" role="alert"><p>{errorText} {ig?'You can message us on Instagram instead — your details are kept.':CONTACT.email?<>You can email us at <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> instead.</>:'Please try again in a moment.'}</p>{ig&&<button type="button" onClick={sendOnInstagram}>Message on Instagram <ArrowUpRight size={14}/></button>}</div>}
           {copied&&<p className="restored-note" role="status">Your message is copied — just paste it into the Instagram chat.</p>}
           {restored&&status==='idle'&&<p className="restored-note">We kept the details you started typing last time.</p>}
         </form>
+        </>}
       </motion.div>
     </section>
     <div className="contact-page-signoff"><p>Big idea or small question.<br/>There’s always room for a conversation.</p><a href="/work/">A little inspiration? Explore our work <ArrowUpRight size={15}/></a></div>

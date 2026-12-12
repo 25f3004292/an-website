@@ -78,3 +78,8 @@ a.contact-detail:hover p{color:#2f4a22;text-decoration:underline;text-underline-
 .brief-result.is-error a{color:inherit}
 .brief-submit[disabled]{opacity:.7;cursor:progress}
 @media(max-width:650px){.contact-page .brief-field-row{grid-template-columns:1fr}.brief-submit-row{gap:10px}.contact-page .brief-submit-row>*{flex:1 1 100%;justify-content:center}.brief-submit-row>span{display:none}}
+
+/* Thank-you card after sending */
+.contact-thanks{margin:-6px 0 4px}
+.contact-thanks .thanks-instagram{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+@media(max-width:650px){.contact-thanks .tyc-actions>*{flex:1 1 100%;justify-content:center}}
