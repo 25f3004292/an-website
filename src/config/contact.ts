@@ -8,12 +8,12 @@ export const CONTACT = {
   /** WhatsApp number with country code, digits only. e.g. '919876543210' */
   whatsapp: '',
   /** Your Instagram handle without the @. e.g. 'ekohra.studio' */
-  instagram: '',
+  instagram: 'ekohra.studio',
   /**
    * Free access key from https://web3forms.com (enter your email there, the key arrives by email).
    * With it, every contact-form enquiry is emailed to you. This key is safe to keep in the website code.
    */
-  web3formsKey: '',
+  web3formsKey: '1acb255e-b8ae-4209-a586-b0f8c4c771ad',
 };
 
 export const whatsappLink = (text?: string) =>
