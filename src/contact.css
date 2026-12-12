@@ -66,3 +66,15 @@
 .contact-section-label>span{border-color:#728660;color:#435937}
 @media(max-width:700px){.contact-page{padding-top:90px}.contact-page-content{padding-top:10px}}
 .project-brief-form .service-choices>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.project-brief-form .service-choice[data-liquid-metal]{margin:0;min-width:0;width:100%;min-height:48px;text-align:center;justify-content:center;padding:10px 8px!important;font-size:13px!important}.project-brief-form .service-choice span{white-space:normal;line-height:1.35}
+
+/* Live contact form: honeypot, Instagram button, linked details, error state */
+.brief-botcheck{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.brief-submit-row{flex-wrap:wrap}
+.brief-instagram{display:inline-flex;align-items:center;gap:9px;height:45px;padding:0 18px;border-radius:30px;border:1.5px solid #20241e;background:transparent;color:#20241e;font:500 13px 'DM Sans',sans-serif;cursor:pointer}
+.brief-instagram:hover{background:#e6ecdc}
+a.contact-detail{text-decoration:none;color:inherit}
+a.contact-detail:hover p{color:#2f4a22;text-decoration:underline;text-underline-offset:3px}
+.brief-result.is-error{color:#8a3b2a;border-top-color:#e2c5bb}
+.brief-result.is-error a{color:inherit}
+.brief-submit[disabled]{opacity:.7;cursor:progress}
+@media(max-width:650px){.contact-page .brief-field-row{grid-template-columns:1fr}.brief-submit-row{gap:10px}.contact-page .brief-submit-row>*{flex:1 1 100%;justify-content:center}.brief-submit-row>span{display:none}}
